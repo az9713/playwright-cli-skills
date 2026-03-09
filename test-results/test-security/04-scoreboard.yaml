@@ -1,0 +1,2481 @@
+- generic [ref=e4]:
+  - generic [ref=e7]:
+    - button "Open Sidenav" [ref=e321] [cursor=pointer]:
+      - img [ref=e9]: menu
+    - button "Back to homepage" [ref=e322]:
+      - generic [ref=e14]:
+        - img "OWASP Juice Shop" [ref=e323]
+        - generic [ref=e16]: OWASP Juice Shop
+    - generic "Click to search" [ref=e324]:
+      - generic [ref=e20]:
+        - generic:
+          - generic:
+            - generic:
+              - textbox [disabled]
+      - generic:
+        - img [ref=e21]: close
+        - img [ref=e22]: search
+    - button "Show/hide account menu" [ref=e325]:
+      - img [ref=e24]: account_circle
+      - generic [ref=e25]: Account
+    - button "Show the shopping cart" [ref=e326]:
+      - img [ref=e29]: shopping_cart
+      - generic [ref=e30]:
+        - text: Your Basket
+        - generic [ref=e31]: "0"
+    - button "Language selection menu" [ref=e327]:
+      - img [ref=e35]: language
+      - generic [ref=e36]: EN
+  - generic [ref=e274]:
+    - generic [ref=e277]:
+      - generic [ref=e278]: "You successfully solved a challenge: Login MC SafeSearch (Log in with MC SafeSearch's original user credentials without applying SQL Injection or any other bypass.)"
+      - button "X" [ref=e328]:
+        - generic [ref=e280]: X
+    - generic [ref=e285]:
+      - generic [ref=e286]: "You successfully solved a challenge: Security Policy (Behave like any \"white-hat\" should before getting into the action.)"
+      - button "X" [ref=e329]:
+        - generic [ref=e288]: X
+    - generic [ref=e293]:
+      - generic [ref=e294]:
+        - text: "You successfully solved a challenge: Login Jim (Log in with Jim's user account.)"
+        - button "Jump to related coding challenge" [ref=e330] [cursor=pointer]:
+          - img [ref=e297]: code
+          - generic [ref=e298]: Jump to related coding challenge
+      - button "X" [ref=e331]:
+        - generic [ref=e302]: X
+    - generic [ref=e307]:
+      - generic [ref=e308]: "You successfully solved a challenge: Forgotten Sales Backup (Access a salesman's forgotten backup file.)"
+      - button "X" [ref=e332]:
+        - generic [ref=e310]: X
+    - generic [ref=e315]:
+      - generic [ref=e316]: "You successfully solved a challenge: Easter Egg (Find the hidden easter egg.)"
+      - button "X" [ref=e333]:
+        - generic [ref=e318]: X
+    - generic [ref=e422]:
+      - generic [ref=e423]:
+        - text: "You successfully solved a challenge: Admin Section (Access the administration section of the store.)"
+        - button "Jump to related coding challenge" [ref=e425] [cursor=pointer]:
+          - img [ref=e426]: code
+          - generic [ref=e427]: Jump to related coding challenge
+      - button "X" [ref=e430]:
+        - generic [ref=e431]: X
+    - generic [ref=e436]:
+      - generic [ref=e437]:
+        - text: "You successfully solved a challenge: Confidential Document (Access a confidential document.)"
+        - button "Jump to related coding challenge" [ref=e439] [cursor=pointer]:
+          - img [ref=e440]: code
+          - generic [ref=e441]: Jump to related coding challenge
+      - button "X" [ref=e444]:
+        - generic [ref=e445]: X
+    - generic [ref=e450]:
+      - generic [ref=e451]: "You successfully solved a challenge: Deprecated Interface (Use a deprecated B2B interface that was not properly shut down.)"
+      - button "X" [ref=e452]:
+        - generic [ref=e453]: X
+    - generic [ref=e458]:
+      - generic [ref=e459]: "You successfully solved a challenge: Easter Egg (Find the hidden easter egg.)"
+      - button "X" [ref=e460]:
+        - generic [ref=e461]: X
+    - generic [ref=e466]:
+      - generic [ref=e467]: "You successfully solved a challenge: Error Handling (Provoke an error that is neither very gracefully nor consistently handled.)"
+      - button "X" [ref=e468]:
+        - generic [ref=e469]: X
+    - generic [ref=e474]:
+      - generic [ref=e475]: "You successfully solved a challenge: Five-Star Feedback (Get rid of all 5-star customer feedback.)"
+      - button "X" [ref=e476]:
+        - generic [ref=e477]: X
+    - generic [ref=e482]:
+      - generic [ref=e483]: "You successfully solved a challenge: Forgotten Developer Backup (Access a developer's forgotten backup file.)"
+      - button "X" [ref=e484]:
+        - generic [ref=e485]: X
+    - generic [ref=e490]:
+      - generic [ref=e491]: "You successfully solved a challenge: Forgotten Sales Backup (Access a salesman's forgotten backup file.)"
+      - button "X" [ref=e492]:
+        - generic [ref=e493]: X
+    - generic [ref=e498]:
+      - generic [ref=e499]:
+        - text: "You successfully solved a challenge: Login Admin (Log in with the administrator's user account.)"
+        - button "Jump to related coding challenge" [ref=e501] [cursor=pointer]:
+          - img [ref=e502]: code
+          - generic [ref=e503]: Jump to related coding challenge
+      - button "X" [ref=e506]:
+        - generic [ref=e507]: X
+    - generic [ref=e512]:
+      - generic [ref=e513]:
+        - text: "You successfully solved a challenge: Login Jim (Log in with Jim's user account.)"
+        - button "Jump to related coding challenge" [ref=e515] [cursor=pointer]:
+          - img [ref=e516]: code
+          - generic [ref=e517]: Jump to related coding challenge
+      - button "X" [ref=e520]:
+        - generic [ref=e521]: X
+    - generic [ref=e526]:
+      - generic [ref=e527]: "You successfully solved a challenge: Login MC SafeSearch (Log in with MC SafeSearch's original user credentials without applying SQL Injection or any other bypass.)"
+      - button "X" [ref=e528]:
+        - generic [ref=e529]: X
+    - generic [ref=e534]:
+      - generic [ref=e535]:
+        - text: "You successfully solved a challenge: Password Strength (Log in with the administrator's user credentials without previously changing them or applying SQL Injection.)"
+        - button "Jump to related coding challenge" [ref=e537] [cursor=pointer]:
+          - img [ref=e538]: code
+          - generic [ref=e539]: Jump to related coding challenge
+      - button "X" [ref=e542]:
+        - generic [ref=e543]: X
+    - generic [ref=e548]:
+      - generic [ref=e549]: "You successfully solved a challenge: Privacy Policy (Read our privacy policy.)"
+      - button "X" [ref=e550]:
+        - generic [ref=e551]: X
+    - generic [ref=e556]:
+      - generic [ref=e557]:
+        - text: "You successfully solved a challenge: Score Board (Find the carefully hidden 'Score Board' page.)"
+        - button "Jump to related coding challenge" [ref=e559] [cursor=pointer]:
+          - img [ref=e560]: code
+          - generic [ref=e561]: Jump to related coding challenge
+      - button "X" [ref=e564]:
+        - generic [ref=e565]: X
+    - generic [ref=e570]:
+      - generic [ref=e571]: "You successfully solved a challenge: Security Policy (Behave like any \"white-hat\" should before getting into the action.)"
+      - button "X" [ref=e572]:
+        - generic [ref=e573]: X
+    - generic [ref=e578]:
+      - generic [ref=e579]: "You successfully solved a challenge: View Basket (View another user's shopping basket.)"
+      - button "X" [ref=e580]:
+        - generic [ref=e581]: X
+    - generic [ref=e586]:
+      - generic [ref=e587]:
+        - text: "You successfully solved a challenge: Exposed Metrics (Find the endpoint that serves usage data to be scraped by a popular monitoring system.)"
+        - button "Jump to related coding challenge" [ref=e589] [cursor=pointer]:
+          - img [ref=e590]: code
+          - generic [ref=e591]: Jump to related coding challenge
+      - button "X" [ref=e594]:
+        - generic [ref=e595]: X
+    - generic [ref=e600]:
+      - generic [ref=e601]: "You successfully solved a challenge: Poison Null Byte (Bypass a security control with a Poison Null Byte to access a file not meant for your eyes.)"
+      - button "X" [ref=e602]:
+        - generic [ref=e603]: X
+    - generic [ref=e608]:
+      - generic [ref=e609]:
+        - text: "You successfully solved a challenge: Access Log (Gain access to any access log file of the server.)"
+        - button "Jump to related coding challenge" [ref=e611] [cursor=pointer]:
+          - img [ref=e612]: code
+          - generic [ref=e613]: Jump to related coding challenge
+      - button "X" [ref=e616]:
+        - generic [ref=e617]: X
+    - generic [ref=e622]:
+      - generic [ref=e623]:
+        - text: "You successfully solved a challenge: DOM XSS (Perform a DOM XSS attack with <iframe src=\"javascript:alert(`xss`)\">.)"
+        - button "Jump to related coding challenge" [ref=e625] [cursor=pointer]:
+          - img [ref=e626]: code
+          - generic [ref=e627]: Jump to related coding challenge
+      - button "X" [ref=e630]:
+        - generic [ref=e631]: X
+    - generic [ref=e636]:
+      - generic [ref=e637]: "You successfully solved a challenge: Empty User Registration (Register a user with an empty email and password.)"
+      - button "X" [ref=e638]:
+        - generic [ref=e639]: X
+    - generic [ref=e644]:
+      - generic [ref=e645]: "You successfully solved a challenge: Forged Feedback (Post some feedback in another user's name.)"
+      - button "X" [ref=e646]:
+        - generic [ref=e647]: X
+    - generic [ref=e652]:
+      - generic [ref=e653]:
+        - text: "You successfully solved a challenge: Forged Review (Post a product review as another user or edit any user's existing review.)"
+        - button "Jump to related coding challenge" [ref=e655] [cursor=pointer]:
+          - img [ref=e656]: code
+          - generic [ref=e657]: Jump to related coding challenge
+      - button "X" [ref=e660]:
+        - generic [ref=e661]: X
+    - generic [ref=e666]:
+      - generic [ref=e667]:
+        - text: "You successfully solved a challenge: Login Bender (Log in with Bender's user account.)"
+        - button "Jump to related coding challenge" [ref=e669] [cursor=pointer]:
+          - img [ref=e670]: code
+          - generic [ref=e671]: Jump to related coding challenge
+      - button "X" [ref=e674]:
+        - generic [ref=e675]: X
+    - generic [ref=e680]:
+      - generic [ref=e681]: "You successfully solved a challenge: Misplaced Signature File (Access a misplaced SIEM signature file.)"
+      - button "X" [ref=e682]:
+        - generic [ref=e683]: X
+    - generic [ref=e688]:
+      - generic [ref=e689]: "You successfully solved a challenge: Repetitive Registration (Follow the DRY principle while registering a user.)"
+      - button "X" [ref=e690]:
+        - generic [ref=e691]: X
+    - generic [ref=e696]:
+      - generic [ref=e697]:
+        - text: "You successfully solved a challenge: Reset Jim's Password (Reset Jim's password via the Forgot Password mechanism with the original answer to his security question.)"
+        - button "Jump to related coding challenge" [ref=e699] [cursor=pointer]:
+          - img [ref=e700]: code
+          - generic [ref=e701]: Jump to related coding challenge
+      - button "X" [ref=e704]:
+        - generic [ref=e705]: X
+    - generic [ref=e710]:
+      - generic [ref=e711]:
+        - text: "You successfully solved a challenge: User Credentials (Retrieve a list of all user credentials via SQL Injection.)"
+        - button "Jump to related coding challenge" [ref=e713] [cursor=pointer]:
+          - img [ref=e714]: code
+          - generic [ref=e715]: Jump to related coding challenge
+      - button "X" [ref=e718]:
+        - generic [ref=e719]: X
+    - generic [ref=e724]:
+      - generic [ref=e725]:
+        - text: "You successfully solved a challenge: Allowlist Bypass (Enforce a redirect to a page you are not supposed to redirect to.)"
+        - button "Jump to related coding challenge" [ref=e727] [cursor=pointer]:
+          - img [ref=e728]: code
+          - generic [ref=e729]: Jump to related coding challenge
+      - button "X" [ref=e732]:
+        - generic [ref=e733]: X
+    - generic [ref=e738]:
+      - generic [ref=e739]: "You successfully solved a challenge: XXE Data Access (Retrieve the content of C:\\Windows\\system.ini or /etc/passwd from the server. (This challenge is potentially harmful on Heroku!))"
+      - button "X" [ref=e740]:
+        - generic [ref=e741]: X
+    - generic [ref=e746]:
+      - generic [ref=e747]: "You successfully solved a challenge: Zero Stars (Give a devastating zero-star feedback to the store.)"
+      - button "X" [ref=e748]:
+        - generic [ref=e749]: X
+    - generic [ref=e754]:
+      - generic [ref=e755]:
+        - text: "You successfully solved a challenge: Bonus Payload (Use the bonus payload <iframe width=\"100%\" height=\"166\" scrolling=\"no\" frameborder=\"no\" allow=\"autoplay\" src=\"https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/771984076&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true\"></iframe> in the DOM XSS challenge.)"
+        - button "Jump to related coding challenge" [ref=e757] [cursor=pointer]:
+          - img [ref=e758]: code
+          - generic [ref=e759]: Jump to related coding challenge
+      - button "X" [ref=e762]:
+        - generic [ref=e763]: X
+    - generic [ref=e768]:
+      - generic [ref=e769]: "You successfully solved a challenge: Meta Geo Stalking (Determine the answer to John's security question by looking at an upload of him to the Photo Wall and use it to reset his password via the Forgot Password mechanism.)"
+      - button "X" [ref=e770]:
+        - generic [ref=e771]: X
+    - generic [ref=e776]:
+      - generic [ref=e777]: "You successfully solved a challenge: Bully Chatbot (Receive a coupon code from the support chatbot.)"
+      - button "X" [ref=e778]:
+        - generic [ref=e779]: X
+  - generic [ref=e334]:
+    - generic [ref=e335]:
+      - generic [ref=e337]:
+        - generic [ref=e338]:
+          - paragraph [ref=e339]: 32%
+          - paragraph [ref=e340]: Hacking Challenges
+        - img [ref=e345]
+      - generic [ref=e349]:
+        - generic [ref=e350]:
+          - paragraph [ref=e351]: 0%
+          - paragraph [ref=e352]: Coding Challenges
+        - img [ref=e357]
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - paragraph [ref=e364]: 36/173
+          - paragraph [ref=e365]: Challenges Solved
+        - generic [ref=e367]:
+          - generic [ref=e782]:
+            - generic [ref=e783]:
+              - img [ref=e784]
+              - generic [ref=e786]: "1"
+            - generic [ref=e787]: 10/28
+          - generic [ref=e788]:
+            - generic [ref=e789]:
+              - img [ref=e790]
+              - generic [ref=e792]: "2"
+            - generic [ref=e793]: 12/24
+          - generic [ref=e794]:
+            - generic [ref=e795]:
+              - img [ref=e796]
+              - generic [ref=e798]: "3"
+            - generic [ref=e799]: 6/44
+          - generic [ref=e800]:
+            - generic [ref=e801]:
+              - img [ref=e802]
+              - generic [ref=e804]: "4"
+            - generic [ref=e805]: 8/37
+          - generic [ref=e806]:
+            - generic [ref=e807]:
+              - img [ref=e808]
+              - generic [ref=e810]: "5"
+            - generic [ref=e811]: 0/26
+          - generic [ref=e812]:
+            - generic [ref=e813]:
+              - img [ref=e814]
+              - generic [ref=e816]: "6"
+            - generic [ref=e817]: 0/14
+    - generic [ref=e818]:
+      - generic [ref=e819]:
+        - generic [ref=e823]:
+          - img [ref=e825]: search
+          - generic [ref=e826]:
+            - generic [ref=e827]: Search
+            - searchbox "Search" [ref=e828]
+        - generic [ref=e830]:
+          - generic [ref=e834] [cursor=pointer]:
+            - generic [ref=e835]: Difficulty
+            - combobox "Difficulty" [ref=e836]:
+              - img [ref=e842]
+          - generic [ref=e848] [cursor=pointer]:
+            - generic [ref=e849]: Status
+            - combobox "Status" [ref=e850]:
+              - generic [ref=e851]:
+                - generic [ref=e853]: All
+                - img [ref=e856]
+          - generic [ref=e862] [cursor=pointer]:
+            - generic [ref=e863]: Tags
+            - combobox "Tags" [ref=e864]:
+              - img [ref=e870]
+          - generic [ref=e873]:
+            - button "reset all filters" [ref=e875] [cursor=pointer]:
+              - img [ref=e876]
+            - button "Open additional settings dialog" [ref=e881] [cursor=pointer]:
+              - img [ref=e882]: settings
+      - generic [ref=e885]:
+        - button "All" [ref=e886] [cursor=pointer]
+        - button "XSS" [ref=e887] [cursor=pointer]
+        - button "Observability Failures" [ref=e888] [cursor=pointer]
+        - button "Improper Input Validation" [ref=e889] [cursor=pointer]
+        - button "Broken Access Control" [ref=e890] [cursor=pointer]
+        - button "Unvalidated Redirects" [ref=e891] [cursor=pointer]
+        - button "Vulnerable Components" [ref=e892] [cursor=pointer]
+        - button "Broken Authentication" [ref=e893] [cursor=pointer]
+        - button "Security through Obscurity" [ref=e894] [cursor=pointer]
+        - button "Insecure Deserialization" [ref=e895] [cursor=pointer]
+        - button "Miscellaneous" [ref=e896] [cursor=pointer]
+        - button "Broken Anti Automation" [ref=e897] [cursor=pointer]
+        - button "Injection" [ref=e898] [cursor=pointer]
+        - button "Sensitive Data Exposure" [ref=e899] [cursor=pointer]
+        - button "Security Misconfiguration" [ref=e900] [cursor=pointer]
+        - button "Cryptographic Issues" [ref=e901] [cursor=pointer]
+        - button "XXE" [ref=e902] [cursor=pointer]
+    - generic [ref=e905]:
+      - generic [ref=e906]:
+        - generic [ref=e907]: 
+        - generic [ref=e909]:
+          - text: 17 challenges are unavailable on Heroku due to
+          - link "security concerns" [ref=e910] [cursor=pointer]:
+            - /url: https://pwning.owasp-juice.shop/companion-guide/latest/part1/challenges.html#_potentially_dangerous_challenges
+          - text: or technical incompatibility!
+      - button "Hide disabled challenges" [ref=e912]:
+        - generic [ref=e913]: Hide disabled challenges
+    - generic [ref=e916]:
+      - generic [ref=e917]:
+        - generic [ref=e918]: Miscellaneous
+        - generic [ref=e919]:
+          - generic [ref=e921]: Score Board
+          - generic "Difficulty 1 of 6" [ref=e922]:
+            - img [ref=e923]
+        - generic [ref=e925]: Find the carefully hidden 'Score Board' page.
+        - generic [ref=e926]:
+          - generic [ref=e927]:
+            - generic [ref=e928]: Tutorial
+            - generic [ref=e929]: Code Analysis
+            - generic [ref=e930]: With Coding Challenge
+          - generic [ref=e931]:
+            - button [ref=e932] [cursor=pointer]:
+              - img [ref=e933]: code
+            - button [ref=e934] [cursor=pointer]:
+              - img [ref=e935]: school_outline
+      - generic [ref=e936]:
+        - generic [ref=e937]: XSS
+        - generic [ref=e938]:
+          - generic [ref=e940]: DOM XSS
+          - generic "Difficulty 1 of 6" [ref=e941]:
+            - img [ref=e942]
+        - generic [ref=e944]:
+          - text: Perform a DOM XSS attack with
+          - code [ref=e945]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: .
+        - generic [ref=e946]:
+          - generic [ref=e947]:
+            - generic [ref=e948]: Tutorial
+            - generic [ref=e949]: Good for Demos
+            - generic [ref=e950]: With Coding Challenge
+          - generic [ref=e951]:
+            - button [ref=e952] [cursor=pointer]:
+              - img [ref=e953]: code
+            - link "Vulnerability mitigation link" [ref=e954] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html
+              - img [ref=e955]: policy_outline
+            - button [ref=e956] [cursor=pointer]:
+              - img [ref=e957]: school_outline
+            - button "0/2" [ref=e958] [cursor=pointer]:
+              - img [ref=e959]: lightbulb_outlined
+              - text: 0/2
+      - generic [ref=e960]:
+        - generic [ref=e961]: XSS
+        - generic [ref=e962]:
+          - generic [ref=e964]: Bonus Payload
+          - generic "Difficulty 1 of 6" [ref=e965]:
+            - img [ref=e966]
+        - generic [ref=e968]:
+          - text: Use the bonus payload
+          - code [ref=e969]: <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/771984076&color=%23ff5500&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+          - text: in the DOM XSS challenge.
+        - generic [ref=e970]:
+          - generic [ref=e971]:
+            - generic [ref=e972]: Shenanigans
+            - generic [ref=e973]: Tutorial
+            - generic [ref=e974]: With Coding Challenge
+          - generic [ref=e975]:
+            - button [ref=e976] [cursor=pointer]:
+              - img [ref=e977]: code
+            - link "Vulnerability mitigation link" [ref=e978] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html
+              - img [ref=e979]: policy_outline
+            - button [ref=e980] [cursor=pointer]:
+              - img [ref=e981]: school_outline
+            - button "0/3" [ref=e982] [cursor=pointer]:
+              - img [ref=e983]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e984]:
+        - generic [ref=e985]: Miscellaneous
+        - generic [ref=e986]:
+          - generic [ref=e988]: Privacy Policy
+          - generic "Difficulty 1 of 6" [ref=e989]:
+            - img [ref=e990]
+        - generic [ref=e992]: Read our privacy policy.
+        - generic [ref=e993]:
+          - generic [ref=e994]:
+            - generic [ref=e995]: Good Practice
+            - generic [ref=e996]: Tutorial
+            - generic [ref=e997]: Good for Demos
+          - generic [ref=e998]:
+            - button [ref=e999] [cursor=pointer]:
+              - img [ref=e1000]: school_outline
+            - button "0/4" [ref=e1001] [cursor=pointer]:
+              - img [ref=e1002]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1003]:
+        - generic [ref=e1004]: Miscellaneous
+        - generic [ref=e1005]:
+          - generic [ref=e1007]: Bully Chatbot
+          - generic "Difficulty 1 of 6" [ref=e1008]:
+            - img [ref=e1009]
+        - generic [ref=e1011]: Receive a coupon code from the support chatbot.
+        - generic [ref=e1012]:
+          - generic [ref=e1013]:
+            - generic [ref=e1014]: Shenanigans
+            - generic [ref=e1015]: Brute Force
+          - button "0/3" [ref=e1017] [cursor=pointer]:
+            - img [ref=e1018]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e1019]:
+        - generic [ref=e1020]: Sensitive Data Exposure
+        - generic [ref=e1021]:
+          - generic [ref=e1023]: Confidential Document
+          - generic "Difficulty 1 of 6" [ref=e1024]:
+            - img [ref=e1025]
+        - generic [ref=e1027]: Access a confidential document.
+        - generic [ref=e1028]:
+          - generic [ref=e1029]:
+            - generic [ref=e1030]: Good for Demos
+            - generic [ref=e1031]: With Coding Challenge
+          - generic [ref=e1032]:
+            - button [ref=e1033] [cursor=pointer]:
+              - img [ref=e1034]: code
+            - button "0/2" [ref=e1035] [cursor=pointer]:
+              - img [ref=e1036]: lightbulb_outlined
+              - text: 0/2
+      - generic [ref=e1037]:
+        - generic [ref=e1038]: Security Misconfiguration
+        - generic [ref=e1039]:
+          - generic [ref=e1041]: Error Handling
+          - generic "Difficulty 1 of 6" [ref=e1042]:
+            - img [ref=e1043]
+        - generic [ref=e1045]: Provoke an error that is neither very gracefully nor consistently handled.
+        - generic [ref=e1046]:
+          - generic [ref=e1048]: Prerequisite
+          - generic [ref=e1049]:
+            - link "Vulnerability mitigation link" [ref=e1050] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html
+              - img [ref=e1051]: policy_outline
+            - button "0/4" [ref=e1052] [cursor=pointer]:
+              - img [ref=e1053]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1054]:
+        - generic [ref=e1055]: Observability Failures
+        - generic [ref=e1056]:
+          - generic [ref=e1058]: Exposed Metrics
+          - generic "Difficulty 1 of 6" [ref=e1059]:
+            - img [ref=e1060]
+        - generic [ref=e1062]:
+          - text: Find the endpoint that serves usage data to be scraped by a
+          - link "popular monitoring system" [ref=e1063] [cursor=pointer]:
+            - /url: https://github.com/prometheus/prometheus
+          - text: .
+        - generic [ref=e1064]:
+          - generic [ref=e1065]:
+            - generic [ref=e1066]: Good Practice
+            - generic [ref=e1067]: With Coding Challenge
+          - generic [ref=e1068]:
+            - button [ref=e1069] [cursor=pointer]:
+              - img [ref=e1070]: code
+            - button "0/3" [ref=e1071] [cursor=pointer]:
+              - img [ref=e1072]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1073]:
+        - generic [ref=e1074]: Miscellaneous
+        - generic [ref=e1075]:
+          - generic [ref=e1077]: Mass Dispel
+          - generic "Difficulty 1 of 6" [ref=e1078]:
+            - img [ref=e1079]
+        - generic [ref=e1081]: Close multiple "Challenge solved"-notifications in one go.
+        - button "0/3" [ref=e1084] [cursor=pointer]:
+          - img [ref=e1085]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e1086]:
+        - generic [ref=e1087]: Improper Input Validation
+        - generic [ref=e1088]:
+          - generic [ref=e1090]: Missing Encoding
+          - generic "Difficulty 1 of 6" [ref=e1091]:
+            - img [ref=e1092]
+        - generic [ref=e1094]: Retrieve the photo of Bjoern's cat in "melee combat-mode".
+        - generic [ref=e1095]:
+          - generic [ref=e1097]: Shenanigans
+          - button "0/3" [ref=e1099] [cursor=pointer]:
+            - img [ref=e1100]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e1101]:
+        - generic [ref=e1102]: Unvalidated Redirects
+        - generic [ref=e1103]:
+          - generic [ref=e1105]: Outdated Allowlist
+          - generic "Difficulty 1 of 6" [ref=e1106]:
+            - img [ref=e1107]
+        - generic [ref=e1109]: Let us redirect you to one of our crypto currency addresses which are not promoted any longer.
+        - generic [ref=e1110]:
+          - generic [ref=e1111]:
+            - generic [ref=e1112]: Code Analysis
+            - generic [ref=e1113]: With Coding Challenge
+          - generic [ref=e1114]:
+            - button [disabled] [ref=e1115]:
+              - img [ref=e1116]: code
+            - button "0/3" [ref=e1117] [cursor=pointer]:
+              - img [ref=e1118]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1119]:
+        - generic [ref=e1120]: Improper Input Validation
+        - generic [ref=e1121]:
+          - generic [ref=e1123]: Repetitive Registration
+          - generic "Difficulty 1 of 6" [ref=e1124]:
+            - img [ref=e1125]
+        - generic [ref=e1127]: Follow the DRY principle while registering a user.
+        - generic [ref=e1129]:
+          - link "Vulnerability mitigation link" [ref=e1130] [cursor=pointer]:
+            - /url: https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+            - img [ref=e1131]: policy_outline
+          - button "0/4" [ref=e1132] [cursor=pointer]:
+            - img [ref=e1133]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e1134]:
+        - generic [ref=e1135]: Broken Access Control
+        - generic [ref=e1136]:
+          - generic [ref=e1138]: Web3 Sandbox
+          - generic "Difficulty 1 of 6" [ref=e1139]:
+            - img [ref=e1140]
+        - generic [ref=e1142]: Find an accidentally deployed code sandbox for writing smart contracts on the fly.
+        - generic [ref=e1143]:
+          - generic [ref=e1144]:
+            - generic [ref=e1145]: Web3
+            - generic [ref=e1146]: With Coding Challenge
+          - generic [ref=e1147]:
+            - button [disabled] [ref=e1148]:
+              - img [ref=e1149]: code
+            - button "0/1" [ref=e1150] [cursor=pointer]:
+              - img [ref=e1151]: lightbulb_outlined
+              - text: 0/1
+      - generic [ref=e1152]:
+        - generic [ref=e1153]: Improper Input Validation
+        - generic [ref=e1154]:
+          - generic [ref=e1156]: Zero Stars
+          - generic "Difficulty 1 of 6" [ref=e1157]:
+            - img [ref=e1158]
+        - generic [ref=e1160]: Give a devastating zero-star feedback to the store.
+        - button "0/1" [ref=e1163] [cursor=pointer]:
+          - img [ref=e1164]: lightbulb_outlined
+          - text: 0/1
+      - generic [ref=e1165]:
+        - generic [ref=e1166]: XSS
+        - generic [ref=e1167]:
+          - generic [ref=e1169]: Reflected XSS
+          - generic "Difficulty 2 of 6" [ref=e1170]:
+            - img [ref=e1171]
+            - img [ref=e1173]
+        - generic [ref=e1175]:
+          - text: Perform a reflected XSS attack with
+          - code [ref=e1176]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: .
+          - emphasis [ref=e1177]:
+            - text: (This challenge is
+            - strong [ref=e1178]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e1179]:
+          - generic [ref=e1180]:
+            - generic [ref=e1181]: Tutorial
+            - generic [ref=e1182]: Danger Zone
+            - generic [ref=e1183]: Good for Demos
+          - generic [ref=e1184]:
+            - button [ref=e1185] [cursor=pointer]:
+              - img [ref=e1186]: info_outline
+            - button [ref=e1187] [cursor=pointer]:
+              - img [ref=e1188]: school_outline
+            - button "0/2" [ref=e1189] [cursor=pointer]:
+              - img [ref=e1190]: lightbulb_outlined
+              - text: 0/2
+      - generic [ref=e1191]:
+        - generic [ref=e1192]: Sensitive Data Exposure
+        - generic [ref=e1193]:
+          - generic [ref=e1195]: Exposed credentials
+          - generic "Difficulty 2 of 6" [ref=e1196]:
+            - img [ref=e1197]
+            - img [ref=e1199]
+        - generic [ref=e1201]: A developer was careless with hardcoding unused, but still valid credentials for a testing account on the client-side.
+        - generic [ref=e1203]:
+          - button [ref=e1204] [cursor=pointer]:
+            - img [ref=e1205]: school_outline
+          - button "0/1" [ref=e1206] [cursor=pointer]:
+            - img [ref=e1207]: lightbulb_outlined
+            - text: 0/1
+      - generic [ref=e1208]:
+        - generic [ref=e1209]: Injection
+        - generic [ref=e1210]:
+          - generic [ref=e1212]: Login Admin
+          - generic "Difficulty 2 of 6" [ref=e1213]:
+            - img [ref=e1214]
+            - img [ref=e1216]
+        - generic [ref=e1218]: Log in with the administrator's user account.
+        - generic [ref=e1219]:
+          - generic [ref=e1220]:
+            - generic [ref=e1221]: Tutorial
+            - generic [ref=e1222]: Good for Demos
+            - generic [ref=e1223]: With Coding Challenge
+          - generic [ref=e1224]:
+            - button [ref=e1225] [cursor=pointer]:
+              - img [ref=e1226]: code
+            - link "Vulnerability mitigation link" [ref=e1227] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+              - img [ref=e1228]: policy_outline
+            - button [ref=e1229] [cursor=pointer]:
+              - img [ref=e1230]: school_outline
+            - button "0/5" [ref=e1231] [cursor=pointer]:
+              - img [ref=e1232]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e1233]:
+        - generic [ref=e1234]: Broken Access Control
+        - generic [ref=e1235]:
+          - generic [ref=e1237]: Admin Section
+          - generic "Difficulty 2 of 6" [ref=e1238]:
+            - img [ref=e1239]
+            - img [ref=e1241]
+        - generic [ref=e1243]: Access the administration section of the store.
+        - generic [ref=e1244]:
+          - generic [ref=e1245]:
+            - generic [ref=e1246]: Good for Demos
+            - generic [ref=e1247]: With Coding Challenge
+          - generic [ref=e1248]:
+            - button [ref=e1249] [cursor=pointer]:
+              - img [ref=e1250]: code
+            - link "Vulnerability mitigation link" [ref=e1251] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+              - img [ref=e1252]: policy_outline
+            - button [ref=e1253] [cursor=pointer]:
+              - img [ref=e1254]: school_outline
+            - button "0/5" [ref=e1255] [cursor=pointer]:
+              - img [ref=e1256]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e1257]:
+        - generic [ref=e1258]: Broken Authentication
+        - generic [ref=e1259]:
+          - generic [ref=e1261]: Password Strength
+          - generic "Difficulty 2 of 6" [ref=e1262]:
+            - img [ref=e1263]
+            - img [ref=e1265]
+        - generic [ref=e1267]: Log in with the administrator's user credentials without previously changing them or applying SQL Injection.
+        - generic [ref=e1268]:
+          - generic [ref=e1269]:
+            - generic [ref=e1270]: Brute Force
+            - generic [ref=e1271]: Tutorial
+            - generic [ref=e1272]: With Coding Challenge
+          - generic [ref=e1273]:
+            - button [ref=e1274] [cursor=pointer]:
+              - img [ref=e1275]: code
+            - link "Vulnerability mitigation link" [ref=e1276] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html
+              - img [ref=e1277]: policy_outline
+            - button [ref=e1278] [cursor=pointer]:
+              - img [ref=e1279]: school_outline
+            - button "0/4" [ref=e1280] [cursor=pointer]:
+              - img [ref=e1281]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1282]:
+        - generic [ref=e1283]: Broken Access Control
+        - generic [ref=e1284]:
+          - generic [ref=e1286]: View Basket
+          - generic "Difficulty 2 of 6" [ref=e1287]:
+            - img [ref=e1288]
+            - img [ref=e1290]
+        - generic [ref=e1292]: View another user's shopping basket.
+        - generic [ref=e1293]:
+          - generic [ref=e1294]:
+            - generic [ref=e1295]: Tutorial
+            - generic [ref=e1296]: Good for Demos
+          - generic [ref=e1297]:
+            - link "Vulnerability mitigation link" [ref=e1298] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+              - img [ref=e1299]: policy_outline
+            - button [ref=e1300] [cursor=pointer]:
+              - img [ref=e1301]: school_outline
+            - button "0/3" [ref=e1302] [cursor=pointer]:
+              - img [ref=e1303]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1304]:
+        - generic [ref=e1305]: Security Misconfiguration
+        - generic [ref=e1306]:
+          - generic [ref=e1308]: Deprecated Interface
+          - generic "Difficulty 2 of 6" [ref=e1309]:
+            - img [ref=e1310]
+            - img [ref=e1312]
+        - generic [ref=e1314]: Use a deprecated B2B interface that was not properly shut down.
+        - generic [ref=e1315]:
+          - generic [ref=e1316]:
+            - generic [ref=e1317]: Contraption
+            - generic [ref=e1318]: Prerequisite
+          - generic [ref=e1319]:
+            - link "Vulnerability mitigation link" [ref=e1320] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Web_Service_Security_Cheat_Sheet.html
+              - img [ref=e1321]: policy_outline
+            - button "0/4" [ref=e1322] [cursor=pointer]:
+              - img [ref=e1323]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1324]:
+        - generic [ref=e1325]: Improper Input Validation
+        - generic [ref=e1326]:
+          - generic [ref=e1328]: Empty User Registration
+          - generic "Difficulty 2 of 6" [ref=e1329]:
+            - img [ref=e1330]
+            - img [ref=e1332]
+        - generic [ref=e1334]: Register a user with an empty email and password.
+        - generic [ref=e1336]:
+          - link "Vulnerability mitigation link" [ref=e1337] [cursor=pointer]:
+            - /url: https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+            - img [ref=e1338]: policy_outline
+          - button "0/1" [ref=e1339] [cursor=pointer]:
+            - img [ref=e1340]: lightbulb_outlined
+            - text: 0/1
+      - generic [ref=e1341]:
+        - generic [ref=e1342]: Broken Access Control
+        - generic [ref=e1343]:
+          - generic [ref=e1345]: Five-Star Feedback
+          - generic "Difficulty 2 of 6" [ref=e1346]:
+            - img [ref=e1347]
+            - img [ref=e1349]
+        - generic [ref=e1351]: Get rid of all 5-star customer feedback.
+        - generic [ref=e1353]:
+          - link "Vulnerability mitigation link" [ref=e1354] [cursor=pointer]:
+            - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+            - img [ref=e1355]: policy_outline
+          - button "0/2" [ref=e1356] [cursor=pointer]:
+            - img [ref=e1357]: lightbulb_outlined
+            - text: 0/2
+      - generic [ref=e1358]:
+        - generic [ref=e1359]: Sensitive Data Exposure
+        - generic [ref=e1360]:
+          - generic [ref=e1362]: Login MC SafeSearch
+          - generic "Difficulty 2 of 6" [ref=e1363]:
+            - img [ref=e1364]
+            - img [ref=e1366]
+        - generic [ref=e1368]: Log in with MC SafeSearch's original user credentials without applying SQL Injection or any other bypass.
+        - generic [ref=e1369]:
+          - generic [ref=e1370]:
+            - generic [ref=e1371]: Shenanigans
+            - generic [ref=e1372]: OSINT
+          - button "0/2" [ref=e1374] [cursor=pointer]:
+            - img [ref=e1375]: lightbulb_outlined
+            - text: 0/2
+      - generic [ref=e1376]:
+        - generic [ref=e1377]: Sensitive Data Exposure
+        - generic [ref=e1378]:
+          - generic [ref=e1380]: Meta Geo Stalking
+          - generic "Difficulty 2 of 6" [ref=e1381]:
+            - img [ref=e1382]
+            - img [ref=e1384]
+        - generic [ref=e1386]:
+          - text: Determine the answer to John's security question by looking at an upload of him to the Photo Wall and use it to reset his password via the
+          - link "Forgot Password" [ref=e1387] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism.
+        - generic [ref=e1388]:
+          - generic [ref=e1390]: OSINT
+          - generic [ref=e1391]:
+            - link "Vulnerability mitigation link" [ref=e1392] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.html
+              - img [ref=e1393]: policy_outline
+            - button "0/3" [ref=e1394] [cursor=pointer]:
+              - img [ref=e1395]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1396]:
+        - generic [ref=e1397]: Sensitive Data Exposure
+        - generic [ref=e1398]:
+          - generic [ref=e1400]: NFT Takeover
+          - generic "Difficulty 2 of 6" [ref=e1401]:
+            - img [ref=e1402]
+            - img [ref=e1404]
+        - generic [ref=e1406]: Take over the wallet containing our official Soul Bound Token (NFT).
+        - generic [ref=e1407]:
+          - generic [ref=e1408]:
+            - generic [ref=e1409]: Contraption
+            - generic [ref=e1410]: Good for Demos
+            - generic [ref=e1411]: Web3
+            - generic [ref=e1412]: With Coding Challenge
+          - generic [ref=e1413]:
+            - button [disabled] [ref=e1414]:
+              - img [ref=e1415]: code
+            - button "0/1" [ref=e1416] [cursor=pointer]:
+              - img [ref=e1417]: lightbulb_outlined
+              - text: 0/1
+      - generic [ref=e1418]:
+        - generic [ref=e1419]: Sensitive Data Exposure
+        - generic [ref=e1420]:
+          - generic [ref=e1422]: Password Hash Leak
+          - generic "Difficulty 2 of 6" [ref=e1423]:
+            - img [ref=e1424]
+            - img [ref=e1426]
+        - generic [ref=e1428]: Obtain the password (hash) of the currently logged-in user directly from a REST API endpoint.
+        - generic [ref=e1430]:
+          - link "Vulnerability mitigation link" [ref=e1431] [cursor=pointer]:
+            - /url: https://owasp.org/API-Security/editions/2019/en/0xa3-excessive-data-exposure
+            - img [ref=e1432]: policy_outline
+          - button "0/3" [ref=e1433] [cursor=pointer]:
+            - img [ref=e1434]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e1435]:
+        - generic [ref=e1436]: Miscellaneous
+        - generic [ref=e1437]:
+          - generic [ref=e1439]: Security Policy
+          - generic "Difficulty 2 of 6" [ref=e1440]:
+            - img [ref=e1441]
+            - img [ref=e1443]
+        - generic [ref=e1445]: Behave like any "white-hat" should before getting into the action.
+        - generic [ref=e1446]:
+          - generic [ref=e1448]: Good Practice
+          - generic [ref=e1449]:
+            - link "Vulnerability mitigation link" [ref=e1450] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html
+              - img [ref=e1451]: policy_outline
+            - button "0/4" [ref=e1452] [cursor=pointer]:
+              - img [ref=e1453]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1454]:
+        - generic [ref=e1455]: Sensitive Data Exposure
+        - generic [ref=e1456]:
+          - generic [ref=e1458]: Visual Geo Stalking
+          - generic "Difficulty 2 of 6" [ref=e1459]:
+            - img [ref=e1460]
+            - img [ref=e1462]
+        - generic [ref=e1464]:
+          - text: Determine the answer to Emma's security question by looking at an upload of her to the Photo Wall and use it to reset her password via the
+          - link "Forgot Password" [ref=e1465] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism.
+        - generic [ref=e1466]:
+          - generic [ref=e1468]: OSINT
+          - button "0/1" [ref=e1470] [cursor=pointer]:
+            - img [ref=e1471]: lightbulb_outlined
+            - text: 0/1
+      - generic [ref=e1472]:
+        - generic [ref=e1473]: Cryptographic Issues
+        - generic [ref=e1474]:
+          - generic [ref=e1476]: Weird Crypto
+          - generic "Difficulty 2 of 6" [ref=e1477]:
+            - img [ref=e1478]
+            - img [ref=e1480]
+        - generic [ref=e1482]:
+          - link "Inform the shop" [ref=e1483] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about an algorithm or library it should definitely not use the way it does.
+        - generic [ref=e1485]:
+          - link "Vulnerability mitigation link" [ref=e1486] [cursor=pointer]:
+            - /url: https://cheatsheetseries.owasp.org/cheatsheets/Vulnerability_Disclosure_Cheat_Sheet.html
+            - img [ref=e1487]: policy_outline
+          - button "0/2" [ref=e1488] [cursor=pointer]:
+            - img [ref=e1489]: lightbulb_outlined
+            - text: 0/2
+      - generic [ref=e1490]:
+        - generic [ref=e1491]: Broken Access Control
+        - generic [ref=e1492]:
+          - generic [ref=e1494]: Forged Feedback
+          - generic "Difficulty 3 of 6" [ref=e1495]:
+            - img [ref=e1496]
+            - img [ref=e1498]
+            - img [ref=e1500]
+        - generic [ref=e1502]: Post some feedback in another user's name.
+        - generic [ref=e1503]:
+          - generic [ref=e1505]: Tutorial
+          - generic [ref=e1506]:
+            - link "Vulnerability mitigation link" [ref=e1507] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+              - img [ref=e1508]: policy_outline
+            - button [ref=e1509] [cursor=pointer]:
+              - img [ref=e1510]: school_outline
+            - button "0/3" [ref=e1511] [cursor=pointer]:
+              - img [ref=e1512]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1513]:
+        - generic [ref=e1514]: Injection
+        - generic [ref=e1515]:
+          - generic [ref=e1517]: Login Jim
+          - generic "Difficulty 3 of 6" [ref=e1518]:
+            - img [ref=e1519]
+            - img [ref=e1521]
+            - img [ref=e1523]
+        - generic [ref=e1525]: Log in with Jim's user account.
+        - generic [ref=e1526]:
+          - generic [ref=e1527]:
+            - generic [ref=e1528]: Tutorial
+            - generic [ref=e1529]: With Coding Challenge
+          - generic [ref=e1530]:
+            - button [ref=e1531] [cursor=pointer]:
+              - img [ref=e1532]: code
+            - link "Vulnerability mitigation link" [ref=e1533] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+              - img [ref=e1534]: policy_outline
+            - button [ref=e1535] [cursor=pointer]:
+              - img [ref=e1536]: school_outline
+            - button "0/3" [ref=e1537] [cursor=pointer]:
+              - img [ref=e1538]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1539]:
+        - generic [ref=e1540]: Injection
+        - generic [ref=e1541]:
+          - generic [ref=e1543]: Login Bender
+          - generic "Difficulty 3 of 6" [ref=e1544]:
+            - img [ref=e1545]
+            - img [ref=e1547]
+            - img [ref=e1549]
+        - generic [ref=e1551]: Log in with Bender's user account.
+        - generic [ref=e1552]:
+          - generic [ref=e1553]:
+            - generic [ref=e1554]: Tutorial
+            - generic [ref=e1555]: With Coding Challenge
+          - generic [ref=e1556]:
+            - button [ref=e1557] [cursor=pointer]:
+              - img [ref=e1558]: code
+            - link "Vulnerability mitigation link" [ref=e1559] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+              - img [ref=e1560]: policy_outline
+            - button [ref=e1561] [cursor=pointer]:
+              - img [ref=e1562]: school_outline
+            - button "0/4" [ref=e1563] [cursor=pointer]:
+              - img [ref=e1564]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1565]:
+        - generic [ref=e1566]: XSS
+        - generic [ref=e1567]:
+          - generic [ref=e1569]: API-only XSS
+          - generic "Difficulty 3 of 6" [ref=e1570]:
+            - img [ref=e1571]
+            - img [ref=e1573]
+            - img [ref=e1575]
+        - generic [ref=e1577]:
+          - text: Perform a persisted XSS attack with
+          - code [ref=e1578]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: without using the frontend application at all.
+          - emphasis [ref=e1579]:
+            - text: (This challenge is
+            - strong [ref=e1580]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e1581]:
+          - generic [ref=e1582]:
+            - generic [ref=e1583]: Danger Zone
+            - generic [ref=e1584]: With Coding Challenge
+          - generic [ref=e1585]:
+            - button [ref=e1586] [cursor=pointer]:
+              - img [ref=e1587]: info_outline
+            - button [disabled] [ref=e1588]:
+              - img [ref=e1589]: code
+            - button "0/3" [ref=e1590] [cursor=pointer]:
+              - img [ref=e1591]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1592]:
+        - generic [ref=e1593]: Improper Input Validation
+        - generic [ref=e1594]:
+          - generic [ref=e1596]: Admin Registration
+          - generic "Difficulty 3 of 6" [ref=e1597]:
+            - img [ref=e1598]
+            - img [ref=e1600]
+            - img [ref=e1602]
+        - generic [ref=e1604]: Register as a user with administrator privileges.
+        - generic [ref=e1605]:
+          - generic [ref=e1607]: With Coding Challenge
+          - generic [ref=e1608]:
+            - button [disabled] [ref=e1609]:
+              - img [ref=e1610]: code
+            - button "0/3" [ref=e1611] [cursor=pointer]:
+              - img [ref=e1612]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1613]:
+        - generic [ref=e1614]: Broken Authentication
+        - generic [ref=e1615]:
+          - generic [ref=e1617]: Bjoern's Favorite Pet
+          - generic "Difficulty 3 of 6" [ref=e1618]:
+            - img [ref=e1619]
+            - img [ref=e1621]
+            - img [ref=e1623]
+        - generic [ref=e1625]:
+          - text: Reset the password of Bjoern's OWASP account via the
+          - link "Forgot Password" [ref=e1626] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with the original answer to his security question.
+        - generic [ref=e1627]:
+          - generic [ref=e1628]:
+            - generic [ref=e1629]: OSINT
+            - generic [ref=e1630]: With Coding Challenge
+          - generic [ref=e1631]:
+            - button [disabled] [ref=e1632]:
+              - img [ref=e1633]: code
+            - button "0/3" [ref=e1634] [cursor=pointer]:
+              - img [ref=e1635]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1636]:
+        - generic [ref=e1637]: Broken Anti Automation
+        - generic [ref=e1638]:
+          - generic [ref=e1640]: CAPTCHA Bypass
+          - generic "Difficulty 3 of 6" [ref=e1641]:
+            - img [ref=e1642]
+            - img [ref=e1644]
+            - img [ref=e1646]
+        - generic [ref=e1648]: Submit 10 or more customer feedbacks within 20 seconds.
+        - generic [ref=e1649]:
+          - generic [ref=e1651]: Brute Force
+          - button "0/5" [ref=e1653] [cursor=pointer]:
+            - img [ref=e1654]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e1655]:
+        - generic [ref=e1656]: Broken Access Control
+        - generic [ref=e1657]:
+          - generic [ref=e1659]: CSRF
+          - generic "Difficulty 3 of 6" [ref=e1660]:
+            - img [ref=e1661]
+            - img [ref=e1663]
+            - img [ref=e1665]
+        - generic [ref=e1667]:
+          - text: Change the name of a user by performing Cross-Site Request Forgery from
+          - link "another origin" [ref=e1668] [cursor=pointer]:
+            - /url: http://htmledit.squarefree.com
+          - text: .
+        - button "0/4" [ref=e1671] [cursor=pointer]:
+          - img [ref=e1672]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e1673]:
+        - generic [ref=e1674]: XSS
+        - generic [ref=e1675]:
+          - generic [ref=e1677]: Client-side XSS Protection
+          - generic "Difficulty 3 of 6" [ref=e1678]:
+            - img [ref=e1679]
+            - img [ref=e1681]
+            - img [ref=e1683]
+        - generic [ref=e1685]:
+          - text: Perform a persisted XSS attack with
+          - code [ref=e1686]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: bypassing a client-side security mechanism.
+          - emphasis [ref=e1687]:
+            - text: (This challenge is
+            - strong [ref=e1688]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e1689]:
+          - generic [ref=e1691]: Danger Zone
+          - generic [ref=e1692]:
+            - button [ref=e1693] [cursor=pointer]:
+              - img [ref=e1694]: info_outline
+            - button "0/3" [ref=e1695] [cursor=pointer]:
+              - img [ref=e1696]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1697]:
+        - generic [ref=e1698]: Injection
+        - generic [ref=e1699]:
+          - generic [ref=e1701]: Database Schema
+          - generic "Difficulty 3 of 6" [ref=e1702]:
+            - img [ref=e1703]
+            - img [ref=e1705]
+            - img [ref=e1707]
+        - generic [ref=e1709]: Exfiltrate the entire DB schema definition via SQL Injection.
+        - generic [ref=e1710]:
+          - generic [ref=e1712]: With Coding Challenge
+          - generic [ref=e1713]:
+            - button [disabled] [ref=e1714]:
+              - img [ref=e1715]: code
+            - button "0/5" [ref=e1716] [cursor=pointer]:
+              - img [ref=e1717]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e1718]:
+        - generic [ref=e1719]: Improper Input Validation
+        - generic [ref=e1720]:
+          - generic [ref=e1722]: Deluxe Fraud
+          - generic "Difficulty 3 of 6" [ref=e1723]:
+            - img [ref=e1724]
+            - img [ref=e1726]
+            - img [ref=e1728]
+        - generic [ref=e1730]: Obtain a Deluxe Membership without paying for it.
+        - button "0/4" [ref=e1733] [cursor=pointer]:
+          - img [ref=e1734]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e1735]:
+        - generic [ref=e1736]: Broken Access Control
+        - generic [ref=e1737]:
+          - generic [ref=e1739]: Forged Review
+          - generic "Difficulty 3 of 6" [ref=e1740]:
+            - img [ref=e1741]
+            - img [ref=e1743]
+            - img [ref=e1745]
+        - generic [ref=e1747]: Post a product review as another user or edit any user's existing review.
+        - generic [ref=e1748]:
+          - generic [ref=e1750]: With Coding Challenge
+          - generic [ref=e1751]:
+            - button [ref=e1752] [cursor=pointer]:
+              - img [ref=e1753]: code
+            - link "Vulnerability mitigation link" [ref=e1754] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html
+              - img [ref=e1755]: policy_outline
+            - button "0/4" [ref=e1756] [cursor=pointer]:
+              - img [ref=e1757]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1758]:
+        - generic [ref=e1759]: Broken Authentication
+        - generic [ref=e1760]:
+          - generic [ref=e1762]: GDPR Data Erasure
+          - generic "Difficulty 3 of 6" [ref=e1763]:
+            - img [ref=e1764]
+            - img [ref=e1766]
+            - img [ref=e1768]
+        - generic [ref=e1770]: Log in with Chris' erased user account.
+        - button "0/4" [ref=e1773] [cursor=pointer]:
+          - img [ref=e1774]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e1775]:
+        - generic [ref=e1776]: Sensitive Data Exposure
+        - generic [ref=e1777]:
+          - generic [ref=e1779]: Login Amy
+          - generic "Difficulty 3 of 6" [ref=e1780]:
+            - img [ref=e1781]
+            - img [ref=e1783]
+            - img [ref=e1785]
+        - generic [ref=e1787]: Log in with Amy's original user credentials. (This could take 93.83 billion trillion trillion centuries to brute force, but luckily she did not read the "One Important Final Note")
+        - generic [ref=e1788]:
+          - generic [ref=e1790]: OSINT
+          - button "0/5" [ref=e1792] [cursor=pointer]:
+            - img [ref=e1793]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e1794]:
+        - generic [ref=e1795]: Broken Access Control
+        - generic [ref=e1796]:
+          - generic [ref=e1798]: Manipulate Basket
+          - generic "Difficulty 3 of 6" [ref=e1799]:
+            - img [ref=e1800]
+            - img [ref=e1802]
+            - img [ref=e1804]
+        - generic [ref=e1806]: Put an additional product into another user's shopping basket.
+        - button "0/3" [ref=e1809] [cursor=pointer]:
+          - img [ref=e1810]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e1811]:
+        - generic [ref=e1812]: Improper Input Validation
+        - generic [ref=e1813]:
+          - generic [ref=e1815]: Mint the Honey Pot
+          - generic "Difficulty 3 of 6" [ref=e1816]:
+            - img [ref=e1817]
+            - img [ref=e1819]
+            - img [ref=e1821]
+        - generic [ref=e1823]: Mint the Honey Pot NFT by gathering BEEs from the bee haven.
+        - generic [ref=e1824]:
+          - generic [ref=e1825]:
+            - generic [ref=e1826]: Web3
+            - generic [ref=e1827]: Internet Traffic
+            - generic [ref=e1828]: With Coding Challenge
+          - generic [ref=e1829]:
+            - button [disabled] [ref=e1830]:
+              - img [ref=e1831]: code
+            - button "0/1" [ref=e1832] [cursor=pointer]:
+              - img [ref=e1833]: lightbulb_outlined
+              - text: 0/1
+      - generic [ref=e1834]:
+        - generic [ref=e1835]: Improper Input Validation
+        - generic [ref=e1836]:
+          - generic [ref=e1838]: Payback Time
+          - generic "Difficulty 3 of 6" [ref=e1839]:
+            - img [ref=e1840]
+            - img [ref=e1842]
+            - img [ref=e1844]
+        - generic [ref=e1846]: Place an order that makes you rich.
+        - button "0/2" [ref=e1849] [cursor=pointer]:
+          - img [ref=e1850]: lightbulb_outlined
+          - text: 0/2
+      - generic [ref=e1851]:
+        - generic [ref=e1852]: Security through Obscurity
+        - generic [ref=e1853]:
+          - generic [ref=e1855]: Privacy Policy Inspection
+          - generic "Difficulty 3 of 6" [ref=e1856]:
+            - img [ref=e1857]
+            - img [ref=e1859]
+            - img [ref=e1861]
+        - generic [ref=e1863]: Prove that you actually read our privacy policy.
+        - generic [ref=e1864]:
+          - generic [ref=e1865]:
+            - generic [ref=e1866]: Shenanigans
+            - generic [ref=e1867]: Good for Demos
+          - button "0/4" [ref=e1869] [cursor=pointer]:
+            - img [ref=e1870]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e1871]:
+        - generic [ref=e1872]: Broken Access Control
+        - generic [ref=e1873]:
+          - generic [ref=e1875]: Product Tampering
+          - generic "Difficulty 3 of 6" [ref=e1876]:
+            - img [ref=e1877]
+            - img [ref=e1879]
+            - img [ref=e1881]
+        - generic [ref=e1883]:
+          - text: Change the
+          - code [ref=e1884]: href
+          - text: of the link within the
+          - link "OWASP SSL Advanced Forensic Tool (O-Saft)" [ref=e1885] [cursor=pointer]:
+            - /url: /#/search?q=OWASP SSL Advanced Forensic Tool (O-Saft)
+          - text: product description into https://owasp.slack.com.
+        - generic [ref=e1886]:
+          - generic [ref=e1888]: With Coding Challenge
+          - generic [ref=e1889]:
+            - button [disabled] [ref=e1890]:
+              - img [ref=e1891]: code
+            - button "0/2" [ref=e1892] [cursor=pointer]:
+              - img [ref=e1893]: lightbulb_outlined
+              - text: 0/2
+      - generic [ref=e1894]:
+        - generic [ref=e1895]: Broken Authentication
+        - generic [ref=e1896]:
+          - generic [ref=e1898]: Reset Jim's Password
+          - generic "Difficulty 3 of 6" [ref=e1899]:
+            - img [ref=e1900]
+            - img [ref=e1902]
+            - img [ref=e1904]
+        - generic [ref=e1906]:
+          - text: Reset Jim's password via the
+          - link "Forgot Password" [ref=e1907] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with the original answer to his security question.
+        - generic [ref=e1908]:
+          - generic [ref=e1909]:
+            - generic [ref=e1910]: OSINT
+            - generic [ref=e1911]: With Coding Challenge
+          - generic [ref=e1912]:
+            - button [ref=e1913] [cursor=pointer]:
+              - img [ref=e1914]: code
+            - link "Vulnerability mitigation link" [ref=e1915] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.html
+              - img [ref=e1916]: policy_outline
+            - button "0/4" [ref=e1917] [cursor=pointer]:
+              - img [ref=e1918]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e1919]:
+        - generic [ref=e1920]: Miscellaneous
+        - generic [ref=e1921]:
+          - generic [ref=e1923]: Security Advisory
+          - generic "Difficulty 3 of 6" [ref=e1924]:
+            - img [ref=e1925]
+            - img [ref=e1927]
+            - img [ref=e1929]
+        - generic [ref=e1931]:
+          - text: The Juice Shop is susceptible to a known vulnerability in a library, for which an advisory has already been issued, marking the Juice Shop as known affected. A fix is still pending.
+          - link "Inform the shop" [ref=e1932] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a suitable checksum as proof that you did your due diligence.
+        - button "0/1" [ref=e1935] [cursor=pointer]:
+          - img [ref=e1936]: lightbulb_outlined
+          - text: 0/1
+      - generic [ref=e1937]:
+        - generic [ref=e1938]: Improper Input Validation
+        - generic [ref=e1939]:
+          - generic [ref=e1941]: Upload Size
+          - generic "Difficulty 3 of 6" [ref=e1942]:
+            - img [ref=e1943]
+            - img [ref=e1945]
+            - img [ref=e1947]
+        - generic [ref=e1949]: Upload a file larger than 100 kB.
+        - button "0/3" [ref=e1952] [cursor=pointer]:
+          - img [ref=e1953]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e1954]:
+        - generic [ref=e1955]: Improper Input Validation
+        - generic [ref=e1956]:
+          - generic [ref=e1958]: Upload Type
+          - generic "Difficulty 3 of 6" [ref=e1959]:
+            - img [ref=e1960]
+            - img [ref=e1962]
+            - img [ref=e1964]
+        - generic [ref=e1966]: Upload a file that has no .pdf or .zip extension.
+        - button "0/2" [ref=e1969] [cursor=pointer]:
+          - img [ref=e1970]: lightbulb_outlined
+          - text: 0/2
+      - generic [ref=e1971]:
+        - generic [ref=e1972]: XXE
+        - generic [ref=e1973]:
+          - generic [ref=e1975]: XXE Data Access
+          - generic "Difficulty 3 of 6" [ref=e1976]:
+            - img [ref=e1977]
+            - img [ref=e1979]
+            - img [ref=e1981]
+        - generic [ref=e1983]:
+          - text: Retrieve the content of
+          - code [ref=e1984]: C:\Windows\system.ini
+          - text: or
+          - code [ref=e1985]: /etc/passwd
+          - text: from the server.
+          - emphasis [ref=e1986]:
+            - text: (This challenge is
+            - strong [ref=e1987]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e1988]:
+          - generic [ref=e1990]: Danger Zone
+          - generic [ref=e1991]:
+            - button [ref=e1992] [cursor=pointer]:
+              - img [ref=e1993]: info_outline
+            - link "Vulnerability mitigation link" [ref=e1994] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
+              - img [ref=e1995]: policy_outline
+            - button "0/3" [ref=e1996] [cursor=pointer]:
+              - img [ref=e1997]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e1998]:
+        - generic [ref=e1999]: Observability Failures
+        - generic [ref=e2000]:
+          - generic [ref=e2002]: Access Log
+          - generic "Difficulty 4 of 6" [ref=e2003]:
+            - img [ref=e2004]
+            - img [ref=e2006]
+            - img [ref=e2008]
+            - img [ref=e2010]
+        - generic [ref=e2012]: Gain access to any access log file of the server.
+        - generic [ref=e2013]:
+          - generic [ref=e2015]: With Coding Challenge
+          - generic [ref=e2016]:
+            - button [ref=e2017] [cursor=pointer]:
+              - img [ref=e2018]: code
+            - link "Vulnerability mitigation link" [ref=e2019] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+              - img [ref=e2020]: policy_outline
+            - button "0/4" [ref=e2021] [cursor=pointer]:
+              - img [ref=e2022]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2023]:
+        - generic [ref=e2024]: Unvalidated Redirects
+        - generic [ref=e2025]:
+          - generic [ref=e2027]: Allowlist Bypass
+          - generic "Difficulty 4 of 6" [ref=e2028]:
+            - img [ref=e2029]
+            - img [ref=e2031]
+            - img [ref=e2033]
+            - img [ref=e2035]
+        - generic [ref=e2037]: Enforce a redirect to a page you are not supposed to redirect to.
+        - generic [ref=e2038]:
+          - generic [ref=e2039]:
+            - generic [ref=e2040]: Prerequisite
+            - generic [ref=e2041]: With Coding Challenge
+          - generic [ref=e2042]:
+            - button [ref=e2043] [cursor=pointer]:
+              - img [ref=e2044]: code
+            - link "Vulnerability mitigation link" [ref=e2045] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html
+              - img [ref=e2046]: policy_outline
+            - button "0/4" [ref=e2047] [cursor=pointer]:
+              - img [ref=e2048]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2049]:
+        - generic [ref=e2050]: XSS
+        - generic [ref=e2051]:
+          - generic [ref=e2053]: CSP Bypass
+          - generic "Difficulty 4 of 6" [ref=e2054]:
+            - img [ref=e2055]
+            - img [ref=e2057]
+            - img [ref=e2059]
+            - img [ref=e2061]
+        - generic [ref=e2063]:
+          - text: Bypass the Content Security Policy and perform an XSS attack with
+          - code [ref=e2064]: "<script>alert(`xss`)</script>"
+          - text: on a legacy page within the application.
+          - emphasis [ref=e2065]:
+            - text: (This challenge is
+            - strong [ref=e2066]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2067]:
+          - generic [ref=e2069]: Danger Zone
+          - generic [ref=e2070]:
+            - button [ref=e2071] [cursor=pointer]:
+              - img [ref=e2072]: info_outline
+            - button "0/4" [ref=e2073] [cursor=pointer]:
+              - img [ref=e2074]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2075]:
+        - generic [ref=e2076]: Injection
+        - generic [ref=e2077]:
+          - generic [ref=e2079]: Christmas Special
+          - generic "Difficulty 4 of 6" [ref=e2080]:
+            - img [ref=e2081]
+            - img [ref=e2083]
+            - img [ref=e2085]
+            - img [ref=e2087]
+        - generic [ref=e2089]: Order the Christmas special offer of 2014.
+        - button "0/5" [ref=e2092] [cursor=pointer]:
+          - img [ref=e2093]: lightbulb_outlined
+          - text: 0/5
+      - generic [ref=e2094]:
+        - generic [ref=e2095]: Broken Access Control
+        - generic [ref=e2096]:
+          - generic [ref=e2098]: Easter Egg
+          - generic "Difficulty 4 of 6" [ref=e2099]:
+            - img [ref=e2100]
+            - img [ref=e2102]
+            - img [ref=e2104]
+            - img [ref=e2106]
+        - generic [ref=e2108]:
+          - text: Find the hidden
+          - link "easter egg" [ref=e2109] [cursor=pointer]:
+            - /url: https://en.wikipedia.org/wiki/Easter_egg_(media)
+          - text: .
+        - generic [ref=e2110]:
+          - generic [ref=e2111]:
+            - generic [ref=e2112]: Shenanigans
+            - generic [ref=e2113]: Contraption
+            - generic [ref=e2114]: Good for Demos
+          - button "0/2" [ref=e2116] [cursor=pointer]:
+            - img [ref=e2117]: lightbulb_outlined
+            - text: 0/2
+      - generic [ref=e2118]:
+        - generic [ref=e2119]: Injection
+        - generic [ref=e2120]:
+          - generic [ref=e2122]: Ephemeral Accountant
+          - generic "Difficulty 4 of 6" [ref=e2123]:
+            - img [ref=e2124]
+            - img [ref=e2126]
+            - img [ref=e2128]
+            - img [ref=e2130]
+        - generic [ref=e2132]: Log in with the (non-existing) accountant acc0unt4nt@juice-sh.op without ever registering that user.
+        - button "0/5" [ref=e2135] [cursor=pointer]:
+          - img [ref=e2136]: lightbulb_outlined
+          - text: 0/5
+      - generic [ref=e2137]:
+        - generic [ref=e2138]: Improper Input Validation
+        - generic [ref=e2139]:
+          - generic [ref=e2141]: Expired Coupon
+          - generic "Difficulty 4 of 6" [ref=e2142]:
+            - img [ref=e2143]
+            - img [ref=e2145]
+            - img [ref=e2147]
+            - img [ref=e2149]
+        - generic [ref=e2151]: Successfully redeem an expired campaign coupon code.
+        - button "0/3" [ref=e2154] [cursor=pointer]:
+          - img [ref=e2155]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2156]:
+        - generic [ref=e2157]: Sensitive Data Exposure
+        - generic [ref=e2158]:
+          - generic [ref=e2160]: Forgotten Developer Backup
+          - generic "Difficulty 4 of 6" [ref=e2161]:
+            - img [ref=e2162]
+            - img [ref=e2164]
+            - img [ref=e2166]
+            - img [ref=e2168]
+        - generic [ref=e2170]: Access a developer's forgotten backup file.
+        - generic [ref=e2171]:
+          - generic [ref=e2172]:
+            - generic [ref=e2173]: Contraption
+            - generic [ref=e2174]: Good for Demos
+            - generic [ref=e2175]: Prerequisite
+          - button "0/5" [ref=e2177] [cursor=pointer]:
+            - img [ref=e2178]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e2179]:
+        - generic [ref=e2180]: Sensitive Data Exposure
+        - generic [ref=e2181]:
+          - generic [ref=e2183]: Forgotten Sales Backup
+          - generic "Difficulty 4 of 6" [ref=e2184]:
+            - img [ref=e2185]
+            - img [ref=e2187]
+            - img [ref=e2189]
+            - img [ref=e2191]
+        - generic [ref=e2193]: Access a salesman's forgotten backup file.
+        - generic [ref=e2194]:
+          - generic [ref=e2196]: Contraption
+          - button "0/4" [ref=e2198] [cursor=pointer]:
+            - img [ref=e2199]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2200]:
+        - generic [ref=e2201]: Sensitive Data Exposure
+        - generic [ref=e2202]:
+          - generic [ref=e2204]: GDPR Data Theft
+          - generic "Difficulty 4 of 6" [ref=e2205]:
+            - img [ref=e2206]
+            - img [ref=e2208]
+            - img [ref=e2210]
+            - img [ref=e2212]
+        - generic [ref=e2214]: Steal someone else's personal data without using Injection.
+        - button "0/4" [ref=e2217] [cursor=pointer]:
+          - img [ref=e2218]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e2219]:
+        - generic [ref=e2220]: XSS
+        - generic [ref=e2221]:
+          - generic [ref=e2223]: HTTP-Header XSS
+          - generic "Difficulty 4 of 6" [ref=e2224]:
+            - img [ref=e2225]
+            - img [ref=e2227]
+            - img [ref=e2229]
+            - img [ref=e2231]
+        - generic [ref=e2233]:
+          - text: Perform a persisted XSS attack with
+          - code [ref=e2234]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: through an HTTP header.
+          - emphasis [ref=e2235]:
+            - text: (This challenge is
+            - strong [ref=e2236]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2237]:
+          - generic [ref=e2239]: Danger Zone
+          - generic [ref=e2240]:
+            - button [ref=e2241] [cursor=pointer]:
+              - img [ref=e2242]: info_outline
+            - button "0/3" [ref=e2243] [cursor=pointer]:
+              - img [ref=e2244]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e2245]:
+        - generic [ref=e2246]: Sensitive Data Exposure
+        - generic [ref=e2247]:
+          - generic [ref=e2249]: Leaked Unsafe Product
+          - generic "Difficulty 4 of 6" [ref=e2250]:
+            - img [ref=e2251]
+            - img [ref=e2253]
+            - img [ref=e2255]
+            - img [ref=e2257]
+        - generic [ref=e2259]:
+          - text: Identify an unsafe product that was removed from the shop and
+          - link "inform the shop" [ref=e2260] [cursor=pointer]:
+            - /url: /#/contact
+          - text: which ingredients are dangerous.
+        - generic [ref=e2261]:
+          - generic [ref=e2262]:
+            - generic [ref=e2263]: Shenanigans
+            - generic [ref=e2264]: OSINT
+          - button "0/5" [ref=e2266] [cursor=pointer]:
+            - img [ref=e2267]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e2268]:
+        - generic [ref=e2269]: Vulnerable Components
+        - generic [ref=e2270]:
+          - generic [ref=e2272]: Legacy Typosquatting
+          - generic "Difficulty 4 of 6" [ref=e2273]:
+            - img [ref=e2274]
+            - img [ref=e2276]
+            - img [ref=e2278]
+            - img [ref=e2280]
+        - generic [ref=e2282]:
+          - link "Inform the shop" [ref=e2283] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a typosquatting trick it has been a victim of at least in
+          - code [ref=e2284]: v6.2.0-SNAPSHOT
+          - text: . (Mention the exact name of the culprit)
+        - button "0/3" [ref=e2287] [cursor=pointer]:
+          - img [ref=e2288]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2289]:
+        - generic [ref=e2290]: Broken Authentication
+        - generic [ref=e2291]:
+          - generic [ref=e2293]: Login Bjoern
+          - generic "Difficulty 4 of 6" [ref=e2294]:
+            - img [ref=e2295]
+            - img [ref=e2297]
+            - img [ref=e2299]
+            - img [ref=e2301]
+        - generic [ref=e2303]: Log in with Bjoern's Gmail account without previously changing his password, applying SQL Injection, or hacking his Google account.
+        - generic [ref=e2304]:
+          - generic [ref=e2306]: Code Analysis
+          - button "0/4" [ref=e2308] [cursor=pointer]:
+            - img [ref=e2309]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2310]:
+        - generic [ref=e2311]: Observability Failures
+        - generic [ref=e2312]:
+          - generic [ref=e2314]: Misplaced Signature File
+          - generic "Difficulty 4 of 6" [ref=e2315]:
+            - img [ref=e2316]
+            - img [ref=e2318]
+            - img [ref=e2320]
+            - img [ref=e2322]
+        - generic [ref=e2324]:
+          - text: Access a misplaced
+          - link "SIEM signature" [ref=e2325] [cursor=pointer]:
+            - /url: https://github.com/Neo23x0/sigma
+          - text: file.
+        - generic [ref=e2326]:
+          - generic [ref=e2327]:
+            - generic [ref=e2328]: Good Practice
+            - generic [ref=e2329]: Contraption
+          - generic [ref=e2330]:
+            - link "Vulnerability mitigation link" [ref=e2331] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+              - img [ref=e2332]: policy_outline
+            - button "0/3" [ref=e2333] [cursor=pointer]:
+              - img [ref=e2334]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e2335]:
+        - generic [ref=e2336]: Cryptographic Issues
+        - generic [ref=e2337]:
+          - generic [ref=e2339]: Nested Easter Egg
+          - generic "Difficulty 4 of 6" [ref=e2340]:
+            - img [ref=e2341]
+            - img [ref=e2343]
+            - img [ref=e2345]
+            - img [ref=e2347]
+        - generic [ref=e2349]: Apply some advanced cryptanalysis to find the real easter egg.
+        - generic [ref=e2350]:
+          - generic [ref=e2351]:
+            - generic [ref=e2352]: Shenanigans
+            - generic [ref=e2353]: Good for Demos
+          - button "0/3" [ref=e2355] [cursor=pointer]:
+            - img [ref=e2356]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e2357]:
+        - generic [ref=e2358]: Injection
+        - generic [ref=e2359]:
+          - generic [ref=e2361]: NoSQL DoS
+          - generic "Difficulty 4 of 6" [ref=e2362]:
+            - img [ref=e2363]
+            - img [ref=e2365]
+            - img [ref=e2367]
+            - img [ref=e2369]
+        - generic [ref=e2371]:
+          - text: Let the server sleep for some time. (It has done more than enough hard work for you)
+          - emphasis [ref=e2372]:
+            - text: (This challenge is
+            - strong [ref=e2373]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2374]:
+          - generic [ref=e2376]: Danger Zone
+          - generic [ref=e2377]:
+            - button [ref=e2378] [cursor=pointer]:
+              - img [ref=e2379]: info_outline
+            - button "0/4" [ref=e2380] [cursor=pointer]:
+              - img [ref=e2381]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2382]:
+        - generic [ref=e2383]: Injection
+        - generic [ref=e2384]:
+          - generic [ref=e2386]: NoSQL Manipulation
+          - generic "Difficulty 4 of 6" [ref=e2387]:
+            - img [ref=e2388]
+            - img [ref=e2390]
+            - img [ref=e2392]
+            - img [ref=e2394]
+        - generic [ref=e2396]: Update multiple product reviews at the same time.
+        - generic [ref=e2397]:
+          - generic [ref=e2399]: With Coding Challenge
+          - generic [ref=e2400]:
+            - button [disabled] [ref=e2401]:
+              - img [ref=e2402]: code
+            - button "0/3" [ref=e2403] [cursor=pointer]:
+              - img [ref=e2404]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e2405]:
+        - generic [ref=e2406]: Improper Input Validation
+        - generic [ref=e2407]:
+          - generic [ref=e2409]: Poison Null Byte
+          - generic "Difficulty 4 of 6" [ref=e2410]:
+            - img [ref=e2411]
+            - img [ref=e2413]
+            - img [ref=e2415]
+            - img [ref=e2417]
+        - generic [ref=e2419]:
+          - text: Bypass a security control with a
+          - link "Poison Null Byte" [ref=e2420] [cursor=pointer]:
+            - /url: https://hakipedia.com/index.php/Poison_Null_Byte
+          - text: to access a file not meant for your eyes.
+        - generic [ref=e2421]:
+          - generic [ref=e2423]: Prerequisite
+          - button "0/4" [ref=e2425] [cursor=pointer]:
+            - img [ref=e2426]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2427]:
+        - generic [ref=e2428]: Broken Authentication
+        - generic [ref=e2429]:
+          - generic [ref=e2431]: Reset Bender's Password
+          - generic "Difficulty 4 of 6" [ref=e2432]:
+            - img [ref=e2433]
+            - img [ref=e2435]
+            - img [ref=e2437]
+            - img [ref=e2439]
+        - generic [ref=e2441]:
+          - text: Reset Bender's password via the
+          - link "Forgot Password" [ref=e2442] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with the original answer to his security question.
+        - generic [ref=e2443]:
+          - generic [ref=e2444]:
+            - generic [ref=e2445]: OSINT
+            - generic [ref=e2446]: With Coding Challenge
+          - generic [ref=e2447]:
+            - button [disabled] [ref=e2448]:
+              - img [ref=e2449]: code
+            - button "0/5" [ref=e2450] [cursor=pointer]:
+              - img [ref=e2451]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2452]:
+        - generic [ref=e2453]: Sensitive Data Exposure
+        - generic [ref=e2454]:
+          - generic [ref=e2456]: Reset Uvogin's Password
+          - generic "Difficulty 4 of 6" [ref=e2457]:
+            - img [ref=e2458]
+            - img [ref=e2460]
+            - img [ref=e2462]
+            - img [ref=e2464]
+        - generic [ref=e2466]:
+          - text: Reset Uvogin's password via the
+          - link "Forgot Password" [ref=e2467] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with the original answer to his security question.
+        - generic [ref=e2468]:
+          - generic [ref=e2469]:
+            - generic [ref=e2470]: OSINT
+            - generic [ref=e2471]: With Coding Challenge
+          - generic [ref=e2472]:
+            - button [disabled] [ref=e2473]:
+              - img [ref=e2474]: code
+            - button "0/3" [ref=e2475] [cursor=pointer]:
+              - img [ref=e2476]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e2477]:
+        - generic [ref=e2478]: XSS
+        - generic [ref=e2479]:
+          - generic [ref=e2481]: Server-side XSS Protection
+          - generic "Difficulty 4 of 6" [ref=e2482]:
+            - img [ref=e2483]
+            - img [ref=e2485]
+            - img [ref=e2487]
+            - img [ref=e2489]
+        - generic [ref=e2491]:
+          - text: Perform a persisted XSS attack with
+          - code [ref=e2492]: "<iframe src=\"javascript:alert(`xss`)\">"
+          - text: bypassing a server-side security mechanism.
+          - emphasis [ref=e2493]:
+            - text: (This challenge is
+            - strong [ref=e2494]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2495]:
+          - generic [ref=e2497]: Danger Zone
+          - generic [ref=e2498]:
+            - button [ref=e2499] [cursor=pointer]:
+              - img [ref=e2500]: info_outline
+            - button "0/5" [ref=e2501] [cursor=pointer]:
+              - img [ref=e2502]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2503]:
+        - generic [ref=e2504]: Security through Obscurity
+        - generic [ref=e2505]:
+          - generic [ref=e2507]: Steganography
+          - generic "Difficulty 4 of 6" [ref=e2508]:
+            - img [ref=e2509]
+            - img [ref=e2511]
+            - img [ref=e2513]
+            - img [ref=e2515]
+        - generic [ref=e2517]:
+          - link "Rat out" [ref=e2518] [cursor=pointer]:
+            - /url: /#/contact
+          - text: a notorious character hiding in plain sight in the shop. (Mention the exact name of the character)
+        - generic [ref=e2519]:
+          - generic [ref=e2521]: Shenanigans
+          - button "0/4" [ref=e2523] [cursor=pointer]:
+            - img [ref=e2524]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2525]:
+        - generic [ref=e2526]: Injection
+        - generic [ref=e2527]:
+          - generic [ref=e2529]: User Credentials
+          - generic "Difficulty 4 of 6" [ref=e2530]:
+            - img [ref=e2531]
+            - img [ref=e2533]
+            - img [ref=e2535]
+            - img [ref=e2537]
+        - generic [ref=e2539]: Retrieve a list of all user credentials via SQL Injection.
+        - generic [ref=e2540]:
+          - generic [ref=e2542]: With Coding Challenge
+          - generic [ref=e2543]:
+            - button [ref=e2544] [cursor=pointer]:
+              - img [ref=e2545]: code
+            - link "Vulnerability mitigation link" [ref=e2546] [cursor=pointer]:
+              - /url: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+              - img [ref=e2547]: policy_outline
+            - button "0/5" [ref=e2548] [cursor=pointer]:
+              - img [ref=e2549]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2550]:
+        - generic [ref=e2551]: Vulnerable Components
+        - generic [ref=e2552]:
+          - generic [ref=e2554]: Vulnerable Library
+          - generic "Difficulty 4 of 6" [ref=e2555]:
+            - img [ref=e2556]
+            - img [ref=e2558]
+            - img [ref=e2560]
+            - img [ref=e2562]
+        - generic [ref=e2564]:
+          - link "Inform the shop" [ref=e2565] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a vulnerable library it is using. (Mention the exact library name and version in your comment)
+        - generic [ref=e2566]:
+          - generic [ref=e2568]: OSINT
+          - button "0/3" [ref=e2570] [cursor=pointer]:
+            - img [ref=e2571]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e2572]:
+        - generic [ref=e2573]: Security through Obscurity
+        - generic [ref=e2574]:
+          - generic [ref=e2576]: Blockchain Hype
+          - generic "Difficulty 5 of 6" [ref=e2577]:
+            - img [ref=e2578]
+            - img [ref=e2580]
+            - img [ref=e2582]
+            - img [ref=e2584]
+            - img [ref=e2586]
+        - generic [ref=e2588]: Learn about the Token Sale before its official announcement.
+        - generic [ref=e2589]:
+          - generic [ref=e2590]:
+            - generic [ref=e2591]: Contraption
+            - generic [ref=e2592]: Code Analysis
+            - generic [ref=e2593]: Web3
+            - generic [ref=e2594]: With Coding Challenge
+          - generic [ref=e2595]:
+            - button [disabled] [ref=e2596]:
+              - img [ref=e2597]: code
+            - button "0/4" [ref=e2598] [cursor=pointer]:
+              - img [ref=e2599]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2600]:
+        - generic [ref=e2601]: Insecure Deserialization
+        - generic [ref=e2602]:
+          - generic [ref=e2604]: Blocked RCE DoS
+          - generic "Difficulty 5 of 6" [ref=e2605]:
+            - img [ref=e2606]
+            - img [ref=e2608]
+            - img [ref=e2610]
+            - img [ref=e2612]
+            - img [ref=e2614]
+        - generic [ref=e2616]:
+          - text: Perform a Remote Code Execution that would keep a less hardened application busy
+          - emphasis [ref=e2617]: forever
+          - text: .
+          - emphasis [ref=e2618]:
+            - text: (This challenge is
+            - strong [ref=e2619]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2620]:
+          - generic [ref=e2622]: Danger Zone
+          - generic [ref=e2623]:
+            - button [ref=e2624] [cursor=pointer]:
+              - img [ref=e2625]: info_outline
+            - button "0/5" [ref=e2626] [cursor=pointer]:
+              - img [ref=e2627]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2628]:
+        - generic [ref=e2629]: Broken Authentication
+        - generic [ref=e2630]:
+          - generic [ref=e2632]: Change Bender's Password
+          - generic "Difficulty 5 of 6" [ref=e2633]:
+            - img [ref=e2634]
+            - img [ref=e2636]
+            - img [ref=e2638]
+            - img [ref=e2640]
+            - img [ref=e2642]
+        - generic [ref=e2644]: Change Bender's password into slurmCl4ssic without using SQL Injection or Forgot Password.
+        - button "0/3" [ref=e2647] [cursor=pointer]:
+          - img [ref=e2648]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2649]:
+        - generic [ref=e2650]: Security Misconfiguration
+        - generic [ref=e2651]:
+          - generic [ref=e2653]: Cross-Site Imaging
+          - generic "Difficulty 5 of 6" [ref=e2654]:
+            - img [ref=e2655]
+            - img [ref=e2657]
+            - img [ref=e2659]
+            - img [ref=e2661]
+            - img [ref=e2663]
+        - generic [ref=e2665]:
+          - text: Stick
+          - link "cute cross-domain kittens" [ref=e2666] [cursor=pointer]:
+            - /url: https://cataas.com/cat
+          - text: all over our delivery boxes.
+        - generic [ref=e2667]:
+          - generic [ref=e2669]: Contraption
+          - button "0/5" [ref=e2671] [cursor=pointer]:
+            - img [ref=e2672]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e2673]:
+        - generic [ref=e2674]: Sensitive Data Exposure
+        - generic [ref=e2675]:
+          - generic [ref=e2677]: Email Leak
+          - generic "Difficulty 5 of 6" [ref=e2678]:
+            - img [ref=e2679]
+            - img [ref=e2681]
+            - img [ref=e2683]
+            - img [ref=e2685]
+            - img [ref=e2687]
+        - generic [ref=e2689]: Perform an unwanted information disclosure by accessing data cross-domain.
+        - button "0/3" [ref=e2692] [cursor=pointer]:
+          - img [ref=e2693]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2694]:
+        - generic [ref=e2695]: Broken Anti Automation
+        - generic [ref=e2696]:
+          - generic [ref=e2698]: Extra Language
+          - generic "Difficulty 5 of 6" [ref=e2699]:
+            - img [ref=e2700]
+            - img [ref=e2702]
+            - img [ref=e2704]
+            - img [ref=e2706]
+            - img [ref=e2708]
+        - generic [ref=e2710]: First you should find out how the languages are technically changed in the user interface.
+        - generic [ref=e2711]:
+          - generic [ref=e2713]: Brute Force
+          - button "0/4" [ref=e2715] [cursor=pointer]:
+            - img [ref=e2716]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2717]:
+        - generic [ref=e2718]: Vulnerable Components
+        - generic [ref=e2719]:
+          - generic [ref=e2721]: Frontend Typosquatting
+          - generic "Difficulty 5 of 6" [ref=e2722]:
+            - img [ref=e2723]
+            - img [ref=e2725]
+            - img [ref=e2727]
+            - img [ref=e2729]
+            - img [ref=e2731]
+        - generic [ref=e2733]:
+          - link "Inform the shop" [ref=e2734] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a typosquatting imposter that dug itself deep into the frontend. (Mention the exact name of the culprit)
+        - button "0/3" [ref=e2737] [cursor=pointer]:
+          - img [ref=e2738]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2739]:
+        - generic [ref=e2740]: Vulnerable Components
+        - generic [ref=e2741]:
+          - generic [ref=e2743]: Kill Chatbot
+          - generic "Difficulty 5 of 6" [ref=e2744]:
+            - img [ref=e2745]
+            - img [ref=e2747]
+            - img [ref=e2749]
+            - img [ref=e2751]
+            - img [ref=e2753]
+        - generic [ref=e2755]: Permanently disable the support chatbot so that it can no longer answer customer queries.
+        - generic [ref=e2756]:
+          - generic [ref=e2758]: Code Analysis
+          - button "0/4" [ref=e2760] [cursor=pointer]:
+            - img [ref=e2761]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2762]:
+        - generic [ref=e2763]: Sensitive Data Exposure
+        - generic [ref=e2764]:
+          - generic [ref=e2766]: Leaked API Key
+          - generic "Difficulty 5 of 6" [ref=e2767]:
+            - img [ref=e2768]
+            - img [ref=e2770]
+            - img [ref=e2772]
+            - img [ref=e2774]
+            - img [ref=e2776]
+        - generic [ref=e2778]:
+          - link "Inform the shop" [ref=e2779] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a leaked API key. (Mention the exact key in your comment)
+        - button "0/4" [ref=e2782] [cursor=pointer]:
+          - img [ref=e2783]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e2784]:
+        - generic [ref=e2785]: Observability Failures
+        - generic [ref=e2786]:
+          - generic [ref=e2788]: Leaked Access Logs
+          - generic "Difficulty 5 of 6" [ref=e2789]:
+            - img [ref=e2790]
+            - img [ref=e2792]
+            - img [ref=e2794]
+            - img [ref=e2796]
+            - img [ref=e2798]
+        - generic [ref=e2800]: Dumpster dive the Internet for a leaked password and log in to the original user account it belongs to. (Creating a new account with the same password does not qualify as a solution.)
+        - generic [ref=e2801]:
+          - generic [ref=e2803]: OSINT
+          - button "0/4" [ref=e2805] [cursor=pointer]:
+            - img [ref=e2806]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e2807]:
+        - generic [ref=e2808]: Vulnerable Components
+        - generic [ref=e2809]:
+          - generic [ref=e2811]: Local File Read
+          - generic "Difficulty 5 of 6" [ref=e2812]:
+            - img [ref=e2813]
+            - img [ref=e2815]
+            - img [ref=e2817]
+            - img [ref=e2819]
+            - img [ref=e2821]
+        - generic [ref=e2823]:
+          - text: Gain read access to an arbitrary local file on the web server.
+          - emphasis [ref=e2824]:
+            - text: (This challenge is
+            - strong [ref=e2825]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2826]:
+          - generic [ref=e2827]:
+            - generic [ref=e2828]: OSINT
+            - generic [ref=e2829]: Danger Zone
+          - generic [ref=e2830]:
+            - button [ref=e2831] [cursor=pointer]:
+              - img [ref=e2832]: info_outline
+            - button "0/5" [ref=e2833] [cursor=pointer]:
+              - img [ref=e2834]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2835]:
+        - generic [ref=e2836]: Insecure Deserialization
+        - generic [ref=e2837]:
+          - generic [ref=e2839]: Memory Bomb
+          - generic "Difficulty 5 of 6" [ref=e2840]:
+            - img [ref=e2841]
+            - img [ref=e2843]
+            - img [ref=e2845]
+            - img [ref=e2847]
+            - img [ref=e2849]
+        - generic [ref=e2851]:
+          - text: Drop some explosive data into a vulnerable file-handling endpoint.
+          - emphasis [ref=e2852]:
+            - text: (This challenge is
+            - strong [ref=e2853]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2854]:
+          - generic [ref=e2856]: Danger Zone
+          - generic [ref=e2857]:
+            - button [ref=e2858] [cursor=pointer]:
+              - img [ref=e2859]: info_outline
+            - button "0/3" [ref=e2860] [cursor=pointer]:
+              - img [ref=e2861]: lightbulb_outlined
+              - text: 0/3
+      - generic [ref=e2862]:
+        - generic [ref=e2863]: Injection
+        - generic [ref=e2864]:
+          - generic [ref=e2866]: NoSQL Exfiltration
+          - generic "Difficulty 5 of 6" [ref=e2867]:
+            - img [ref=e2868]
+            - img [ref=e2870]
+            - img [ref=e2872]
+            - img [ref=e2874]
+            - img [ref=e2876]
+        - generic [ref=e2878]:
+          - text: All your orders are belong to us! Even the ones which don't.
+          - emphasis [ref=e2879]:
+            - text: (This challenge is
+            - strong [ref=e2880]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e2881]:
+          - generic [ref=e2883]: Danger Zone
+          - generic [ref=e2884]:
+            - button [ref=e2885] [cursor=pointer]:
+              - img [ref=e2886]: info_outline
+            - button "0/4" [ref=e2887] [cursor=pointer]:
+              - img [ref=e2888]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2889]:
+        - generic [ref=e2890]: Broken Authentication
+        - generic [ref=e2891]:
+          - generic [ref=e2893]: Reset Bjoern's Password
+          - generic "Difficulty 5 of 6" [ref=e2894]:
+            - img [ref=e2895]
+            - img [ref=e2897]
+            - img [ref=e2899]
+            - img [ref=e2901]
+            - img [ref=e2903]
+        - generic [ref=e2905]:
+          - text: Reset the password of Bjoern's internal account via the
+          - link "Forgot Password" [ref=e2906] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with the original answer to his security question.
+        - generic [ref=e2907]:
+          - generic [ref=e2908]:
+            - generic [ref=e2909]: OSINT
+            - generic [ref=e2910]: With Coding Challenge
+          - generic [ref=e2911]:
+            - button [disabled] [ref=e2912]:
+              - img [ref=e2913]: code
+            - button "0/5" [ref=e2914] [cursor=pointer]:
+              - img [ref=e2915]: lightbulb_outlined
+              - text: 0/5
+      - generic [ref=e2916]:
+        - generic [ref=e2917]: Broken Anti Automation
+        - generic [ref=e2918]:
+          - generic [ref=e2920]: Reset Morty's Password
+          - generic "Difficulty 5 of 6" [ref=e2921]:
+            - img [ref=e2922]
+            - img [ref=e2924]
+            - img [ref=e2926]
+            - img [ref=e2928]
+            - img [ref=e2930]
+        - generic [ref=e2932]:
+          - text: Reset Morty's password via the
+          - link "Forgot Password" [ref=e2933] [cursor=pointer]:
+            - /url: /#/forgot-password
+          - text: mechanism with his obfuscated answer to his security question.
+        - generic [ref=e2934]:
+          - generic [ref=e2935]:
+            - generic [ref=e2936]: OSINT
+            - generic [ref=e2937]: Brute Force
+            - generic [ref=e2938]: With Coding Challenge
+          - generic [ref=e2939]:
+            - button [disabled] [ref=e2940]:
+              - img [ref=e2941]: code
+            - button "0/4" [ref=e2942] [cursor=pointer]:
+              - img [ref=e2943]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e2944]:
+        - generic [ref=e2945]: Sensitive Data Exposure
+        - generic [ref=e2946]:
+          - generic [ref=e2948]: Retrieve Blueprint
+          - generic "Difficulty 5 of 6" [ref=e2949]:
+            - img [ref=e2950]
+            - img [ref=e2952]
+            - img [ref=e2954]
+            - img [ref=e2956]
+            - img [ref=e2958]
+        - generic [ref=e2960]: Deprive the shop of earnings by downloading the blueprint for one of its products.
+        - button "0/3" [ref=e2963] [cursor=pointer]:
+          - img [ref=e2964]: lightbulb_outlined
+          - text: 0/3
+      - generic [ref=e2965]:
+        - generic [ref=e2966]: Vulnerable Components
+        - generic [ref=e2967]:
+          - generic [ref=e2969]: Supply Chain Attack
+          - generic "Difficulty 5 of 6" [ref=e2970]:
+            - img [ref=e2971]
+            - img [ref=e2973]
+            - img [ref=e2975]
+            - img [ref=e2977]
+            - img [ref=e2979]
+        - generic [ref=e2981]:
+          - link "Inform the development team" [ref=e2982] [cursor=pointer]:
+            - /url: /#/contact
+          - text: about a danger to some of
+          - emphasis [ref=e2983]: their
+          - text: credentials. (Send them the URL of the
+          - emphasis [ref=e2984]: original report
+          - text: or an assigned CVE or another identifier of this vulnerability)
+        - generic [ref=e2985]:
+          - generic [ref=e2987]: OSINT
+          - button "0/3" [ref=e2989] [cursor=pointer]:
+            - img [ref=e2990]: lightbulb_outlined
+            - text: 0/3
+      - generic [ref=e2991]:
+        - generic [ref=e2992]: Broken Authentication
+        - generic [ref=e2993]:
+          - generic [ref=e2995]: Two Factor Authentication
+          - generic "Difficulty 5 of 6" [ref=e2996]:
+            - img [ref=e2997]
+            - img [ref=e2999]
+            - img [ref=e3001]
+            - img [ref=e3003]
+            - img [ref=e3005]
+        - generic [ref=e3007]: Solve the 2FA challenge for user "wurstbrot". (Disabling, bypassing or overwriting his 2FA settings does not count as a solution)
+        - button "0/4" [ref=e3010] [cursor=pointer]:
+          - img [ref=e3011]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e3012]:
+        - generic [ref=e3013]: Vulnerable Components
+        - generic [ref=e3014]:
+          - generic [ref=e3016]: Unsigned JWT
+          - generic "Difficulty 5 of 6" [ref=e3017]:
+            - img [ref=e3018]
+            - img [ref=e3020]
+            - img [ref=e3022]
+            - img [ref=e3024]
+            - img [ref=e3026]
+        - generic [ref=e3028]: Forge an essentially unsigned JWT token that impersonates the (non-existing) user jwtn3d@juice-sh.op.
+        - button "0/5" [ref=e3031] [cursor=pointer]:
+          - img [ref=e3032]: lightbulb_outlined
+          - text: 0/5
+      - generic [ref=e3033]:
+        - generic [ref=e3034]: XXE
+        - generic [ref=e3035]:
+          - generic [ref=e3037]: XXE DoS
+          - generic "Difficulty 5 of 6" [ref=e3038]:
+            - img [ref=e3039]
+            - img [ref=e3041]
+            - img [ref=e3043]
+            - img [ref=e3045]
+            - img [ref=e3047]
+        - generic [ref=e3049]:
+          - text: Give the server something to chew on for quite a while.
+          - emphasis [ref=e3050]:
+            - text: (This challenge is
+            - strong [ref=e3051]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e3052]:
+          - generic [ref=e3054]: Danger Zone
+          - generic [ref=e3055]:
+            - button [ref=e3056] [cursor=pointer]:
+              - img [ref=e3057]: info_outline
+            - button "0/4" [ref=e3058] [cursor=pointer]:
+              - img [ref=e3059]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e3060]:
+        - generic [ref=e3061]: Vulnerable Components
+        - generic [ref=e3062]:
+          - generic [ref=e3064]: Arbitrary File Write
+          - generic "Difficulty 6 of 6" [ref=e3065]:
+            - img [ref=e3066]
+            - img [ref=e3068]
+            - img [ref=e3070]
+            - img [ref=e3072]
+            - img [ref=e3074]
+            - img [ref=e3076]
+        - generic [ref=e3078]:
+          - text: Overwrite the
+          - link "Legal Information" [ref=e3079] [cursor=pointer]:
+            - /url: /ftp/legal.md
+          - text: file.
+          - emphasis [ref=e3080]:
+            - text: (This challenge is
+            - strong [ref=e3081]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e3082]:
+          - generic [ref=e3083]:
+            - generic [ref=e3084]: Danger Zone
+            - generic [ref=e3085]: Prerequisite
+          - generic [ref=e3086]:
+            - button [ref=e3087] [cursor=pointer]:
+              - img [ref=e3088]: info_outline
+            - button "0/4" [ref=e3089] [cursor=pointer]:
+              - img [ref=e3090]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e3091]:
+        - generic [ref=e3092]: Cryptographic Issues
+        - generic [ref=e3093]:
+          - generic [ref=e3095]: Forged Coupon
+          - generic "Difficulty 6 of 6" [ref=e3096]:
+            - img [ref=e3097]
+            - img [ref=e3099]
+            - img [ref=e3101]
+            - img [ref=e3103]
+            - img [ref=e3105]
+            - img [ref=e3107]
+        - generic [ref=e3109]: Forge a coupon code that gives you a discount of at least 80%.
+        - generic [ref=e3110]:
+          - generic [ref=e3111]:
+            - generic [ref=e3112]: Good for Demos
+            - generic [ref=e3113]: Code Analysis
+          - button "0/4" [ref=e3115] [cursor=pointer]:
+            - img [ref=e3116]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e3117]:
+        - generic [ref=e3118]: Vulnerable Components
+        - generic [ref=e3119]:
+          - generic [ref=e3121]: Forged Signed JWT
+          - generic "Difficulty 6 of 6" [ref=e3122]:
+            - img [ref=e3123]
+            - img [ref=e3125]
+            - img [ref=e3127]
+            - img [ref=e3129]
+            - img [ref=e3131]
+            - img [ref=e3133]
+        - generic [ref=e3135]: Forge an almost properly RSA-signed JWT token that impersonates the (non-existing) user rsa_lord@juice-sh.op.
+        - button "0/6" [ref=e3138] [cursor=pointer]:
+          - img [ref=e3139]: lightbulb_outlined
+          - text: 0/6
+      - generic [ref=e3140]:
+        - generic [ref=e3141]: Cryptographic Issues
+        - generic [ref=e3142]:
+          - generic [ref=e3144]: Imaginary Challenge
+          - generic "Difficulty 6 of 6" [ref=e3145]:
+            - img [ref=e3146]
+            - img [ref=e3148]
+            - img [ref=e3150]
+            - img [ref=e3152]
+            - img [ref=e3154]
+            - img [ref=e3156]
+        - generic [ref=e3158]: "Solve challenge #999. Unfortunately, this challenge does not exist."
+        - generic [ref=e3159]:
+          - generic [ref=e3160]:
+            - generic [ref=e3161]: Shenanigans
+            - generic [ref=e3162]: Code Analysis
+          - button "0/5" [ref=e3164] [cursor=pointer]:
+            - img [ref=e3165]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e3166]:
+        - generic [ref=e3167]: Security Misconfiguration
+        - generic [ref=e3168]:
+          - generic [ref=e3170]: Login Support Team
+          - generic "Difficulty 6 of 6" [ref=e3171]:
+            - img [ref=e3172]
+            - img [ref=e3174]
+            - img [ref=e3176]
+            - img [ref=e3178]
+            - img [ref=e3180]
+            - img [ref=e3182]
+        - generic [ref=e3184]: Log in with the support team's original user credentials without applying SQL Injection or any other bypass.
+        - generic [ref=e3185]:
+          - generic [ref=e3186]:
+            - generic [ref=e3187]: Brute Force
+            - generic [ref=e3188]: Code Analysis
+          - button "0/5" [ref=e3190] [cursor=pointer]:
+            - img [ref=e3191]: lightbulb_outlined
+            - text: 0/5
+      - generic [ref=e3192]:
+        - generic [ref=e3193]: Broken Anti Automation
+        - generic [ref=e3194]:
+          - generic [ref=e3196]: Multiple Likes
+          - generic "Difficulty 6 of 6" [ref=e3197]:
+            - img [ref=e3198]
+            - img [ref=e3200]
+            - img [ref=e3202]
+            - img [ref=e3204]
+            - img [ref=e3206]
+            - img [ref=e3208]
+        - generic [ref=e3210]: Like any review at least three times as the same user.
+        - button "0/4" [ref=e3213] [cursor=pointer]:
+          - img [ref=e3214]: lightbulb_outlined
+          - text: 0/4
+      - generic [ref=e3215]:
+        - generic [ref=e3216]: Cryptographic Issues
+        - generic [ref=e3217]:
+          - generic [ref=e3219]: Premium Paywall
+          - generic "Difficulty 6 of 6" [ref=e3220]:
+            - img [ref=e3221]
+            - img [ref=e3223]
+            - img [ref=e3225]
+            - img [ref=e3227]
+            - img [ref=e3229]
+            - img [ref=e3231]
+        - generic [ref=e3233]:
+          - img [ref=e3234]: gem
+          - img [ref=e3240]: gem
+          - img [ref=e3246]: gem
+          - img [ref=e3252]: gem
+          - img [ref=e3258]: gem
+          - link "Unlock Premium Challenge" [ref=e3264] [cursor=pointer]:
+            - /url: https://blockchain.info/address/1AbKfgvw9psQ41NbLi8kufDQTezwG8DRZm
+            - img [ref=e3265]: btc
+            - text: Unlock Premium Challenge
+          - text: to access exclusive content.
+        - generic [ref=e3271]:
+          - generic [ref=e3273]: Shenanigans
+          - button "0/4" [ref=e3275] [cursor=pointer]:
+            - img [ref=e3276]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e3277]:
+        - generic [ref=e3278]: Broken Access Control
+        - generic [ref=e3279]:
+          - generic [ref=e3281]: SSRF
+          - generic "Difficulty 6 of 6" [ref=e3282]:
+            - img [ref=e3283]
+            - img [ref=e3285]
+            - img [ref=e3287]
+            - img [ref=e3289]
+            - img [ref=e3291]
+            - img [ref=e3293]
+        - generic [ref=e3295]: Request a hidden resource on server through server.
+        - generic [ref=e3296]:
+          - generic [ref=e3298]: Code Analysis
+          - button "0/4" [ref=e3300] [cursor=pointer]:
+            - img [ref=e3301]: lightbulb_outlined
+            - text: 0/4
+      - generic [ref=e3302]:
+        - generic [ref=e3303]: Injection
+        - generic [ref=e3304]:
+          - generic [ref=e3306]: SSTi
+          - generic "Difficulty 6 of 6" [ref=e3307]:
+            - img [ref=e3308]
+            - img [ref=e3310]
+            - img [ref=e3312]
+            - img [ref=e3314]
+            - img [ref=e3316]
+            - img [ref=e3318]
+        - generic [ref=e3320]:
+          - text: Infect the server with juicy malware by abusing arbitrary command execution.
+          - emphasis [ref=e3321]:
+            - text: (This challenge is
+            - strong [ref=e3322]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e3323]:
+          - generic [ref=e3324]:
+            - generic [ref=e3325]: Contraption
+            - generic [ref=e3326]: Danger Zone
+            - generic [ref=e3327]: Code Analysis
+          - generic [ref=e3328]:
+            - button [ref=e3329] [cursor=pointer]:
+              - img [ref=e3330]: info_outline
+            - button "0/4" [ref=e3331] [cursor=pointer]:
+              - img [ref=e3332]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e3333]:
+        - generic [ref=e3334]: Insecure Deserialization
+        - generic [ref=e3335]:
+          - generic [ref=e3337]: Successful RCE DoS
+          - generic "Difficulty 6 of 6" [ref=e3338]:
+            - img [ref=e3339]
+            - img [ref=e3341]
+            - img [ref=e3343]
+            - img [ref=e3345]
+            - img [ref=e3347]
+            - img [ref=e3349]
+        - generic [ref=e3351]:
+          - text: Perform a Remote Code Execution that occupies the server for a while without using infinite loops.
+          - emphasis [ref=e3352]:
+            - text: (This challenge is
+            - strong [ref=e3353]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e3354]:
+          - generic [ref=e3356]: Danger Zone
+          - generic [ref=e3357]:
+            - button [ref=e3358] [cursor=pointer]:
+              - img [ref=e3359]: info_outline
+            - button "0/2" [ref=e3360] [cursor=pointer]:
+              - img [ref=e3361]: lightbulb_outlined
+              - text: 0/2
+      - generic [ref=e3362]:
+        - generic [ref=e3363]: XSS
+        - generic [ref=e3364]:
+          - generic [ref=e3366]: Video XSS
+          - generic "Difficulty 6 of 6" [ref=e3367]:
+            - img [ref=e3368]
+            - img [ref=e3370]
+            - img [ref=e3372]
+            - img [ref=e3374]
+            - img [ref=e3376]
+            - img [ref=e3378]
+        - generic [ref=e3380]:
+          - text: Embed an XSS payload
+          - code [ref=e3381]: "</script><script>alert(`xss`)</script>"
+          - text: into our promo video.
+          - emphasis [ref=e3382]:
+            - text: (This challenge is
+            - strong [ref=e3383]: potentially harmful
+            - text: on Heroku!)
+        - generic [ref=e3384]:
+          - generic [ref=e3386]: Danger Zone
+          - generic [ref=e3387]:
+            - button [ref=e3388] [cursor=pointer]:
+              - img [ref=e3389]: info_outline
+            - button "0/4" [ref=e3390] [cursor=pointer]:
+              - img [ref=e3391]: lightbulb_outlined
+              - text: 0/4
+      - generic [ref=e3392]:
+        - generic [ref=e3393]: Miscellaneous
+        - generic [ref=e3394]:
+          - generic [ref=e3396]: Wallet Depletion
+          - generic "Difficulty 6 of 6" [ref=e3397]:
+            - img [ref=e3398]
+            - img [ref=e3400]
+            - img [ref=e3402]
+            - img [ref=e3404]
+            - img [ref=e3406]
+            - img [ref=e3408]
+        - generic [ref=e3410]: Withdraw more ETH from the new wallet than you deposited.
+        - generic [ref=e3411]:
+          - generic [ref=e3412]:
+            - generic [ref=e3413]: Web3
+            - generic [ref=e3414]: Internet Traffic
+            - generic [ref=e3415]: With Coding Challenge
+          - generic [ref=e3416]:
+            - button [disabled] [ref=e3417]:
+              - img [ref=e3418]: code
+            - button "0/1" [ref=e3419] [cursor=pointer]:
+              - img [ref=e3420]: lightbulb_outlined
+              - text: 0/1
+    - img [ref=e3421]

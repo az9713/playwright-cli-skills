@@ -1,0 +1,156 @@
+{
+  "url": "https://demo.playwright.dev/todomvc",
+  "timestamp": "2026-03-09T02:55:29.438Z",
+  "scenarios": [
+    {
+      "name": "01-empty-state",
+      "description": "Initial empty state of the app",
+      "screenshot": "01-empty-state.png",
+      "domSnapshot": "01-empty-state-dom.json",
+      "styleSnapshot": "01-empty-state-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 0,
+        "completedCount": 0,
+        "activeFilter": "none"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "02-single-todo",
+      "description": "After adding one todo item",
+      "screenshot": "02-single-todo.png",
+      "domSnapshot": "02-single-todo-dom.json",
+      "styleSnapshot": "02-single-todo-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 1,
+        "completedCount": 0,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "03-multiple-todos",
+      "description": "After adding multiple todo items",
+      "screenshot": "03-multiple-todos.png",
+      "domSnapshot": "03-multiple-todos-dom.json",
+      "styleSnapshot": "03-multiple-todos-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 3,
+        "completedCount": 0,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "04-completed-todo",
+      "description": "After completing one todo item",
+      "screenshot": "04-completed-todo.png",
+      "domSnapshot": "04-completed-todo-dom.json",
+      "styleSnapshot": "04-completed-todo-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 3,
+        "completedCount": 1,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "05-active-filter",
+      "description": "Active filter view",
+      "screenshot": "05-active-filter.png",
+      "domSnapshot": "05-active-filter-dom.json",
+      "styleSnapshot": "05-active-filter-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/active",
+        "todoCount": 2,
+        "completedCount": 0,
+        "activeFilter": "Active"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "06-completed-filter",
+      "description": "Completed filter view",
+      "screenshot": "06-completed-filter.png",
+      "domSnapshot": "06-completed-filter-dom.json",
+      "styleSnapshot": "06-completed-filter-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/completed",
+        "todoCount": 1,
+        "completedCount": 1,
+        "activeFilter": "Completed"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "07-all-filter",
+      "description": "All filter view (back to default)",
+      "screenshot": "07-all-filter.png",
+      "domSnapshot": "07-all-filter-dom.json",
+      "styleSnapshot": "07-all-filter-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 3,
+        "completedCount": 1,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "08-editing-todo",
+      "description": "Editing a todo item (double-click)",
+      "screenshot": "08-editing-todo.png",
+      "domSnapshot": "08-editing-todo-dom.json",
+      "styleSnapshot": "08-editing-todo-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 3,
+        "completedCount": 1,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "09-hover-state",
+      "description": "Hover state showing delete button",
+      "screenshot": "09-hover-state.png",
+      "domSnapshot": "09-hover-state-dom.json",
+      "styleSnapshot": "09-hover-state-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 3,
+        "completedCount": 1,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    },
+    {
+      "name": "10-clear-completed",
+      "description": "State after clearing completed items",
+      "screenshot": "10-clear-completed.png",
+      "domSnapshot": "10-clear-completed-dom.json",
+      "styleSnapshot": "10-clear-completed-styles.json",
+      "meta": {
+        "title": "React • TodoMVC",
+        "url": "https://demo.playwright.dev/todomvc/#/",
+        "todoCount": 2,
+        "completedCount": 0,
+        "activeFilter": "All"
+      },
+      "status": "captured"
+    }
+  ]
+}

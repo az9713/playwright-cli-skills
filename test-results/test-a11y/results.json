@@ -1,0 +1,375 @@
+{
+  "url": "https://demo.playwright.dev/todomvc",
+  "timestamp": "2026-03-09T01:16:54.098Z",
+  "tests": [
+    {
+      "name": "axe: color-contrast",
+      "status": "FAIL",
+      "details": "Elements must meet minimum color contrast ratio thresholds (impact: serious) — 6 instance(s)",
+      "violations": [
+        {
+          "html": "<h1>todos</h1>",
+          "target": "h1",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #ebd7d7, background color: #f5f5f5, font size: 75.0pt (100px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<p>Double-click to edit a todo</p>",
+          "target": "p:nth-child(1)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Created by <a href=\"http://github.com/remojansen/\">Remo H. Jansen</a></p>",
+          "target": "p:nth-child(2)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://github.com/remojansen/\">Remo H. Jansen</a>",
+          "target": "a[href$=\"remojansen/\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Part of <a href=\"http://todomvc.com\">TodoMVC</a></p>",
+          "target": "p:nth-child(3)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://todomvc.com\">TodoMVC</a>",
+          "target": "a[href$=\"todomvc.com\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "name": "axe: landmark-one-main",
+      "status": "WARN",
+      "details": "Document should have one main landmark (impact: moderate) — 1 instance(s)",
+      "violations": [
+        {
+          "html": "<html lang=\"en\" data-framework=\"typescript\">",
+          "target": "html",
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "name": "axe: region",
+      "status": "WARN",
+      "details": "All page content should be contained by landmarks (impact: moderate) — 2 instance(s)",
+      "violations": [
+        {
+          "html": "<div style=\"background-color: #ffee5b; color: #444; padding: 0.75rem 1rem; text-align: center; border-bottom: 1px solid #cc0;\">This is just a demo of TodoMVC for testing, not the <a href=\"https://todomvc.com/\">real TodoMVC app.</a></div>",
+          "target": "body > div",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<section class=\"todoapp\"><div><header class=\"header\"><h1>todos</h1><input class=\"new-todo\" placeholder=\"What needs to be done?\" style=\"\"></header></div></section>",
+          "target": "section",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "name": "Keyboard: Tab focuses input",
+      "status": "WARN",
+      "details": "First Tab landed on <A> class=\"\"",
+      "violations": []
+    },
+    {
+      "name": "axe (with todos): color-contrast",
+      "status": "FAIL",
+      "details": "Elements must meet minimum color contrast ratio thresholds (impact: serious) — 9 instance(s)",
+      "violations": [
+        {
+          "html": "<h1>todos</h1>",
+          "target": "h1",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #ebd7d7, background color: #f5f5f5, font size: 75.0pt (100px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<a href=\"#/\" class=\"selected\">All</a>",
+          "target": ".selected",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"#/active\" class=\"\">Active</a>",
+          "target": "a[href$=\"#/active\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"#/completed\" class=\"\">Completed</a>",
+          "target": "a[href$=\"#/completed\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Double-click to edit a todo</p>",
+          "target": "p:nth-child(1)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Created by <a href=\"http://github.com/remojansen/\">Remo H. Jansen</a></p>",
+          "target": "p:nth-child(2)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://github.com/remojansen/\">Remo H. Jansen</a>",
+          "target": "a[href$=\"remojansen/\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Part of <a href=\"http://todomvc.com\">TodoMVC</a></p>",
+          "target": "p:nth-child(3)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://todomvc.com\">TodoMVC</a>",
+          "target": "a[href$=\"todomvc.com\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "name": "axe (with todos): landmark-one-main",
+      "status": "WARN",
+      "details": "Document should have one main landmark (impact: moderate) — 1 instance(s)",
+      "violations": [
+        {
+          "html": "<html lang=\"en\" data-framework=\"typescript\">",
+          "target": "html",
+          "failureSummary": "Fix all of the following:\n  Document does not have a main landmark"
+        }
+      ]
+    },
+    {
+      "name": "axe (with todos): region",
+      "status": "WARN",
+      "details": "All page content should be contained by landmarks (impact: moderate) — 11 instance(s)",
+      "violations": [
+        {
+          "html": "<div style=\"background-color: #ffee5b; color: #444; padding: 0.75rem 1rem; text-align: center; border-bottom: 1px solid #cc0;\">This is just a demo of TodoMVC for testing, not the <a href=\"https://todomvc.com/\">real TodoMVC app.</a></div>",
+          "target": "body > div",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<header class=\"header\"><h1>todos</h1><input class=\"new-todo\" placeholder=\"What needs to be done?\" style=\"\"></header>",
+          "target": "header",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<input id=\"toggle-all\" class=\"toggle-all\" type=\"checkbox\" style=\"\">",
+          "target": "#toggle-all",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<label for=\"toggle-all\">Mark all as complete</label>",
+          "target": "label[for=\"toggle-all\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<input aria-label=\"Toggle Todo\" class=\"toggle\" type=\"checkbox\" style=\"\">",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(1) > .view > .toggle[aria-label=\"Toggle Todo\"][type=\"checkbox\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<label data-testid=\"todo-title\">Buy groceries</label>",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(1) > .view > label[data-testid=\"todo-title\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<input aria-label=\"Toggle Todo\" class=\"toggle\" type=\"checkbox\" style=\"\">",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(2) > .view > .toggle[aria-label=\"Toggle Todo\"][type=\"checkbox\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<label data-testid=\"todo-title\">Walk the dog</label>",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(2) > .view > label[data-testid=\"todo-title\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<input aria-label=\"Toggle Todo\" class=\"toggle\" type=\"checkbox\" style=\"\">",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(3) > .view > .toggle[aria-label=\"Toggle Todo\"][type=\"checkbox\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<label data-testid=\"todo-title\">Read a book</label>",
+          "target": "li[data-testid=\"todo-item\"]:nth-child(3) > .view > label[data-testid=\"todo-title\"]",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        },
+        {
+          "html": "<footer class=\"footer\"><span data-testid=\"todo-count\" class=\"todo-count\"><strong>3</strong> items left</span><ul class=\"filters\"><li><a href=\"#/\" class=\"selected\">All</a></li> <li><a href=\"#/active\" class=\"\">Active</a></li> <li><a href=\"#/completed\" class=\"\">Completed</a></li></ul></footer>",
+          "target": ".footer",
+          "failureSummary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+        }
+      ]
+    },
+    {
+      "name": "Focus indicator visible",
+      "status": "WARN",
+      "details": "No visible focus indicator detected on <INPUT>. outline: rgb(0, 0, 0) none 0px, boxShadow: none",
+      "violations": []
+    },
+    {
+      "name": "Color contrast (WCAG AA)",
+      "status": "FAIL",
+      "details": "15 contrast violation(s) found.",
+      "violations": [
+        {
+          "html": "<h1>todos</h1>",
+          "target": "h1",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #ebd7d7, background color: #f5f5f5, font size: 75.0pt (100px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<p>Double-click to edit a todo</p>",
+          "target": "p:nth-child(1)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Created by <a href=\"http://github.com/remojansen/\">Remo H. Jansen</a></p>",
+          "target": "p:nth-child(2)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://github.com/remojansen/\">Remo H. Jansen</a>",
+          "target": "a[href$=\"remojansen/\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Part of <a href=\"http://todomvc.com\">TodoMVC</a></p>",
+          "target": "p:nth-child(3)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://todomvc.com\">TodoMVC</a>",
+          "target": "a[href$=\"todomvc.com\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<h1>todos</h1>",
+          "target": "h1",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.26 (foreground color: #ebd7d7, background color: #f5f5f5, font size: 75.0pt (100px), font weight: normal). Expected contrast ratio of 3:1"
+        },
+        {
+          "html": "<a href=\"#/\" class=\"selected\">All</a>",
+          "target": ".selected",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"#/active\" class=\"\">Active</a>",
+          "target": "a[href$=\"#/active\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"#/completed\" class=\"\">Completed</a>",
+          "target": "a[href$=\"#/completed\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.47 (foreground color: #777777, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Double-click to edit a todo</p>",
+          "target": "p:nth-child(1)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Created by <a href=\"http://github.com/remojansen/\">Remo H. Jansen</a></p>",
+          "target": "p:nth-child(2)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://github.com/remojansen/\">Remo H. Jansen</a>",
+          "target": "a[href$=\"remojansen/\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<p>Part of <a href=\"http://todomvc.com\">TodoMVC</a></p>",
+          "target": "p:nth-child(3)",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "html": "<a href=\"http://todomvc.com\">TodoMVC</a>",
+          "target": "a[href$=\"todomvc.com\"]",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.68 (foreground color: #bfbfbf, background color: #f5f5f5, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "name": "Document language attribute",
+      "status": "PASS",
+      "details": "<html lang=\"en\">",
+      "violations": []
+    },
+    {
+      "name": "Single H1 heading",
+      "status": "PASS",
+      "details": "Found 1 H1: \"todos\"",
+      "violations": []
+    },
+    {
+      "name": "Heading hierarchy",
+      "status": "PASS",
+      "details": "Headings: H1",
+      "violations": []
+    },
+    {
+      "name": "Main landmark",
+      "status": "WARN",
+      "details": "Landmarks found: header, footer",
+      "violations": []
+    },
+    {
+      "name": "Skip navigation link",
+      "status": "WARN",
+      "details": "No skip navigation link found.",
+      "violations": []
+    },
+    {
+      "name": "Form input labels",
+      "status": "FAIL",
+      "details": "1 input(s) missing labels: <INPUT type=\"text\" placeholder=\"What needs to be done?\">",
+      "violations": []
+    },
+    {
+      "name": "Image alt text",
+      "status": "PASS",
+      "details": "No images on page — not applicable.",
+      "violations": []
+    },
+    {
+      "name": "Filter active state indication",
+      "status": "PASS",
+      "details": "Selected filter: \"Active\" (class: selected)",
+      "violations": []
+    },
+    {
+      "name": "axe (toggled): color-contrast",
+      "status": "FAIL",
+      "details": "Elements must meet minimum color contrast ratio thresholds (impact: serious) — 10 instance(s)",
+      "violations": []
+    },
+    {
+      "name": "axe (toggled): landmark-one-main",
+      "status": "WARN",
+      "details": "Document should have one main landmark (impact: moderate) — 1 instance(s)",
+      "violations": []
+    },
+    {
+      "name": "axe (toggled): region",
+      "status": "WARN",
+      "details": "All page content should be contained by landmarks (impact: moderate) — 12 instance(s)",
+      "violations": []
+    },
+    {
+      "name": "Reduced motion support",
+      "status": "PASS",
+      "details": "0 element(s) with animations/transitions detected in prefers-reduced-motion mode.",
+      "violations": []
+    },
+    {
+      "name": "Content at 200% zoom",
+      "status": "PASS",
+      "details": "0 element(s) with hidden overflow clipping at 200% zoom.",
+      "violations": []
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 5,
+    "warnings": 10
+  }
+}

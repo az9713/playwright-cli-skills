@@ -1,0 +1,217 @@
+{
+  "tag": "section",
+  "text": "todosMark all as completeWalk the dogRead a book2 items leftAll Active Completed",
+  "classes": "todoapp",
+  "childCount": 1,
+  "children": [
+    {
+      "tag": "div",
+      "text": "todosMark all as completeWalk the dogRead a book2 items leftAll Active Completed",
+      "classes": "",
+      "childCount": 3,
+      "children": [
+        {
+          "tag": "header",
+          "text": "todos",
+          "classes": "header",
+          "childCount": 2,
+          "children": [
+            {
+              "tag": "h1",
+              "text": "todos",
+              "classes": "",
+              "childCount": 0
+            },
+            {
+              "tag": "input",
+              "text": "",
+              "classes": "new-todo",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "text": "Mark all as completeWalk the dogRead a book",
+          "classes": "main",
+          "childCount": 3,
+          "children": [
+            {
+              "tag": "input",
+              "text": "",
+              "classes": "toggle-all",
+              "id": "toggle-all",
+              "childCount": 0
+            },
+            {
+              "tag": "label",
+              "text": "Mark all as complete",
+              "classes": "",
+              "childCount": 0
+            },
+            {
+              "tag": "ul",
+              "text": "Walk the dogRead a book",
+              "classes": "todo-list",
+              "childCount": 2,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "Walk the dog",
+                  "classes": "",
+                  "childCount": 2,
+                  "children": [
+                    {
+                      "tag": "div",
+                      "text": "Walk the dog",
+                      "classes": "view",
+                      "childCount": 3,
+                      "children": [
+                        {
+                          "tag": "input",
+                          "text": "",
+                          "classes": "toggle",
+                          "childCount": 0
+                        },
+                        {
+                          "tag": "label",
+                          "text": "Walk the dog",
+                          "classes": "",
+                          "childCount": 0
+                        },
+                        {
+                          "tag": "button",
+                          "text": "",
+                          "classes": "destroy",
+                          "childCount": 0
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "input",
+                      "text": "",
+                      "classes": "edit",
+                      "childCount": 0
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "text": "Read a book",
+                  "classes": "",
+                  "childCount": 2,
+                  "children": [
+                    {
+                      "tag": "div",
+                      "text": "Read a book",
+                      "classes": "view",
+                      "childCount": 3,
+                      "children": [
+                        {
+                          "tag": "input",
+                          "text": "",
+                          "classes": "toggle",
+                          "childCount": 0
+                        },
+                        {
+                          "tag": "label",
+                          "text": "Read a book",
+                          "classes": "",
+                          "childCount": 0
+                        },
+                        {
+                          "tag": "button",
+                          "text": "",
+                          "classes": "destroy",
+                          "childCount": 0
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "input",
+                      "text": "",
+                      "classes": "edit",
+                      "childCount": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "footer",
+          "text": "2 items leftAll Active Completed",
+          "classes": "footer",
+          "childCount": 2,
+          "children": [
+            {
+              "tag": "span",
+              "text": "2 items left",
+              "classes": "todo-count",
+              "childCount": 1,
+              "children": [
+                {
+                  "tag": "strong",
+                  "text": "2",
+                  "classes": "",
+                  "childCount": 0
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "text": "All Active Completed",
+              "classes": "filters",
+              "childCount": 3,
+              "children": [
+                {
+                  "tag": "li",
+                  "text": "All",
+                  "classes": "",
+                  "childCount": 1,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "All",
+                      "classes": "selected",
+                      "childCount": 0
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "text": "Active",
+                  "classes": "",
+                  "childCount": 1,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Active",
+                      "classes": "",
+                      "childCount": 0
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "text": "Completed",
+                  "classes": "",
+                  "childCount": 1,
+                  "children": [
+                    {
+                      "tag": "a",
+                      "text": "Completed",
+                      "classes": "",
+                      "childCount": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

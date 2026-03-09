@@ -1,0 +1,266 @@
+{
+  "url": "https://tailwindcss.com",
+  "timestamp": "2026-03-09T02:08:28.936Z",
+  "tests": [
+    {
+      "id": "TC-DC1",
+      "name": "Color palette — max unique colors",
+      "status": "FAIL",
+      "details": "221 unique colors found (target <=15). Too many unique colors suggest inconsistent design tokens.",
+      "values": [
+        "rgb(0, 0, 0)",
+        "lab(1.90334 0.278696 -5.48866)",
+        "lab(47.7841 -0.393182 -10.0268)",
+        "lab(35.164 -9.57692 -34.4068)",
+        "oklab(0 0 0 / 0.2)",
+        "lab(35.6337 -1.58697 -10.8425)",
+        "lab(63.3038 -18.433 -51.0407)",
+        "rgb(255, 255, 255)",
+        "oklab(0.129999 -0.00404751 -0.027702 / 0.5)",
+        "lab(65.5349 -2.25151 -14.5072)",
+        "lab(64.5597 64.3615 -12.7988)",
+        "lab(84.7652 -1.94535 -7.93337)",
+        "lab(80.3307 -20.2945 -31.385)",
+        "lab(98.1434 -0.369519 -1.05966)",
+        "lab(56.9303 76.8162 -8.07021)",
+        "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+        "lab(49.5493 79.8381 2.31768)",
+        "lab(77.8308 38.525 -10.5394)",
+        "lab(90.7612 -33.1343 -0.542295)",
+        "lab(95.1845 -17.4212 -0.425422)",
+        "lab(86.15 -4.04379 -21.0797)",
+        "lab(16.1051 -1.18239 -11.7533)",
+        "lab(27.1134 -0.956401 -12.3224)",
+        "oklab(0.129999 -0.00404751 -0.027702 / 0.75)",
+        "lab(56.4256 83.132 -64.639)",
+        "oklab(0.129999 -0.00404751 -0.027702 / 0.05)",
+        "oklab(0.129999 -0.00404751 -0.027702 / 0.02)",
+        "oklab(0.745991 -0.0970495 -0.127188 / 0.1)",
+        "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+        "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)"
+      ]
+    },
+    {
+      "id": "TC-DC2",
+      "name": "Brand colors consistent across pages",
+      "status": "PASS",
+      "details": "Primary colors appear consistently across tested pages",
+      "values": null
+    },
+    {
+      "id": "TC-DC3",
+      "name": "Font families — max 3 unique",
+      "status": "PASS",
+      "details": "2 font families: inter, plexMono",
+      "values": null
+    },
+    {
+      "id": "TC-DC4",
+      "name": "Font size scale — consistent",
+      "status": "WARN",
+      "details": "13 unique font sizes (target <=10). Consider consolidating.",
+      "values": [
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        24,
+        30,
+        36,
+        40,
+        96
+      ]
+    },
+    {
+      "id": "TC-DC5",
+      "name": "Font weights consistent",
+      "status": "PASS",
+      "details": "4 unique weights: 400, 500, 600, 700",
+      "values": null
+    },
+    {
+      "id": "TC-DC6",
+      "name": "Line heights — consistent ratio",
+      "status": "WARN",
+      "details": "16 unique line-height ratios (target <=5): 1, 1.2, 1.33, 1.43, 1.5, 1.56, 1.6, 1.65, 1.67, 1.71...",
+      "values": null
+    },
+    {
+      "id": "TC-DC7",
+      "name": "Spacing scale — consistent",
+      "status": "FAIL",
+      "details": "78 unique spacing values (target <=20). Ad-hoc spacing suggests no design system.",
+      "values": null
+    },
+    {
+      "id": "TC-DC8",
+      "name": "Border radius consistent",
+      "status": "FAIL",
+      "details": "13 unique border-radius values (target <=5)",
+      "values": null
+    },
+    {
+      "id": "TC-DC9",
+      "name": "Shadow styles consistent",
+      "status": "WARN",
+      "details": "18 unique box-shadow values (target <=5). Consider standardizing shadow tokens.",
+      "values": null
+    },
+    {
+      "id": "TC-DC10",
+      "name": "Icon sizing consistent",
+      "status": "WARN",
+      "details": "13 unique icon sizes (target <=5): 159x20, 16x16, 5x5, 20x20, 10x10, 254x76, 112x72, 15x8, 72x72, 120x74",
+      "values": null
+    },
+    {
+      "id": "TC-DC11",
+      "name": "Buttons — same style for same type",
+      "status": "WARN",
+      "details": "35 buttons with 6 bg colors and 7 border-radius variants",
+      "values": null
+    },
+    {
+      "id": "TC-DC12",
+      "name": "Input fields — same height, padding, border",
+      "status": "PASS",
+      "details": "3 inputs, 2 heights, 2 paddings",
+      "values": null
+    },
+    {
+      "id": "TC-DC13",
+      "name": "Cards — consistent padding, shadow, radius",
+      "status": "PASS",
+      "details": "No card elements found",
+      "values": null
+    },
+    {
+      "id": "TC-DC14",
+      "name": "Navigation — same structure/style on all pages",
+      "status": "PASS",
+      "details": "Only 1 page with nav — consistent by default",
+      "values": null
+    },
+    {
+      "id": "TC-DC15",
+      "name": "Footer — identical across pages",
+      "status": "PASS",
+      "details": "Footer consistent across 4 pages",
+      "values": null
+    },
+    {
+      "id": "TC-DC16",
+      "name": "Headings — same style for same level",
+      "status": "WARN",
+      "details": "h1: 2 sizes (96px, 30px), 2 weights; h2: 3 sizes (40px, 18px, 16px), 3 weights; h3: 4 sizes (16px, 36px, 14px, 12px), 2 weights",
+      "values": null
+    },
+    {
+      "id": "TC-DC17",
+      "name": "Links — same color/underline treatment",
+      "status": "WARN",
+      "details": "40 links with 5 different colors",
+      "values": null
+    },
+    {
+      "id": "TC-DC18",
+      "name": "Alerts/badges — consistent colors",
+      "status": "PASS",
+      "details": "No alert/badge elements found",
+      "values": null
+    },
+    {
+      "id": "TC-DC19",
+      "name": "Avatar/image — consistent sizing",
+      "status": "PASS",
+      "details": "No avatar elements found",
+      "values": null
+    },
+    {
+      "id": "TC-DC20",
+      "name": "Table styling — consistent",
+      "status": "PASS",
+      "details": "No tables found",
+      "values": null
+    },
+    {
+      "id": "TC-DC21",
+      "name": "Page layout — consistent content width",
+      "status": "PASS",
+      "details": "No main content container found",
+      "values": null
+    },
+    {
+      "id": "TC-DC22",
+      "name": "Header height — same on all pages",
+      "status": "PASS",
+      "details": "Header height: 7500px",
+      "values": null
+    },
+    {
+      "id": "TC-DC23",
+      "name": "Sidebar width — consistent",
+      "status": "PASS",
+      "details": "No sidebar found",
+      "values": null
+    },
+    {
+      "id": "TC-DC24",
+      "name": "Content padding — same on all pages",
+      "status": "PASS",
+      "details": "No main content padding found",
+      "values": null
+    },
+    {
+      "id": "TC-DC25",
+      "name": "Background colors — consistent page backgrounds",
+      "status": "PASS",
+      "details": "Body backgrounds: rgba(0, 0, 0, 0)",
+      "values": null
+    },
+    {
+      "id": "TC-DC26",
+      "name": "Loading patterns — same spinner/skeleton",
+      "status": "PASS",
+      "details": "No loading indicators visible (normal for loaded pages)",
+      "values": null
+    },
+    {
+      "id": "TC-DC27",
+      "name": "Error patterns — same error style",
+      "status": "PASS",
+      "details": "No error states visible (expected for working pages)",
+      "values": null
+    },
+    {
+      "id": "TC-DC28",
+      "name": "Empty state patterns — consistent",
+      "status": "PASS",
+      "details": "Empty state patterns found on 1 pages",
+      "values": null
+    },
+    {
+      "id": "TC-DC29",
+      "name": "Animation patterns — same easing/duration",
+      "status": "PASS",
+      "details": "3 transition durations, 2 timing functions",
+      "values": null
+    },
+    {
+      "id": "TC-DC30",
+      "name": "Responsive breakpoints — same across pages",
+      "status": "PASS",
+      "details": "No CSS media query breakpoints detected (may use external stylesheets)",
+      "values": null
+    }
+  ],
+  "summary": {
+    "passed": 20,
+    "failed": 3,
+    "warnings": 7
+  }
+}

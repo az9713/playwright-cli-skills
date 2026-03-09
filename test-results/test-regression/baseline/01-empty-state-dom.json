@@ -1,0 +1,36 @@
+{
+  "tag": "section",
+  "text": "todos",
+  "classes": "todoapp",
+  "childCount": 1,
+  "children": [
+    {
+      "tag": "div",
+      "text": "todos",
+      "classes": "",
+      "childCount": 1,
+      "children": [
+        {
+          "tag": "header",
+          "text": "todos",
+          "classes": "header",
+          "childCount": 2,
+          "children": [
+            {
+              "tag": "h1",
+              "text": "todos",
+              "classes": "",
+              "childCount": 0
+            },
+            {
+              "tag": "input",
+              "text": "",
+              "classes": "new-todo",
+              "childCount": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

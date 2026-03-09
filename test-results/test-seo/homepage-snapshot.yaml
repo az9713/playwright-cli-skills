@@ -1,0 +1,242 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - button "Play" [ref=e5] [cursor=pointer]:
+        - img [ref=e7]
+      - heading "Wikipedia 25 years of the free encyclopedia" [level=1] [ref=e10]:
+        - generic [ref=e11]: Wikipedia
+        - strong [ref=e12]: 25 years of the free encyclopedia
+    - navigation "Top languages" [ref=e13]:
+      - link "English 7,141,000+ articles" [ref=e15] [cursor=pointer]:
+        - /url: //en.wikipedia.org/
+        - strong [ref=e16]: English
+        - generic [ref=e17]: 7,141,000+ articles
+      - link "日本語 1,491,000+ 記事" [ref=e19] [cursor=pointer]:
+        - /url: //ja.wikipedia.org/
+        - strong [ref=e20]: 日本語
+        - generic [ref=e21]: 1,491,000+ 記事
+      - link "Deutsch 3.099.000+ Artikel" [ref=e23] [cursor=pointer]:
+        - /url: //de.wikipedia.org/
+        - strong [ref=e24]: Deutsch
+        - generic [ref=e25]: 3.099.000+ Artikel
+      - link "Русский 2 087 000+ статей" [ref=e27] [cursor=pointer]:
+        - /url: //ru.wikipedia.org/
+        - strong [ref=e28]: Русский
+        - generic [ref=e29]: 2 087 000+ статей
+      - link "Français 2 740 000+ articles" [ref=e31] [cursor=pointer]:
+        - /url: //fr.wikipedia.org/
+        - strong [ref=e32]: Français
+        - generic [ref=e33]: 2 740 000+ articles
+      - link "Español 2.095.000+ artículos" [ref=e35] [cursor=pointer]:
+        - /url: //es.wikipedia.org/
+        - strong [ref=e36]: Español
+        - generic [ref=e37]: 2.095.000+ artículos
+      - link "Italiano 1.957.000+ voci" [ref=e39] [cursor=pointer]:
+        - /url: //it.wikipedia.org/
+        - strong [ref=e40]: Italiano
+        - generic [ref=e41]: 1.957.000+ voci
+      - link "中文 1,524,000+ 条目 / 條目" [ref=e43] [cursor=pointer]:
+        - /url: //zh.wikipedia.org/
+        - strong [ref=e44]: 中文
+        - generic [ref=e45]: 1,524,000+ 条目 / 條目
+      - link "Português 1.165.000+ artigos" [ref=e47] [cursor=pointer]:
+        - /url: //pt.wikipedia.org/
+        - strong [ref=e48]: Português
+        - generic [ref=e49]: 1.165.000+ artigos
+      - link "Polski 1 685 000+ haseł" [ref=e51] [cursor=pointer]:
+        - /url: //pl.wikipedia.org/
+        - strong [ref=e52]: Polski
+        - generic [ref=e53]: 1 685 000+ haseł
+    - generic [ref=e54]:
+      - button "Unlock birthday surprises on Wikipedia" [ref=e55] [cursor=pointer]
+      - generic [ref=e56]: Learn how to turn on Birthday mode so you and Baby Globe can explore Wikipedia together!
+    - search [ref=e57]:
+      - group [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]: Search Wikipedia
+          - searchbox "Search Wikipedia" [active] [ref=e62]
+          - generic [ref=e64]:
+            - generic [ref=e65]: en
+            - combobox "en" [ref=e66] [cursor=pointer]:
+              - option "Afrikaans"
+              - option "Shqip"
+              - option "العربية"
+              - option "Asturianu"
+              - option "Azərbaycanca"
+              - option "Български"
+              - option "閩南語 / Bân-lâm-gú"
+              - option "বাংলা"
+              - option "Беларуская"
+              - option "Català"
+              - option "Čeština"
+              - option "Cymraeg"
+              - option "Dansk"
+              - option "Deutsch"
+              - option "Eesti"
+              - option "Ελληνικά"
+              - option "English" [selected]
+              - option "Español"
+              - option "Esperanto"
+              - option "Euskara"
+              - option "فارسی"
+              - option "Français"
+              - option "Galego"
+              - option "한국어"
+              - option "Հայերեն"
+              - option "हिन्दी"
+              - option "Hrvatski"
+              - option "Bahasa Indonesia"
+              - option "Italiano"
+              - option "עברית"
+              - option "ქართული"
+              - option "Ladin"
+              - option "Latina"
+              - option "Latviešu"
+              - option "Lietuvių"
+              - option "Magyar"
+              - option "Македонски"
+              - option "Malagasy"
+              - option "मराठी"
+              - option "مصرى"
+              - option "Bahasa Melayu"
+              - option "Bahaso Minangkabau"
+              - option "မြန်မာဘာသာ"
+              - option "Nederlands"
+              - option "日本語"
+              - option "Norsk (bokmål)"
+              - option "Norsk (nynorsk)"
+              - option "Нохчийн"
+              - option "Oʻzbekcha / Ўзбекча"
+              - option "Polski"
+              - option "Português"
+              - option "Қазақша / Qazaqşa / قازاقشا"
+              - option "Română"
+              - option "Simple English"
+              - option "Sinugboanong Binisaya"
+              - option "Slovenčina"
+              - option "Slovenščina"
+              - option "Српски / Srpski"
+              - option "Srpskohrvatski / Српскохрватски"
+              - option "Suomi"
+              - option "Svenska"
+              - option "Kiswahili"
+              - option "தமிழ்"
+              - option "Татарча / Tatarça"
+              - option "తెలుగు"
+              - option "ภาษาไทย"
+              - option "Тоҷикӣ"
+              - option "تۆرکجه"
+              - option "Türkçe"
+              - option "Українська"
+              - option "اردو"
+              - option "Tiếng Việt"
+              - option "Winaray"
+              - option "中文"
+              - option "Русский"
+              - option "粵語"
+        - button "Search" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: Search
+    - navigation "All languages" [ref=e70]:
+      - button "Read Wikipedia in your language" [ref=e72] [cursor=pointer]: Read Wikipedia in your language
+    - separator [ref=e76]
+  - contentinfo [ref=e77]:
+    - generic [ref=e79]:
+      - generic [ref=e81]: Wikipedia is hosted by the Wikimedia Foundation, a non-profit organization that also hosts a range of other projects.
+      - link "You can support our work with a donation." [ref=e83] [cursor=pointer]:
+        - /url: https://donate.wikimedia.org/?wmf_medium=portal&wmf_campaign=portalFooter&wmf_source=portalFooter
+    - generic [ref=e86]:
+      - strong [ref=e88]:
+        - link "Download Wikipedia for Android or iOS" [ref=e89] [cursor=pointer]:
+          - /url: https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications
+      - paragraph [ref=e90]: Save your favorite articles to read offline, sync your reading lists across devices and customize your reading experience with the official Wikipedia app.
+      - list [ref=e91]:
+        - listitem [ref=e92]:
+          - link "Google Play Store" [ref=e93] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=org.wikipedia&referrer=utm_source%3Dportal%26utm_medium%3Dbutton%26anid%3Dadmob
+            - generic [ref=e94]: Google Play Store
+        - listitem [ref=e95]:
+          - link "Apple App Store" [ref=e96] [cursor=pointer]:
+            - /url: https://itunes.apple.com/app/apple-store/id324715238?pt=208305&ct=portal&mt=8
+            - generic [ref=e97]: Apple App Store
+    - generic [ref=e101]:
+      - checkbox "Birthday mode" [checked] [ref=e102]
+      - generic [ref=e106]: Birthday mode
+    - navigation "Other projects" [ref=e107]:
+      - link "Commons Free media collection" [ref=e109] [cursor=pointer]:
+        - /url: //commons.wikimedia.org/
+        - generic [ref=e112]:
+          - generic [ref=e113]: Commons
+          - generic [ref=e114]: Free media collection
+      - link "Wikivoyage Free travel guide" [ref=e116] [cursor=pointer]:
+        - /url: //www.wikivoyage.org/
+        - generic [ref=e119]:
+          - generic [ref=e120]: Wikivoyage
+          - generic [ref=e121]: Free travel guide
+      - link "Wiktionary Free dictionary" [ref=e123] [cursor=pointer]:
+        - /url: //www.wiktionary.org/
+        - generic [ref=e126]:
+          - generic [ref=e127]: Wiktionary
+          - generic [ref=e128]: Free dictionary
+      - link "Wikibooks Free textbooks" [ref=e130] [cursor=pointer]:
+        - /url: //www.wikibooks.org/
+        - generic [ref=e133]:
+          - generic [ref=e134]: Wikibooks
+          - generic [ref=e135]: Free textbooks
+      - link "Wikinews Free news source" [ref=e137] [cursor=pointer]:
+        - /url: //www.wikinews.org/
+        - generic [ref=e140]:
+          - generic [ref=e141]: Wikinews
+          - generic [ref=e142]: Free news source
+      - link "Wikidata Free knowledge base" [ref=e144] [cursor=pointer]:
+        - /url: //www.wikidata.org/
+        - generic [ref=e147]:
+          - generic [ref=e148]: Wikidata
+          - generic [ref=e149]: Free knowledge base
+      - link "Wikiversity Free learning resources" [ref=e151] [cursor=pointer]:
+        - /url: //www.wikiversity.org/
+        - generic [ref=e154]:
+          - generic [ref=e155]: Wikiversity
+          - generic [ref=e156]: Free learning resources
+      - link "Wikiquote Free quote compendium" [ref=e158] [cursor=pointer]:
+        - /url: //www.wikiquote.org/
+        - generic [ref=e161]:
+          - generic [ref=e162]: Wikiquote
+          - generic [ref=e163]: Free quote compendium
+      - link "MediaWiki Free & open wiki software" [ref=e165] [cursor=pointer]:
+        - /url: //www.mediawiki.org/
+        - generic [ref=e168]:
+          - generic [ref=e169]: MediaWiki
+          - generic [ref=e170]: Free & open wiki software
+      - link "Wikisource Free content library" [ref=e172] [cursor=pointer]:
+        - /url: //www.wikisource.org/
+        - generic [ref=e175]:
+          - generic [ref=e176]: Wikisource
+          - generic [ref=e177]: Free content library
+      - link "Wikispecies Free species directory" [ref=e179] [cursor=pointer]:
+        - /url: //species.wikimedia.org/
+        - generic [ref=e182]:
+          - generic [ref=e183]: Wikispecies
+          - generic [ref=e184]: Free species directory
+      - link "Wikifunctions Free function library" [ref=e186] [cursor=pointer]:
+        - /url: //www.wikifunctions.org/
+        - generic [ref=e189]:
+          - generic [ref=e190]: Wikifunctions
+          - generic [ref=e191]: Free function library
+      - link "Meta-Wiki Community coordination & documentation" [ref=e193] [cursor=pointer]:
+        - /url: //meta.wikimedia.org/
+        - generic [ref=e196]:
+          - generic [ref=e197]: Meta-Wiki
+          - generic [ref=e198]: Community coordination & documentation
+    - separator [ref=e199]
+    - paragraph [ref=e200]:
+      - generic [ref=e201]:
+        - text: This page is available under the
+        - link "Creative Commons Attribution-ShareAlike License" [ref=e202] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by-sa/4.0/
+        - text: •
+      - generic [ref=e203]:
+        - link "Terms of Use" [ref=e204] [cursor=pointer]:
+          - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+        - text: •
+      - link "Privacy Policy" [ref=e206] [cursor=pointer]:
+        - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy

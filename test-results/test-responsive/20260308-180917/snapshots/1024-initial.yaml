@@ -1,0 +1,803 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img [ref=e9]
+        - button "Select version of library" [ref=e12]:
+          - text: v4.2
+          - img [ref=e13]
+      - generic [ref=e15]:
+        - button "Ctrl K" [ref=e16]:
+          - img [ref=e17]
+          - generic [ref=e19]: Ctrl K
+        - link "Docs" [ref=e20] [cursor=pointer]:
+          - /url: /docs
+        - link "Blog" [ref=e21] [cursor=pointer]:
+          - /url: /blog
+        - link "Showcase" [ref=e22] [cursor=pointer]:
+          - /url: /showcase
+        - link "Sponsor" [ref=e23] [cursor=pointer]:
+          - /url: /sponsor
+        - link "Plus" [ref=e24] [cursor=pointer]:
+          - /url: /plus?ref=top
+          - text: Plus
+          - img [ref=e26]
+          - img [ref=e28]
+          - img [ref=e30]
+          - img [ref=e32]
+        - link "GitHub repository" [ref=e34] [cursor=pointer]:
+          - /url: https://github.com/tailwindlabs/tailwindcss
+          - img [ref=e35]
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - generic [ref=e1606]: text-6xl
+            - generic [ref=e43]: text-gray-950
+            - text: tracking-tighter
+            - generic [ref=e44]: text-balance
+          - heading "Rapidly build modern websites without ever leaving your HTML." [level=1] [ref=e46]
+          - generic [ref=e47]:
+            - text: text-lg
+            - generic [ref=e48]: text-gray-950
+            - text: font-medium
+          - paragraph [ref=e50]: A utility-first CSS framework packed with classes like flex, pt-4, text-center and rotate-90 that can be composed to build any design, directly in your markup.
+          - generic [ref=e52]:
+            - link "Get started" [ref=e53] [cursor=pointer]:
+              - /url: docs/installation
+            - button "Quick search Ctrl K" [ref=e54]:
+              - img [ref=e55]
+              - text: Quick search
+              - generic [ref=e57]: Ctrl K
+          - generic [ref=e59]:
+            - code [ref=e70]:
+              - code [ref=e71]:
+                - generic [ref=e72]:
+                  - text: <div class=
+                  - generic [ref=e73]:
+                    - text: "\"flex flex-col items-center"
+                    - generic [ref=e1612]: gap-6
+                    - generic [ref=e1613]: p-7
+                    - generic [ref=e1614]: md:flex-row
+                    - generic [ref=e1615]: md:gap-8
+                    - text: rounded-2xl"
+                  - text: ">"
+                - generic [ref=e74]: <div>
+                - generic [ref=e75]:
+                  - text: <img class=
+                  - generic [ref=e76]:
+                    - text: "\"size-48 shadow-xl"
+                    - generic [ref=e1616]: rounded-md
+                    - text: "\""
+                  - text: alt="" src="/img/cover.png" />
+                - generic [ref=e77]: </div>
+                - generic [ref=e78]:
+                  - text: <div class=
+                  - generic [ref=e79]:
+                    - text: "\"flex"
+                    - generic [ref=e1617]: items-center
+                    - generic [ref=e1618]: md:items-start
+                    - text: "\""
+                  - text: ">"
+                - generic [ref=e80]:
+                  - text: <span
+                  - generic [ref=e1619]: class="text-2xl font-medium"
+                  - text: ">Class Warfare</span>"
+                - generic [ref=e81]:
+                  - text: <span
+                  - generic [ref=e1620]: class="font-medium text-sky-500"
+                  - text: ">The Anti-Patterns</span>"
+                - generic [ref=e82]:
+                  - text: <span class=
+                  - generic [ref=e83]:
+                    - text: "\"flex"
+                    - generic [ref=e1621]: gap-2 font-medium text-gray-600 dark:text-gray-400
+                    - text: "\""
+                  - text: ">"
+                - generic [ref=e84]: <span>No. 4</span>
+                - generic [ref=e85]: <span>·</span>
+                - generic [ref=e86]: <span>2025</span>
+                - generic [ref=e87]: </span>
+                - generic [ref=e88]: </div>
+                - generic [ref=e89]: </div>
+            - generic [ref=e94]:
+              - generic [ref=e95]: Class Warfare
+              - generic [ref=e96]: The Anti-Patterns
+              - generic [ref=e97]:
+                - generic [ref=e98]: No. 4
+                - generic [ref=e99]: ·
+                - generic [ref=e100]: "2025"
+        - generic [ref=e101]:
+          - paragraph [ref=e103]: Sponsors
+          - heading "Supported by the best." [level=2] [ref=e105]
+          - generic [ref=e106]:
+            - text: text-base
+            - generic [ref=e107]: text-gray-950
+          - paragraph [ref=e109]: Tailwind is supported by incredible partners and sponsors who make it possible for a team of talented designers and engineers to maintain the framework full-time.
+          - link "Become a sponsor" [ref=e112] [cursor=pointer]:
+            - /url: /sponsors
+            - text: Become a sponsor
+            - img [ref=e113]
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Supabase logo" [ref=e119] [cursor=pointer]:
+                - /url: https://supabase.com/?utm_source=tailwindcss
+                - img "Supabase logo" [ref=e120]
+            - listitem [ref=e124]:
+              - link "Postmark logo" [ref=e125] [cursor=pointer]:
+                - /url: https://postmarkapp.com/?utm_source=tailwindcss
+                - img "Postmark logo" [ref=e126]
+            - listitem [ref=e133]:
+              - link "Railway logo" [ref=e134] [cursor=pointer]:
+                - /url: https://railway.com/?utm_medium=sponsor&utm_source=oss&utm_campaign=tailwind
+                - img "Railway logo" [ref=e135]
+            - listitem [ref=e138]:
+              - link "Macroscope logo" [ref=e139] [cursor=pointer]:
+                - /url: https://macroscope.com/?utm_source=tailwindcss
+                - img "Macroscope logo" [ref=e140]
+            - listitem [ref=e142]:
+              - link "SerpApi logo" [ref=e143] [cursor=pointer]:
+                - /url: https://serpapi.com/?utm_source=tailwindcss
+                - img "SerpApi logo" [ref=e144]
+            - listitem [ref=e147]:
+              - link "Base UI logo" [ref=e148] [cursor=pointer]:
+                - /url: https://base-ui.com/?utm_source=tailwindcss
+                - img "Base UI logo" [ref=e149]
+            - listitem [ref=e153]:
+              - link "Fin logo" [ref=e154] [cursor=pointer]:
+                - /url: http://fin.ai/?utm_source=tailwind&utm_medium=mindshare&utm_campaign=20260109-ungated-webpage-finlogo
+                - img "Fin logo" [ref=e155]
+            - listitem [ref=e157]:
+              - link "Google AI Studio logo" [ref=e158] [cursor=pointer]:
+                - /url: https://aistudio.google.com/?utm_source=tailwindcss
+                - img "Google AI Studio logo" [ref=e159]
+            - listitem [ref=e162]:
+              - link "TipTap logo" [ref=e163] [cursor=pointer]:
+                - /url: https://tiptap.dev/?utm_source=tailwindcss
+                - img "TipTap logo" [ref=e164]
+            - listitem [ref=e166]:
+              - link "Mux logo" [ref=e167] [cursor=pointer]:
+                - /url: https://mux.com/?utm_source=tailwindcss
+                - img "Mux logo" [ref=e168]
+            - listitem [ref=e170]:
+              - link "Clerk logo" [ref=e171] [cursor=pointer]:
+                - /url: https://go.clerk.com/tailwind?utm_source=tailwindcss
+                - img "Clerk logo" [ref=e172]
+            - listitem [ref=e177]:
+              - link "Unblocked logo" [ref=e178] [cursor=pointer]:
+                - /url: https://getunblocked.com/?utm_source=tailwindcss
+                - img "Unblocked logo" [ref=e179]
+            - listitem [ref=e186]:
+              - link "Lovable logo" [ref=e187] [cursor=pointer]:
+                - /url: https://lovable.dev/?utm_source=tailwindcss
+                - img "Lovable logo" [ref=e188]
+            - listitem [ref=e191]:
+              - link "Vercel logo" [ref=e192] [cursor=pointer]:
+                - /url: https://vercel.com/?utm_source=tailwindcss
+                - img "Vercel logo" [ref=e193]
+            - listitem [ref=e195]:
+              - link "Greptile logo" [ref=e196] [cursor=pointer]:
+                - /url: https://www.greptile.com/?utm_source=tailwind
+                - img "Greptile logo" [ref=e197]
+            - listitem [ref=e199]:
+              - link "Cursor logo" [ref=e200] [cursor=pointer]:
+                - /url: https://cursor.com?utm_source=tailwindcss
+                - img "Cursor logo" [ref=e201]
+            - listitem [ref=e203]:
+              - link "Resend logo" [ref=e204] [cursor=pointer]:
+                - /url: https://go.resend.com/tailwind?utm_source=tailwindcss
+                - img "Resend logo" [ref=e205]
+            - listitem [ref=e207]:
+              - link "ImageKit logo" [ref=e208] [cursor=pointer]:
+                - /url: https://imagekit.io/?utm_source=tailwindcss&utm_medium=referral&utm_campaign=logo-homepage
+                - img "ImageKit logo" [ref=e209]
+            - listitem [ref=e217]:
+              - link "Nutrient logo" [ref=e218] [cursor=pointer]:
+                - /url: https://www.nutrient.io/sdk/web?utm_source=tailwindcss
+                - img "Nutrient logo" [ref=e219]
+            - listitem [ref=e221]:
+              - link "Kiro logo" [ref=e222] [cursor=pointer]:
+                - /url: https://kiro.dev/?utm_source=tailwindcss
+                - img "Kiro logo" [ref=e223]
+            - listitem [ref=e227]:
+              - link "Profound logo" [ref=e228] [cursor=pointer]:
+                - /url: https://www.tryprofound.com?utm_source=tailwindcss
+                - img "Profound logo" [ref=e229]
+            - listitem [ref=e233]:
+              - link "Syntax logo" [ref=e234] [cursor=pointer]:
+                - /url: https://syntax.fm/?utm_source=tailwindcss
+                - img "Syntax logo" [ref=e235]
+            - listitem [ref=e237]:
+              - link "Sanity logo" [ref=e238] [cursor=pointer]:
+                - /url: https://sanity.io/?utm_source=tailwindcss
+                - img "Sanity logo" [ref=e239]
+            - listitem [ref=e242]:
+              - link "Webflow logo" [ref=e243] [cursor=pointer]:
+                - /url: https://webflow.com/?utm_source=tailwindcss
+                - img "Webflow logo" [ref=e244]
+            - listitem [ref=e253]:
+              - link "Polar logo" [ref=e254] [cursor=pointer]:
+                - /url: https://polar.sh/?utm_source=tailwindcss
+                - img "Polar logo" [ref=e255]
+            - listitem [ref=e260]:
+              - link "CodeRabbit logo" [ref=e261] [cursor=pointer]:
+                - /url: https://www.coderabbit.ai/?utm_source=tailwindcss
+                - img "CodeRabbit logo" [ref=e262]
+            - listitem [ref=e265]:
+              - link "Gumroad logo" [ref=e266] [cursor=pointer]:
+                - /url: https://gumroad.com/?utm_source=tailwindcss
+                - img "Gumroad logo" [ref=e267]
+            - listitem [ref=e269]:
+              - link "Open logo" [ref=e270] [cursor=pointer]:
+                - /url: https://open.cx/?utm_source=tailwindcss
+                - img "Open logo" [ref=e271]
+            - listitem [ref=e273]:
+              - link "Shopify logo" [ref=e274] [cursor=pointer]:
+                - /url: https://shopify.com/?utm_source=tailwindcss
+                - img "Shopify logo" [ref=e275]
+            - listitem [ref=e277]:
+              - link "Bolt logo" [ref=e278] [cursor=pointer]:
+                - /url: https://bolt.new/?utm_source=tailwindcss
+                - img "Bolt logo" [ref=e279]
+            - listitem [ref=e284]:
+              - link "Momentic logo" [ref=e285] [cursor=pointer]:
+                - /url: https://momentic.ai/?utm_source=tailwindcss
+                - img "Momentic logo" [ref=e286]
+            - listitem [ref=e288]:
+              - link "v0 logo" [ref=e289] [cursor=pointer]:
+                - /url: https://v0.app/?utm_source=tailwindcss
+                - img "v0 logo" [ref=e290]
+            - listitem [ref=e292]:
+              - link "Mintlify logo" [ref=e293] [cursor=pointer]:
+                - /url: https://www.mintlify.com/?utm_source=tailwindcss
+                - img "Mintlify logo" [ref=e294]
+            - listitem [ref=e298]:
+              - link "Graphite logo" [ref=e299] [cursor=pointer]:
+                - /url: https://graphite.dev/?utm_source=tailwindcss
+                - img "Graphite logo" [ref=e300]
+            - listitem [ref=e306]:
+              - link "Namespace logo" [ref=e307] [cursor=pointer]:
+                - /url: https://namespace.so/?utm_source=tailwindcss
+                - img "Namespace logo" [ref=e308]
+            - listitem [ref=e310]:
+              - link "Auth0 logo" [ref=e311] [cursor=pointer]:
+                - /url: https://auth0.com/?utm_source=tailwindcss
+                - img "Auth0 logo" [ref=e312]
+            - listitem [ref=e314]:
+              - link "Browserbase logo" [ref=e315] [cursor=pointer]:
+                - /url: https://www.browserbase.com/?utm_source=tailwindcss
+                - img "Browserbase logo" [ref=e316]
+            - listitem [ref=e321]:
+              - link "Bytebase logo" [ref=e322] [cursor=pointer]:
+                - /url: https://www.bytebase.com/?utm_source=tailwindcss
+                - img "Bytebase logo" [ref=e323]
+            - listitem [ref=e325]:
+              - link "Braintrust logo" [ref=e326] [cursor=pointer]:
+                - /url: https://www.braintrust.dev/?utm_source=tailwindcss
+                - img "Braintrust logo" [ref=e327]
+            - listitem [ref=e329]:
+              - link "Replit logo" [ref=e330] [cursor=pointer]:
+                - /url: https://replit.com/?utm_source=tailwindcss
+                - img "Replit logo" [ref=e331]
+        - generic [ref=e334]:
+          - paragraph [ref=e336]: Why Tailwind CSS?
+          - heading "Built for the modern web." [level=2] [ref=e338]
+          - generic [ref=e339]:
+            - text: text-base
+            - generic [ref=e340]: text-gray-950
+          - paragraph [ref=e342]: Tailwind is unapologetically modern, and takes advantage of all the latest and greatest CSS features to make the developer experience as enjoyable as possible.
+          - generic [ref=e344]:
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - img [ref=e348]
+                - generic [ref=e356]:
+                  - text: Responsive design
+                  - paragraph [ref=e357]: Okay, it’s not exactly cutting edge, but just throw a screen size in front of literally any utility to apply it at a specific breakpoint.
+              - generic [ref=e359]:
+                - generic [ref=e360]:
+                  - generic [ref=e364]: Mobile
+                  - generic [ref=e368]: sm
+                  - generic [ref=e372]: md
+                  - generic [ref=e376]: lg
+                  - generic [ref=e380]: xl
+                - generic [ref=e381]:
+                  - generic [ref=e384]:
+                    - generic [ref=e385]: Entire house
+                    - generic [ref=e386]:
+                      - generic [ref=e387]:
+                        - text: Beach House on Lake Huron
+                        - generic [ref=e388]:
+                          - generic [ref=e389]:
+                            - img [ref=e390]
+                            - generic [ref=e392]: "2.66"
+                          - generic [ref=e393]: (128 reviews)
+                          - generic [ref=e394]: ·
+                          - generic [ref=e395]: Bayfield, ON
+                      - button "Check availability" [ref=e1610]
+                    - generic [ref=e396]:
+                      - paragraph [ref=e397]: This sunny and spacious room is for those traveling light and looking for a comfy and cozy place to lay their head for a night...
+                      - generic [ref=e398]: Show more
+                  - generic "Drag to resize" [ref=e402]
+            - generic [ref=e403]:
+              - generic [ref=e404]:
+                - img [ref=e406]
+                - generic [ref=e412]:
+                  - text: Filters
+                  - paragraph [ref=e413]: What’s a website these days without a few backdrop blurs? Keep stacking filters until your designer asks you to please, please stop.
+              - generic [ref=e416]:
+                - generic [ref=e420]: blur-sm
+                - generic [ref=e424]: brightness-150
+                - generic [ref=e428]: grayscale
+                - generic [ref=e432]: contrast-150
+                - generic [ref=e436]: saturate-200
+                - generic [ref=e440]: sepia
+            - generic [ref=e446]:
+              - generic [ref=e447]:
+                - img [ref=e449]
+                - generic [ref=e461]:
+                  - text: Dark mode
+                  - paragraph [ref=e462]:
+                    - text: If you’re not a fan of burning your retinas, just stick
+                    - code [ref=e463]: "dark:"
+                    - text: in front of any color to apply it in dark mode.
+              - generic [ref=e467]:
+                - generic "Drag to resize" [ref=e469]:
+                  - img [ref=e470]
+                - generic [ref=e474]:
+                  - img [ref=e476]
+                  - img [ref=e478]
+            - generic [ref=e479]:
+              - generic [ref=e480]:
+                - img [ref=e482]
+                - generic [ref=e515]:
+                  - text: CSS variables
+                  - paragraph [ref=e516]: Customizing your theme is as simple as creating a few CSS variables.
+              - code [ref=e528]:
+                - generic [ref=e529]: "@theme {"
+                - generic [ref=e530]: "--font-sans: \"Inter\", sans-serif;"
+                - generic [ref=e531]: "--font-mono: \"IBM Plex Mono\", monospace;"
+                - generic [ref=e533]: "--text-tiny: 0.625rem;"
+                - generic [ref=e534]: "--text-tiny--line-height: 1.5rem;"
+                - generic [ref=e536]: "--color-mint-100: oklch(0.97 0.15 145);"
+                - generic [ref=e537]: "--color-mint-200: oklch(0.92 0.18 145);"
+                - generic [ref=e538]: "--color-mint-300: oklch(0.85 0.22 145);"
+                - generic [ref=e539]: "--color-mint-400: oklch(0.78 0.25 145);"
+                - generic [ref=e540]: "--color-mint-500: oklch(0.7 0.28 145);"
+                - generic [ref=e541]: "--color-mint-600: oklch(0.63 0.3 145);"
+                - generic [ref=e542]: "--color-mint-700: oklch(0.56 0.32 145);"
+                - generic [ref=e543]: "--color-mint-800: oklch(0.48 0.35 145);"
+                - generic [ref=e544]: "--color-mint-900: oklch(0.4 0.37 145);"
+                - generic [ref=e545]: "--color-mint-950: oklch(0.3 0.4 145);"
+                - generic [ref=e546]: "}"
+            - tooltip
+            - generic [ref=e547]:
+              - generic [ref=e548]:
+                - img [ref=e550]
+                - generic [ref=e603]:
+                  - text: P3 colors
+                  - paragraph [ref=e604]: The color palette now uses more vibrant wide gamut colors without you needing to understand what any of that even means.
+              - generic [ref=e607]:
+                - generic [ref=e609]:
+                  - generic:
+                    - generic:
+                      - generic: red
+                - generic [ref=e610]:
+                  - generic:
+                    - generic:
+                      - generic: orange
+                - generic [ref=e611]:
+                  - generic:
+                    - generic:
+                      - generic: amber
+                - generic [ref=e612]:
+                  - generic:
+                    - generic:
+                      - generic: yellow
+                - generic [ref=e613]:
+                  - generic:
+                    - generic:
+                      - generic: lime
+                - generic [ref=e614]:
+                  - generic:
+                    - generic:
+                      - generic: green
+                - generic [ref=e615]:
+                  - generic:
+                    - generic:
+                      - generic: emerald
+                - generic [ref=e616]:
+                  - generic:
+                    - generic:
+                      - generic: teal
+                - generic [ref=e617]:
+                  - generic:
+                    - generic:
+                      - generic: cyan
+                - generic [ref=e618]:
+                  - generic:
+                    - generic:
+                      - generic: sky
+                - generic [ref=e619]:
+                  - generic:
+                    - generic:
+                      - generic: blue
+                - generic [ref=e620]:
+                  - generic:
+                    - generic:
+                      - generic: indigo
+                - generic [ref=e621]:
+                  - generic:
+                    - generic:
+                      - generic: violet
+                - generic [ref=e622]:
+                  - generic:
+                    - generic:
+                      - generic: purple
+                - generic [ref=e623]:
+                  - generic:
+                    - generic:
+                      - generic: fuchsia
+                - generic [ref=e624]:
+                  - generic:
+                    - generic:
+                      - generic: pink
+                - generic [ref=e625]:
+                  - generic:
+                    - generic:
+                      - generic: rose
+                - generic [ref=e629]: "950"
+                - generic [ref=e667]: "900"
+                - generic [ref=e705]: "800"
+                - generic [ref=e743]: "700"
+                - generic [ref=e781]: "600"
+                - generic [ref=e819]: "500"
+                - generic [ref=e857]: "400"
+                - generic [ref=e895]: "300"
+                - generic [ref=e933]: "200"
+                - generic [ref=e971]: "100"
+                - generic [ref=e1009]: "50"
+            - generic [ref=e1044]:
+              - generic [ref=e1045]:
+                - img [ref=e1047]
+                - generic [ref=e1050]:
+                  - text: CSS grid layout
+                  - paragraph [ref=e1051]: Using grid utilities directly in your HTML makes it so much easier to reason about complex layouts.
+              - generic [ref=e1055]:
+                - heading "Browse properties" [level=3] [ref=e1056]
+                - generic [ref=e1057]:
+                  - generic [ref=e1060]: Treehouses
+                  - generic [ref=e1063]: Mansions
+                  - generic [ref=e1066]: Lakefront cottages
+                  - generic [ref=e1069]: Designer homes
+            - generic [ref=e1070]:
+              - generic [ref=e1071]:
+                - img [ref=e1073]
+                - generic [ref=e1084]:
+                  - text: Transitions and animations
+                  - paragraph [ref=e1085]: Transitions that work the way you'd expect — throw a few utilities on an element and you're in business.
+              - generic [ref=e1088]:
+                - generic [ref=e1089]:
+                  - img [ref=e1090]
+                  - paragraph [ref=e1094]:
+                    - generic [ref=e1095]: linear
+                - generic [ref=e1101]:
+                  - img [ref=e1102]
+                  - paragraph [ref=e1106]:
+                    - generic [ref=e1107]: ease-out
+                - generic [ref=e1113]:
+                  - img [ref=e1114]
+                  - paragraph [ref=e1118]: ease-in-out
+                - generic [ref=e1124]:
+                  - img [ref=e1125]
+                  - paragraph [ref=e1129]:
+                    - generic [ref=e1130]: ease-in
+            - generic [ref=e1136]:
+              - generic [ref=e1137]:
+                - img [ref=e1139]
+                - generic [ref=e1145]:
+                  - text: Cascade layers
+                  - paragraph [ref=e1146]: Tailwind uses CSS layers so you don’t have to worry about specificity issues.
+              - code [ref=e1158]:
+                - generic [ref=e1159]: "@layer theme, base, components, utilities;"
+                - generic [ref=e1161]: "@layer theme {"
+                - generic [ref=e1162]: ":root {"
+                - generic [ref=e1163]: /* Your theme variables */
+                - generic [ref=e1164]: "}"
+                - generic [ref=e1165]: "}"
+                - generic [ref=e1167]: "@layer base {"
+                - generic [ref=e1168]: /* Preflight styles */
+                - generic [ref=e1169]: "}"
+                - generic [ref=e1171]: "@layer components {"
+                - generic [ref=e1172]: /* Your custom components */
+                - generic [ref=e1173]: "}"
+                - generic [ref=e1175]: "@layer utilities {"
+                - generic [ref=e1176]: /* Your utility classes */
+                - generic [ref=e1177]: "}"
+            - generic [ref=e1178]:
+              - generic [ref=e1179]:
+                - img [ref=e1181]
+                - generic [ref=e1196]:
+                  - text: Logical properties
+                  - paragraph [ref=e1197]: Supporting multiple language text directions is no longer a nightmare.
+              - generic [ref=e1198]:
+                - generic [ref=e1199]:
+                  - generic [ref=e1201]: ltr
+                  - generic [ref=e1203]: rtl
+                - generic [ref=e1204]:
+                  - generic [ref=e1205]:
+                    - generic [ref=e1208]:
+                      - generic [ref=e1209]: Will Winton
+                      - generic [ref=e1210]: Director of Operations
+                    - generic [ref=e1213]:
+                      - generic [ref=e1214]: Kristin Yardly
+                      - generic [ref=e1215]: Marketing Coordinator
+                    - generic [ref=e1218]:
+                      - generic [ref=e1219]: Emanual Cuccittini
+                      - generic [ref=e1220]: Staff Engineer
+                    - generic [ref=e1223]:
+                      - generic [ref=e1224]: Kiara Smith
+                      - generic [ref=e1225]: VP of Engineering
+                  - generic [ref=e1226]:
+                    - generic [ref=e1229]:
+                      - generic [ref=e1230]: سارة أحمد
+                      - generic [ref=e1231]: مديرة مشاريع
+                    - generic [ref=e1234]:
+                      - generic [ref=e1235]: علي محمد
+                      - generic [ref=e1236]: مطور برمجيات
+                    - generic [ref=e1239]:
+                      - generic [ref=e1240]: خالد عمر
+                      - generic [ref=e1241]: مصمم واجهات المستخدم
+            - generic [ref=e1242]:
+              - generic [ref=e1243]:
+                - img [ref=e1245]
+                - generic [ref=e1252]:
+                  - text: Container queries
+                  - paragraph [ref=e1253]: Tag an element as a container to let children adapt to changes in its size.
+              - code [ref=e1265]:
+                - generic [ref=e1266]: <div class=" @container">
+                - generic [ref=e1267]: <div class="grid grid-cols-1 @sm:grid-cols-2">
+                - generic [ref=e1268]: <img
+                - generic [ref=e1269]: src="/img/photo-1.jpg"
+                - generic [ref=e1270]: class="aspect-square @sm:aspect-3/2 object-cover"
+                - generic [ref=e1271]: />
+                - generic [ref=e1272]: <img
+                - generic [ref=e1273]: src="/img/photo-2.jpg"
+                - generic [ref=e1274]: class="aspect-square @sm:aspect-3/2 object-cover"
+                - generic [ref=e1275]: />
+                - generic [ref=e1276]: <img
+                - generic [ref=e1277]: src="/img/photo-3.jpg"
+                - generic [ref=e1278]: class="aspect-square @sm:aspect-3/2 object-cover"
+                - generic [ref=e1279]: />
+                - generic [ref=e1280]: <img
+                - generic [ref=e1281]: src="/img/photo-4.jpg"
+                - generic [ref=e1282]: class="aspect-square @sm:aspect-3/2 object-cover"
+                - generic [ref=e1283]: />
+                - generic [ref=e1284]: </div>
+                - generic [ref=e1285]: </div>
+            - generic [ref=e1286]:
+              - generic [ref=e1287]:
+                - img [ref=e1289]
+                - generic [ref=e1301]:
+                  - text: Gradients
+                  - paragraph [ref=e1302]: No need to remember that complicated gradient syntax — create silky-smooth gradients with just a few utility classes.
+              - generic [ref=e1304]:
+                - generic [ref=e1305]:
+                  - generic [ref=e1306]: Power Meets Precision
+                  - heading "Redefining real-time performance" [level=3] [ref=e1307]
+                  - paragraph [ref=e1308]: Our next-generation rendering engine delivers unmatched speed and efficiency, empowering creators to push boundaries like never before.
+                - generic [ref=e1309]:
+                  - generic [ref=e1310]:
+                    - generic [ref=e1312]: Render time performance
+                    - generic [ref=e1314]: 6.4x
+                  - generic [ref=e1315]:
+                    - generic [ref=e1317]: Real-time frame rate
+                    - generic [ref=e1319]: 4.2x
+                  - generic [ref=e1320]:
+                    - generic [ref=e1322]: Multi-platform build time
+                    - generic [ref=e1324]: 2.7x
+            - generic [ref=e1325]:
+              - generic [ref=e1326]:
+                - img [ref=e1328]
+                - generic [ref=e1334]:
+                  - text: 3D transforms
+                  - paragraph [ref=e1335]: Sometimes two dimensions aren’t enough. Scale, rotate, and translate any element in 3D space to add a touch of depth.
+              - img [ref=e1339]
+        - generic [ref=e1342]:
+          - paragraph [ref=e1344]: How it works
+          - heading "Ship faster and smaller." [level=2] [ref=e1346]
+          - generic [ref=e1347]:
+            - text: text-base
+            - generic [ref=e1348]: text-gray-950
+          - paragraph [ref=e1350]: Tailwind automatically removes all unused CSS when building for production, which means your final CSS bundle is the smallest it could possibly be. In fact, most Tailwind projects ship less than 10kB of CSS to the client.
+          - generic [ref=e1362]:
+            - generic [ref=e1363]:
+              - generic "panel, HTML editor, animated" [ref=e1364]:
+                - generic "Tab Bar" [ref=e1365]:
+                  - button "index.html" [ref=e1366]
+                  - button "app.css" [ref=e1367]
+                  - button "package.json" [ref=e1368]
+                - generic "editor, readonly, html file" [ref=e1369]:
+                  - code [ref=e1371]:
+                    - generic [ref=e1372]: <!DOCTYPE html>
+                    - generic [ref=e1373]: <html lang="en">
+                    - generic [ref=e1374]: <head>
+                    - generic [ref=e1375]: <meta charset="UTF-8" />
+                    - generic [ref=e1376]: <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                    - generic [ref=e1377]: <title>Tailwind CSS</title>
+                    - generic [ref=e1378]: <link rel="stylesheet" href="/build.css" />
+                    - generic [ref=e1379]: </head>
+                    - generic [ref=e1380]: <body>
+                    - generic [ref=e1381]:
+                      - text: <button class=
+                      - generic [ref=e1382]:
+                        - text: "\""
+                        - text: "\""
+                      - text: "></button>"
+                    - generic [ref=e1383]: </body>
+                    - generic [ref=e1384]: </html>
+              - generic "panel, terminal, animated" [ref=e1385]:
+                - generic "Tab Bar" [ref=e1386]:
+                  - button "Terminal" [ref=e1387]
+                - generic [ref=e1389]:
+                  - code
+            - generic "panel, built CSS, animated" [ref=e1391]:
+              - generic "Tab Bar" [ref=e1392]:
+                - button "build.css" [ref=e1393]
+              - generic "editor, readonly, built CSS" [ref=e1394]:
+                - code [ref=e1396]:
+                  - generic [ref=e1397]: "@layer utilities {"
+                  - generic [ref=e1398]: "}"
+        - generic [ref=e1399]:
+          - generic [ref=e1400]: text-4xl text-gray-950 tracking-tighter
+          - paragraph [ref=e1402]: Tailwind in the wild
+          - heading "Build whatever you want, without touching your CSS file." [level=2] [ref=e1404]
+          - generic [ref=e1405]:
+            - text: text-base
+            - generic [ref=e1406]: text-gray-950
+          - paragraph [ref=e1408]: Because Tailwind is so low-level, it never encourages you to design the same site twice. Some of your favorite sites are built with Tailwind, and you probably had no idea.
+          - generic [ref=e1411]:
+            - generic [ref=e1412]:
+              - link "OpenAI" [ref=e1413] [cursor=pointer]:
+                - /url: https://openai.com/
+                - img "OpenAI" [ref=e1414]
+              - link "Opal" [ref=e1415] [cursor=pointer]:
+                - /url: https://opalcamera.com/
+                - img "Opal" [ref=e1416]
+              - link "Feastables" [ref=e1417] [cursor=pointer]:
+                - /url: https://feastables.com/
+                - img "Feastables" [ref=e1418]
+            - generic [ref=e1419]:
+              - link "Gumroad" [ref=e1420] [cursor=pointer]:
+                - /url: https://gumroad.com/
+                - img "Gumroad" [ref=e1421]
+              - link "Skims" [ref=e1422] [cursor=pointer]:
+                - /url: https://skims.com/
+                - img "Skims" [ref=e1423]
+              - link "Reddit" [ref=e1424] [cursor=pointer]:
+                - /url: https://reddit.com/
+                - img "Reddit" [ref=e1425]
+            - generic [ref=e1426]:
+              - link "Rivian" [ref=e1427] [cursor=pointer]:
+                - /url: https://rivian.com/
+                - img "Rivian" [ref=e1428]
+              - link "Shopify" [ref=e1429] [cursor=pointer]:
+                - /url: https://shopify.com/
+                - img "Shopify" [ref=e1430]
+              - link "Clerk" [ref=e1431] [cursor=pointer]:
+                - /url: https://clerk.dev/
+                - img "Clerk" [ref=e1432]
+            - generic [ref=e1440]:
+              - link "Poolside" [ref=e1441] [cursor=pointer]:
+                - /url: https://poolside.ai/
+                - img "Poolside" [ref=e1442]
+              - link "Midjourney" [ref=e1443] [cursor=pointer]:
+                - /url: https://midjourney.com/
+                - img "Midjourney" [ref=e1444]
+              - link "NASA/JPL" [ref=e1445] [cursor=pointer]:
+                - /url: https://www.jpl.nasa.gov/
+                - img "NASA/JPL" [ref=e1446]
+        - generic [ref=e1447]:
+          - paragraph [ref=e1449]: Ready-made Components
+          - heading "Move even faster with Tailwind Plus." [level=2] [ref=e1451]
+          - generic [ref=e1452]:
+            - text: text-base
+            - generic [ref=e1453]: text-gray-950
+          - paragraph [ref=e1455]: Tailwind Plus is a collection of beautiful, fully responsive UI components, designed and developed by us, the creators of Tailwind CSS. It's got hundreds of ready-to-use examples to choose from, and is guaranteed to help you find the perfect starting point for what you want to build.
+          - link "Explore Tailwind Plus" [ref=e1458] [cursor=pointer]:
+            - /url: https://tailwindcss.com/plus?ref=home
+          - generic [ref=e1459]:
+            - tablist [ref=e1462]:
+              - tab "Templates Visually-stunning, easy to customize site templates built with React and Next.js." [selected] [ref=e1463]:
+                - img [ref=e1464]
+                - generic [ref=e1477]:
+                  - paragraph [ref=e1478]: Templates
+                  - paragraph [ref=e1479]: Visually-stunning, easy to customize site templates built with React and Next.js.
+              - tab "UI Blocks Over 500+ professionally designed, fully responsive, expertly crafted components." [ref=e1480]:
+                - img [ref=e1481]
+                - generic [ref=e1497]:
+                  - paragraph [ref=e1498]: UI Blocks
+                  - paragraph [ref=e1499]: Over 500+ professionally designed, fully responsive, expertly crafted components.
+              - tab "UI Kit A starter kit for building your own component systems with React and Tailwind CSS." [ref=e1500]:
+                - img [ref=e1501]
+                - generic [ref=e1522]:
+                  - paragraph [ref=e1523]: UI Kit
+                  - paragraph [ref=e1524]: A starter kit for building your own component systems with React and Tailwind CSS.
+            - tabpanel "Templates Visually-stunning, easy to customize site templates built with React and Next.js." [ref=e1527]
+      - contentinfo [ref=e1533]:
+        - generic [ref=e1534]:
+          - generic [ref=e1535]:
+            - heading "Tailwind CSS" [level=3] [ref=e1536]
+            - list [ref=e1537]:
+              - listitem [ref=e1538]:
+                - link "Documentation" [ref=e1539] [cursor=pointer]:
+                  - /url: /docs
+              - listitem [ref=e1540]:
+                - link "Playground" [ref=e1541] [cursor=pointer]:
+                  - /url: https://play.tailwindcss.com/
+              - listitem [ref=e1542]:
+                - link "Blog" [ref=e1543] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e1544]:
+                - link "Showcase" [ref=e1545] [cursor=pointer]:
+                  - /url: /showcase
+              - listitem [ref=e1546]:
+                - link "Sponsor" [ref=e1547] [cursor=pointer]:
+                  - /url: /sponsor
+          - generic [ref=e1548]:
+            - heading "Tailwind Plus" [level=3] [ref=e1549]:
+              - link "Tailwind Plus" [ref=e1550] [cursor=pointer]:
+                - /url: /plus?ref=footer
+            - list [ref=e1551]:
+              - listitem [ref=e1552]:
+                - link "UI Blocks" [ref=e1553] [cursor=pointer]:
+                  - /url: /plus/ui-blocks?ref=footer
+              - listitem [ref=e1554]:
+                - link "Templates" [ref=e1555] [cursor=pointer]:
+                  - /url: /plus/templates?ref=footer
+              - listitem [ref=e1556]:
+                - link "UI Kit" [ref=e1557] [cursor=pointer]:
+                  - /url: /plus/ui-kit?ref=footer
+          - generic [ref=e1558]:
+            - heading "Resources" [level=3] [ref=e1559]
+            - list [ref=e1560]:
+              - listitem [ref=e1561]:
+                - link "Refactoring UI" [ref=e1562] [cursor=pointer]:
+                  - /url: https://www.refactoringui.com
+              - listitem [ref=e1563]:
+                - link "Headless UI" [ref=e1564] [cursor=pointer]:
+                  - /url: https://headlessui.com
+              - listitem [ref=e1565]:
+                - link "Heroicons" [ref=e1566] [cursor=pointer]:
+                  - /url: https://heroicons.com
+              - listitem [ref=e1567]:
+                - link "Hero Patterns" [ref=e1568] [cursor=pointer]:
+                  - /url: https://heropatterns.com
+          - generic [ref=e1569]:
+            - heading "Community" [level=3] [ref=e1570]
+            - list [ref=e1571]:
+              - listitem [ref=e1572]:
+                - link "GitHub" [ref=e1573] [cursor=pointer]:
+                  - /url: https://github.com/tailwindlabs/tailwindcss
+              - listitem [ref=e1574]:
+                - link "Discord" [ref=e1575] [cursor=pointer]:
+                  - /url: /sponsor#insiders
+              - listitem [ref=e1576]:
+                - link "X" [ref=e1577] [cursor=pointer]:
+                  - /url: https://x.com/tailwindcss
+      - generic [ref=e1580]:
+        - radiogroup [ref=e1581]:
+          - radio "System theme" [checked] [ref=e1582]:
+            - img [ref=e1583]
+          - radio "Light theme" [ref=e1587]:
+            - img [ref=e1588]
+          - radio "Dark theme" [ref=e1594]:
+            - img [ref=e1595]
+        - generic [ref=e1599]:
+          - generic [ref=e1600]: Copyright © 2026 Tailwind Labs Inc.
+          - generic [ref=e1601]: ·
+          - link "Trademark Policy" [ref=e1602] [cursor=pointer]:
+            - /url: /brand
+    - textbox [ref=e1604]
+  - alert [ref=e1605]

@@ -1,0 +1,193 @@
+{
+  "url": "https://demo.playwright.dev/todomvc",
+  "timestamp": "2026-03-09T02:56:07.943Z",
+  "baselineTimestamp": "2026-03-09T02:55:29.438Z",
+  "summary": {
+    "totalTests": 10,
+    "passed": 9,
+    "failed": 1,
+    "warnings": 0
+  },
+  "results": [
+    {
+      "name": "01-empty-state",
+      "description": "Initial empty state of the app",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "aa4076202c489a75d0400745ec717d34",
+        "currentHash": "aa4076202c489a75d0400745ec717d34",
+        "baselineSize": 23406,
+        "currentSize": 23406,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "02-single-todo",
+      "description": "After adding one todo item",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "26d3d3379c77f800300f177ffeb18bae",
+        "currentHash": "26d3d3379c77f800300f177ffeb18bae",
+        "baselineSize": 29009,
+        "currentSize": 29009,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "03-multiple-todos",
+      "description": "After adding multiple todo items",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "1c893dd437234b6a9445b8cf938b7755",
+        "currentHash": "1c893dd437234b6a9445b8cf938b7755",
+        "baselineSize": 35163,
+        "currentSize": 35163,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "04-completed-todo",
+      "description": "After completing one todo item",
+      "screenshotMatch": false,
+      "screenshotDetails": {
+        "match": false,
+        "baselineHash": "7a2e3fef4753952d6f310e5f967e35e1",
+        "currentHash": "36f1cf3fecf817af0451645e44238d14",
+        "baselineSize": 36280,
+        "currentSize": 36268,
+        "sizeDiffPercent": "0.03"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "REGRESSION"
+    },
+    {
+      "name": "05-active-filter",
+      "description": "Active filter view",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "34fe8492a3731576d3112cad66565e67",
+        "currentHash": "34fe8492a3731576d3112cad66565e67",
+        "baselineSize": 32847,
+        "currentSize": 32847,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "06-completed-filter",
+      "description": "Completed filter view",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "7fd500bc2268fc54c89ecee38d1a1c38",
+        "currentHash": "7fd500bc2268fc54c89ecee38d1a1c38",
+        "baselineSize": 29750,
+        "currentSize": 29750,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "07-all-filter",
+      "description": "All filter view (back to default)",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "c12e5b6be2e2135e898416879bc06e44",
+        "currentHash": "c12e5b6be2e2135e898416879bc06e44",
+        "baselineSize": 36261,
+        "currentSize": 36261,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "08-editing-todo",
+      "description": "Editing a todo item (double-click)",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "98d13caaa5b9218b11ee29edb9d98b30",
+        "currentHash": "98d13caaa5b9218b11ee29edb9d98b30",
+        "baselineSize": 35625,
+        "currentSize": 35625,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "09-hover-state",
+      "description": "Hover state showing delete button",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "0b7040e0cd6eabf820fedd1298b54ea9",
+        "currentHash": "0b7040e0cd6eabf820fedd1298b54ea9",
+        "baselineSize": 36252,
+        "currentSize": 36252,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    },
+    {
+      "name": "10-clear-completed",
+      "description": "State after clearing completed items",
+      "screenshotMatch": true,
+      "screenshotDetails": {
+        "match": true,
+        "baselineHash": "b961b7953b4a54ef22d25b9db0eb8545",
+        "currentHash": "b961b7953b4a54ef22d25b9db0eb8545",
+        "baselineSize": 32237,
+        "currentSize": 32237,
+        "sizeDiffPercent": "0.00"
+      },
+      "domDifferences": 0,
+      "domDiffs": [],
+      "styleDifferences": 0,
+      "styleDiffs": [],
+      "status": "PASS"
+    }
+  ]
+}

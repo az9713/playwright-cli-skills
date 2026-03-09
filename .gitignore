@@ -1,1 +1,5 @@
 .ignore/
+node_modules/
+.playwright-cli/
+.claude/scheduled_tasks.lock
+package-lock.json

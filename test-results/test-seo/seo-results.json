@@ -1,0 +1,254 @@
+{
+  "url": "https://www.wikipedia.org",
+  "timestamp": "2026-03-09T02:32:41.173Z",
+  "tests": {
+    "titleTag": {
+      "name": "Title Tag",
+      "value": "Wikipedia",
+      "length": 9,
+      "pass": true,
+      "details": "Good length"
+    },
+    "metaDescription": {
+      "name": "Meta Description",
+      "value": "Wikipedia is a free online encyclopedia, created and edited by volunteers around the world and hosted by the Wikimedia Foundation.",
+      "length": 130,
+      "pass": true,
+      "details": "Good length"
+    },
+    "metaViewport": {
+      "name": "Meta Viewport",
+      "value": "initial-scale=1,user-scalable=yes",
+      "pass": true,
+      "details": "Present"
+    },
+    "charset": {
+      "name": "Character Encoding",
+      "value": "utf-8",
+      "pass": true,
+      "details": "Set to: utf-8"
+    },
+    "langAttribute": {
+      "name": "HTML lang Attribute",
+      "value": "en",
+      "pass": true,
+      "details": "Set to: en"
+    },
+    "canonical": {
+      "name": "Canonical URL",
+      "value": null,
+      "pass": false,
+      "details": "MISSING canonical URL"
+    },
+    "headingStructure": {
+      "name": "Heading Structure",
+      "value": {
+        "h1": {
+          "count": 2,
+          "texts": [
+            "Wikipedia\n\nThe Free Encyclopedia",
+            "Wikipedia\n\n25 years of the free encyclopedia"
+          ]
+        },
+        "h2": {
+          "count": 6,
+          "texts": [
+            "Unlock birthday surprises on Wikipedia",
+            "1,000,000+\n\n\narticles",
+            "100,000+\n\n\narticles",
+            "10,000+\n\n\narticles",
+            "1,000+\n\n\narticles"
+          ]
+        },
+        "h3": {
+          "count": 0,
+          "texts": []
+        },
+        "h4": {
+          "count": 0,
+          "texts": []
+        },
+        "h5": {
+          "count": 0,
+          "texts": []
+        },
+        "h6": {
+          "count": 0,
+          "texts": []
+        }
+      },
+      "pass": false,
+      "details": "Multiple H1 tags found (2)"
+    },
+    "openGraph": {
+      "name": "Open Graph Tags",
+      "value": {
+        "og:url": "",
+        "og:title": "Wikipedia, the free encyclopedia",
+        "og:type": "website",
+        "og:description": "Wikipedia is a free online encyclopedia, created and edited by volunteers around the world and hosted by the Wikimedia Foundation.",
+        "og:image": "https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/2244px-Wikipedia-logo-v2.svg.png"
+      },
+      "pass": false,
+      "details": "Missing: og:url"
+    },
+    "twitterCard": {
+      "name": "Twitter Card Tags",
+      "value": {},
+      "pass": false,
+      "details": "Missing: twitter:card, twitter:title, twitter:description"
+    },
+    "robotsMeta": {
+      "name": "Robots Meta Tag",
+      "value": null,
+      "pass": true,
+      "details": "Not set (defaults to index, follow)"
+    },
+    "imageAltText": {
+      "name": "Image Alt Text",
+      "value": {
+        "total": 1,
+        "withAlt": 0,
+        "withoutAlt": 0,
+        "emptyAlt": 1,
+        "missingExamples": []
+      },
+      "pass": true,
+      "details": "All images have alt attributes"
+    },
+    "linksAudit": {
+      "name": "Links Audit",
+      "value": {
+        "total": 374,
+        "internal": 354,
+        "external": 20,
+        "nofollow": 0,
+        "noText": 0,
+        "brokenExamples": []
+      },
+      "pass": true,
+      "details": "374 links (354 internal, 20 external). 0 links without text."
+    },
+    "hreflang": {
+      "name": "Hreflang Tags",
+      "value": [],
+      "count": 0,
+      "pass": true,
+      "details": "No hreflang tags (may be OK for homepage portal)"
+    },
+    "structuredData": {
+      "name": "Structured Data (JSON-LD)",
+      "value": [],
+      "pass": false,
+      "details": "No structured data found"
+    },
+    "favicon": {
+      "name": "Favicon",
+      "value": "https://www.wikipedia.org/static/favicon/wikipedia.ico",
+      "pass": true,
+      "details": "Favicon found"
+    },
+    "https": {
+      "name": "HTTPS",
+      "value": true,
+      "pass": true,
+      "details": "Page served over HTTPS"
+    },
+    "performance": {
+      "name": "Page Load Performance",
+      "value": {
+        "domContentLoaded": 9189,
+        "loadComplete": 11029,
+        "ttfb": 7428,
+        "domInteractive": 9186,
+        "transferSize": 27356,
+        "encodedBodySize": 27056,
+        "decodedBodySize": 129907
+      },
+      "pass": false,
+      "details": "TTFB: 7428ms, DOM Content Loaded: 9189ms, Full Load: 11029ms"
+    },
+    "resourceHints": {
+      "name": "Resource Hints",
+      "value": {
+        "preconnect": [
+          "https://upload.wikimedia.org/",
+          "https://en.wikipedia.org/"
+        ],
+        "dnsPrefetch": [],
+        "preload": []
+      },
+      "pass": true,
+      "details": "Preconnect: 2, DNS-Prefetch: 0, Preload: 0"
+    },
+    "mobileResponsive": {
+      "name": "Mobile Responsiveness",
+      "value": {
+        "hasHorizontalOverflow": false
+      },
+      "pass": true,
+      "details": "No horizontal overflow on mobile viewport"
+    },
+    "securityHeaders": {
+      "name": "Security Headers (SEO-relevant)",
+      "value": {
+        "content-security-policy": "NOT SET",
+        "x-frame-options": "NOT SET",
+        "x-content-type-options": "NOT SET",
+        "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+        "x-xss-protection": "NOT SET",
+        "referrer-policy": "NOT SET"
+      },
+      "pass": true,
+      "details": "HSTS: Yes, X-Frame-Options: Not set"
+    },
+    "robotsTxt": {
+      "name": "robots.txt",
+      "value": "# robots.txt for http://www.wikipedia.org/ and friends\n#\n# Please note: There are a lot of pages on this site, and there are\n# some misbehaved spiders out there that go _way_ too fast. If you're\n# irresponsible, your access to the site may be blocked.\n#\n\n# Observed spamming large amounts of https://en.wikipedia.org/?curid=NNNNNN\n# and ignoring 429 ratelimit responses, claims to respect robots:\n# http://mj12bot.com/\nUser-agent: MJ12bot\nDisallow: /\n\n# advertising-related bots:\nUser-agent: Mediapar",
+      "pass": true,
+      "details": "robots.txt found and accessible"
+    },
+    "sitemap": {
+      "name": "Sitemap",
+      "value": {
+        "sitemapXmlFound": false,
+        "referencedInRobots": true
+      },
+      "pass": true,
+      "details": "Sitemap referenced in robots.txt"
+    },
+    "doctype": {
+      "name": "DOCTYPE",
+      "value": "html",
+      "pass": true,
+      "details": "DOCTYPE: html"
+    },
+    "urlStructure": {
+      "name": "URL Structure",
+      "value": "https://www.wikipedia.org/",
+      "pass": true,
+      "details": "Clean URL without excessive parameters"
+    }
+  },
+  "httpStatus": 200,
+  "httpHeaders": {
+    "accept-ranges": "bytes",
+    "age": "59387",
+    "cache-control": "s-maxage=86400, must-revalidate, max-age=3600",
+    "content-encoding": "gzip",
+    "content-length": "27056",
+    "content-type": "text/html",
+    "date": "Sun, 08 Mar 2026 10:02:59 GMT",
+    "etag": "W/\"1fb73-64b80643ed380\"",
+    "last-modified": "Mon, 23 Feb 2026 16:37:50 GMT",
+    "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+    "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+    "server": "ATS/9.2.11",
+    "server-timing": "cache;desc=\"hit-front\", host;desc=\"cp4042\"",
+    "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+    "x-cache": "cp4042 miss, cp4042 hit/347921",
+    "x-cache-status": "hit-front",
+    "x-client-ip": "2600:382:b193:2602:4ce2:f8af:fa2e:1caa",
+    "x-request-id": "9d4d9e4b-17de-491b-b1dd-684fb241fcd0"
+  }
+}

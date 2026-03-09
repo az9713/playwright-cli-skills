@@ -1,0 +1,605 @@
+{
+  "results": {
+    "chromium": [
+      {
+        "category": "Page Load",
+        "testName": "HTTP status is OK",
+        "passed": true,
+        "detail": "Status: 200"
+      },
+      {
+        "category": "Page Load",
+        "testName": "Page title contains \"TodoMVC\"",
+        "passed": true,
+        "detail": "Title: \"React • TodoMVC\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "H1 heading is visible",
+        "passed": true,
+        "detail": "H1: \"todos\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "New todo input is visible",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add first todo",
+        "passed": true,
+        "detail": "Count: 1"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add second todo",
+        "passed": true,
+        "detail": "Count: 2"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add third todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Empty input does not add todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Whitespace-only input handled correctly",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "First todo text matches",
+        "passed": true,
+        "detail": "Text: \"Buy groceries\""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Footer shows correct count",
+        "passed": true,
+        "detail": "Footer: \"3 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "First todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Counter decrements after completion",
+        "passed": true,
+        "detail": "Footer: \"2 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Second todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Uncomplete a completed todo",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all marks all complete",
+        "passed": true,
+        "detail": "Completed: 3/3"
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all back marks all active",
+        "passed": true,
+        "detail": "Active: 3/3"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Double-click activates edit mode",
+        "passed": true,
+        "detail": "Editing items: 1"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Edit and save with Enter",
+        "passed": true,
+        "detail": "Text: \"Buy organic groceries\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Escape cancels edit",
+        "passed": true,
+        "detail": "Original: \"Walk the dog\", After: \"Walk the dog\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Blur saves edit",
+        "passed": true,
+        "detail": "Text: \"Read two books\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Empty edit deletes todo",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Delete todo via destroy button",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed button appears",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed removes completed todos",
+        "passed": true,
+        "detail": "Before: 2, After: 1"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "All filter shows all todos",
+        "passed": true,
+        "detail": "Visible: 3"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Active filter shows only active todos",
+        "passed": true,
+        "detail": "Visible: 2"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Completed filter shows only completed todos",
+        "passed": true,
+        "detail": "Visible: 1"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todos persist after page reload",
+        "passed": true,
+        "detail": "Before: 3, After: 3"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todo text preserved after reload",
+        "passed": true,
+        "detail": "Before: \"Active todo 1\", After: \"Active todo 1\""
+      },
+      {
+        "category": "Persistence",
+        "testName": "Completed state preserved after reload",
+        "passed": true,
+        "detail": "Completed: 1"
+      },
+      {
+        "category": "Accessibility",
+        "testName": "Accessibility tree is non-empty",
+        "passed": true,
+        "detail": "Length: 1095"
+      }
+    ],
+    "firefox": [
+      {
+        "category": "Page Load",
+        "testName": "HTTP status is OK",
+        "passed": true,
+        "detail": "Status: 200"
+      },
+      {
+        "category": "Page Load",
+        "testName": "Page title contains \"TodoMVC\"",
+        "passed": true,
+        "detail": "Title: \"React • TodoMVC\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "H1 heading is visible",
+        "passed": true,
+        "detail": "H1: \"todos\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "New todo input is visible",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add first todo",
+        "passed": true,
+        "detail": "Count: 1"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add second todo",
+        "passed": true,
+        "detail": "Count: 2"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add third todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Empty input does not add todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Whitespace-only input handled correctly",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "First todo text matches",
+        "passed": true,
+        "detail": "Text: \"Buy groceries\""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Footer shows correct count",
+        "passed": true,
+        "detail": "Footer: \"3 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "First todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Counter decrements after completion",
+        "passed": true,
+        "detail": "Footer: \"2 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Second todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Uncomplete a completed todo",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all marks all complete",
+        "passed": true,
+        "detail": "Completed: 3/3"
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all back marks all active",
+        "passed": true,
+        "detail": "Active: 3/3"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Double-click activates edit mode",
+        "passed": true,
+        "detail": "Editing items: 1"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Edit and save with Enter",
+        "passed": true,
+        "detail": "Text: \"Buy organic groceries\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Escape cancels edit",
+        "passed": true,
+        "detail": "Original: \"Walk the dog\", After: \"Walk the dog\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Blur saves edit",
+        "passed": true,
+        "detail": "Text: \"Read two books\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Empty edit deletes todo",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Delete todo via destroy button",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed button appears",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed removes completed todos",
+        "passed": true,
+        "detail": "Before: 2, After: 1"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "All filter shows all todos",
+        "passed": true,
+        "detail": "Visible: 3"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Active filter shows only active todos",
+        "passed": true,
+        "detail": "Visible: 2"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Completed filter shows only completed todos",
+        "passed": true,
+        "detail": "Visible: 1"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todos persist after page reload",
+        "passed": true,
+        "detail": "Before: 3, After: 3"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todo text preserved after reload",
+        "passed": true,
+        "detail": "Before: \"Active todo 1\", After: \"Active todo 1\""
+      },
+      {
+        "category": "Persistence",
+        "testName": "Completed state preserved after reload",
+        "passed": true,
+        "detail": "Completed: 1"
+      },
+      {
+        "category": "Accessibility",
+        "testName": "Accessibility tree is non-empty",
+        "passed": true,
+        "detail": "Length: 1095"
+      }
+    ],
+    "webkit": [
+      {
+        "category": "Page Load",
+        "testName": "HTTP status is OK",
+        "passed": true,
+        "detail": "Status: 200"
+      },
+      {
+        "category": "Page Load",
+        "testName": "Page title contains \"TodoMVC\"",
+        "passed": true,
+        "detail": "Title: \"React • TodoMVC\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "H1 heading is visible",
+        "passed": true,
+        "detail": "H1: \"todos\""
+      },
+      {
+        "category": "Page Load",
+        "testName": "New todo input is visible",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add first todo",
+        "passed": true,
+        "detail": "Count: 1"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add second todo",
+        "passed": true,
+        "detail": "Count: 2"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Add third todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Empty input does not add todo",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Whitespace-only input handled correctly",
+        "passed": true,
+        "detail": "Count: 3"
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "First todo text matches",
+        "passed": true,
+        "detail": "Text: \"Buy groceries\""
+      },
+      {
+        "category": "Adding Todos",
+        "testName": "Footer shows correct count",
+        "passed": true,
+        "detail": "Footer: \"3 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "First todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Counter decrements after completion",
+        "passed": true,
+        "detail": "Footer: \"2 items left\""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Second todo marked completed",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Uncomplete a completed todo",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all marks all complete",
+        "passed": true,
+        "detail": "Completed: 3/3"
+      },
+      {
+        "category": "Completing Todos",
+        "testName": "Toggle all back marks all active",
+        "passed": true,
+        "detail": "Active: 3/3"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Double-click activates edit mode",
+        "passed": true,
+        "detail": "Editing items: 1"
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Edit and save with Enter",
+        "passed": true,
+        "detail": "Text: \"Buy organic groceries\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Escape cancels edit",
+        "passed": true,
+        "detail": "Original: \"Walk the dog\", After: \"Walk the dog\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Blur saves edit",
+        "passed": true,
+        "detail": "Text: \"Read two books\""
+      },
+      {
+        "category": "Editing Todos",
+        "testName": "Empty edit deletes todo",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Delete todo via destroy button",
+        "passed": true,
+        "detail": "Before: 3, After: 2"
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed button appears",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "category": "Deleting Todos",
+        "testName": "Clear completed removes completed todos",
+        "passed": true,
+        "detail": "Before: 2, After: 1"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "All filter shows all todos",
+        "passed": true,
+        "detail": "Visible: 3"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Active filter shows only active todos",
+        "passed": true,
+        "detail": "Visible: 2"
+      },
+      {
+        "category": "Filtering Todos",
+        "testName": "Completed filter shows only completed todos",
+        "passed": true,
+        "detail": "Visible: 1"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todos persist after page reload",
+        "passed": true,
+        "detail": "Before: 3, After: 3"
+      },
+      {
+        "category": "Persistence",
+        "testName": "Todo text preserved after reload",
+        "passed": true,
+        "detail": "Before: \"Active todo 1\", After: \"Active todo 1\""
+      },
+      {
+        "category": "Persistence",
+        "testName": "Completed state preserved after reload",
+        "passed": true,
+        "detail": "Completed: 1"
+      },
+      {
+        "category": "Accessibility",
+        "testName": "Accessibility tree is non-empty",
+        "passed": true,
+        "detail": "Length: 1068"
+      }
+    ]
+  },
+  "timings": {
+    "chromium": {
+      "launchMs": 2356,
+      "pageLoadMs": 7103
+    },
+    "firefox": {
+      "launchMs": 67783,
+      "pageLoadMs": 7101
+    },
+    "webkit": {
+      "launchMs": 13305,
+      "pageLoadMs": 8465
+    }
+  },
+  "snapshots": [
+    "chromium",
+    "firefox",
+    "webkit"
+  ]
+}

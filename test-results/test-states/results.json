@@ -1,0 +1,171 @@
+{
+  "url": "https://demo.playwright.dev/todomvc",
+  "timestamp": "2026-03-09T02:03:21.110Z",
+  "tests": [
+    {
+      "name": "Empty state: no items displayed",
+      "status": "PASS",
+      "details": "Expected 0 items, found 0"
+    },
+    {
+      "name": "Empty state: main section hidden",
+      "status": "PASS",
+      "details": "Main section correctly hidden"
+    },
+    {
+      "name": "Empty state: footer hidden",
+      "status": "PASS",
+      "details": "Footer correctly hidden"
+    },
+    {
+      "name": "Empty state: input placeholder present",
+      "status": "PASS",
+      "details": "Placeholder: \"What needs to be done?\""
+    },
+    {
+      "name": "Single item: item appears in list",
+      "status": "PASS",
+      "details": "Expected 1 item, found 1"
+    },
+    {
+      "name": "Single item: correct text",
+      "status": "PASS",
+      "details": "Expected \"Buy groceries\", got \"Buy groceries\""
+    },
+    {
+      "name": "Single item: main section visible",
+      "status": "PASS",
+      "details": "Main section visible"
+    },
+    {
+      "name": "Single item: footer visible",
+      "status": "PASS",
+      "details": "Footer visible"
+    },
+    {
+      "name": "Single item: counter shows \"1 item left\"",
+      "status": "PASS",
+      "details": "Counter text: \"1 item left\""
+    },
+    {
+      "name": "Multiple items: correct count",
+      "status": "PASS",
+      "details": "Expected 4 items, found 4"
+    },
+    {
+      "name": "Multiple items: counter shows 4",
+      "status": "PASS",
+      "details": "Counter text: \"4 items left\""
+    },
+    {
+      "name": "Completed item: has completed class",
+      "status": "PASS",
+      "details": "First item class: \"completed\""
+    },
+    {
+      "name": "Completed item: counter decremented",
+      "status": "PASS",
+      "details": "Counter text: \"3 items left\""
+    },
+    {
+      "name": "Completed item: \"Clear completed\" button visible",
+      "status": "PASS",
+      "details": "Button visible"
+    },
+    {
+      "name": "Toggle all: all items marked completed",
+      "status": "PASS",
+      "details": "Expected 4 completed, found 4"
+    },
+    {
+      "name": "Toggle all: counter shows 0",
+      "status": "PASS",
+      "details": "Counter text: \"0 items left\""
+    },
+    {
+      "name": "Mixed state: correct completed count",
+      "status": "PASS",
+      "details": "Expected 2 completed, found 2"
+    },
+    {
+      "name": "Mixed state: correct active count",
+      "status": "PASS",
+      "details": "Expected 2 active, found 2"
+    },
+    {
+      "name": "Active filter: shows only active items",
+      "status": "PASS",
+      "details": "Expected 2 active items visible, found 2"
+    },
+    {
+      "name": "Active filter: filter link highlighted",
+      "status": "PASS",
+      "details": "Selected filter: \"Active\""
+    },
+    {
+      "name": "Completed filter: shows only completed items",
+      "status": "PASS",
+      "details": "Expected 2 completed items visible, found 2"
+    },
+    {
+      "name": "All filter: shows all items",
+      "status": "PASS",
+      "details": "Expected 4 items visible, found 4"
+    },
+    {
+      "name": "Edit mode: item has editing class",
+      "status": "PASS",
+      "details": "Item class: \"editing\""
+    },
+    {
+      "name": "Edit mode: text updated after Enter",
+      "status": "PASS",
+      "details": "Expected \"Walk the cat\", got \"Walk the cat\""
+    },
+    {
+      "name": "Clear completed: items removed",
+      "status": "PASS",
+      "details": "Before: 4, Completed: 2, After: 2"
+    },
+    {
+      "name": "Clear completed: button hidden after clearing",
+      "status": "PASS",
+      "details": "Button correctly hidden"
+    },
+    {
+      "name": "Counter accuracy: matches item count",
+      "status": "PASS",
+      "details": "Items: 2, Counter: \"2 items left\""
+    },
+    {
+      "name": "Delete item: item removed",
+      "status": "PASS",
+      "details": "Before: 2, After: 1"
+    },
+    {
+      "name": "Empty again: main section hidden",
+      "status": "PASS",
+      "details": "Main section correctly hidden"
+    },
+    {
+      "name": "Empty again: footer hidden",
+      "status": "PASS",
+      "details": "Footer correctly hidden"
+    },
+    {
+      "name": "Persistence: items survive reload",
+      "status": "PASS",
+      "details": "Expected 2 items after reload, found 2"
+    },
+    {
+      "name": "Persistence: completed state survives reload",
+      "status": "PASS",
+      "details": "Expected 1 completed item after reload, found 1"
+    }
+  ],
+  "summary": {
+    "passed": 32,
+    "failed": 0,
+    "warnings": 0
+  }
+}

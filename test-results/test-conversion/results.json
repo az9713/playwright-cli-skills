@@ -1,0 +1,257 @@
+{
+  "url": "https://tailwindcss.com",
+  "timestamp": "2026-03-09T02:08:58.318Z",
+  "tests": [
+    {
+      "id": "TC-CV1",
+      "name": "Steps to primary conversion",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Primary CTA \"Docs\" is above the fold. 6 conversion-related links found.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV2",
+      "name": "Form field count",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "1 form fields found (within acceptable range of <=7).",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV3",
+      "name": "Mandatory vs optional fields ratio",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "0/1 fields are required (0%).",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV4",
+      "name": "Auto-fill support on address/payment",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "No address/payment fields that need autocomplete.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV5",
+      "name": "Progress indicator in multi-step flows",
+      "status": "SKIP",
+      "severity": "Info",
+      "details": "No multi-step flows detected on this page — not applicable.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV6",
+      "name": "Save & continue later option",
+      "status": "SKIP",
+      "severity": "Info",
+      "details": "No long forms detected on this page — not applicable for a documentation landing page.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV7",
+      "name": "Guest checkout available",
+      "status": "SKIP",
+      "severity": "Info",
+      "details": "Not an e-commerce site — not applicable.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV8",
+      "name": "One-click actions where possible",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Quick-start actions available: Get started, Get started. Consider adding copy-to-clipboard for code blocks.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV9",
+      "name": "Error recovery clicks",
+      "status": "SKIP",
+      "severity": "Info",
+      "details": "No interactive forms to test error recovery on this landing page.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV10",
+      "name": "Exit intent recovery mechanisms",
+      "status": "INFO",
+      "severity": "Info",
+      "details": "No exit intent recovery mechanisms detected. This is acceptable for a documentation site.",
+      "category": "friction"
+    },
+    {
+      "id": "TC-CV11",
+      "name": "Choice overload (Miller's Law)",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Main navigation has 0 items (within Miller's Law limit of 7). Total nav links: 0.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV12",
+      "name": "Information density (text blocks <= 5 lines)",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "All 35 paragraphs are within the 5-line limit. Content is well-chunked.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV13",
+      "name": "Visual clutter score (elements per viewport)",
+      "status": "FAIL",
+      "severity": "Minor",
+      "details": "174 visible elements in the initial viewport — high visual clutter. Consider simplifying.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV14",
+      "name": "Competing CTAs (max 1 primary per section)",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "3 CTA-styled elements above the fold — focused call to action.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV15",
+      "name": "Information hierarchy",
+      "status": "WARN",
+      "severity": "Minor",
+      "details": "16 headings found. Visual hierarchy has inconsistencies — heading sizes follow logical order.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV16",
+      "name": "Scannability (headings, bullets, short paragraphs)",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "16 headings, 9 lists, 16 code blocks, 0 long paragraphs (>150 words). Heading density: 0.41 per 300px.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV17",
+      "name": "Cognitive tunneling (single clear path)",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Hero section presents 0 clear actions — focused conversion path.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV18",
+      "name": "Progressive disclosure",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Progressive disclosure patterns found: 1 accordions, 2 tab groups, 0 expandable elements, 0 \"learn more\" links.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV19",
+      "name": "Hick's Law — categorization",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "0 dropdown menus, 0 feature sections detected. Navigation is flat — consider grouping if items grow.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV20",
+      "name": "Recognition over recall (familiar patterns)",
+      "status": "WARN",
+      "severity": "Minor",
+      "details": "2/6 familiar UI patterns detected: darkMode, github.",
+      "category": "cognitive"
+    },
+    {
+      "id": "TC-CV21",
+      "name": "Trust badges near conversion points",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "0 trust badges and 29 security icons found. ",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV22",
+      "name": "Security indicators on sensitive forms",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Site uses HTTPS. 0 forms found, 0 login forms.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV23",
+      "name": "Social proof visible",
+      "status": "WARN",
+      "severity": "Minor",
+      "details": "1/6 social proof signals detected: GitHub stars.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV24",
+      "name": "Contact information accessible",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Contact signals: no email, no contact link, 6 social links.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV25",
+      "name": "Privacy policy linked near data collection",
+      "status": "INFO",
+      "severity": "Info",
+      "details": "No privacy policy link found.  No data collection forms on this page.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV26",
+      "name": "Money-back guarantee / free trial messaging",
+      "status": "INFO",
+      "severity": "Info",
+      "details": "No free trial or guarantee messaging.  Guarantee mentioned.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV27",
+      "name": "Brand/partner logos visible",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "0 logo elements found. 0 logo sections. \"Trusted by\" section: \"Because Tailwind is so low-level, it never encourages you to design the same sit\"",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV28",
+      "name": "Professional design quality",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Professional quality confirmed: 43 images (none broken), 2 font families (inter, plexMono), no placeholder text.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV29",
+      "name": "Clear pricing (no hidden fees)",
+      "status": "WARN",
+      "severity": "Minor",
+      "details": "Pricing information found. Asterisks detected — ensure conditions are clearly explained.",
+      "category": "trust"
+    },
+    {
+      "id": "TC-CV30",
+      "name": "Urgency/scarcity used ethically",
+      "status": "PASS",
+      "severity": "Info",
+      "details": "Mild urgency detected (scarcity). Appears appropriate.",
+      "category": "trust"
+    }
+  ],
+  "scores": {
+    "friction": 8,
+    "cognitive": 7,
+    "trust": 6,
+    "overall": 21
+  },
+  "maxScores": {
+    "friction": 10,
+    "cognitive": 10,
+    "trust": 10
+  }
+}

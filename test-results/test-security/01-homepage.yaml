@@ -1,0 +1,153 @@
+- generic:
+  - dialog "cookieconsent" [ref=e193]:
+    - generic [ref=e194]:
+      - text: This website uses fruit cookies to ensure you get the juiciest tracking experience.
+      - button "learn more about cookies" [ref=e195] [cursor=pointer]: But me wait!
+    - button "dismiss cookie message" [ref=e197] [cursor=pointer]: Me want it!
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - button [ref=e198] [cursor=pointer]:
+        - img [ref=e9]: menu
+      - button [ref=e199]:
+        - generic [ref=e14]:
+          - img [ref=e200]
+          - generic [ref=e16]: OWASP Juice Shop
+      - generic [ref=e201]:
+        - img [ref=e21]: close
+        - img [ref=e22]: search
+      - button [ref=e202]:
+        - img [ref=e24]: account_circle
+        - generic [ref=e25]: Account
+      - button [ref=e203]:
+        - img [ref=e29]: language
+        - generic [ref=e30]: EN
+    - generic [ref=e205]:
+      - generic [ref=e208]:
+        - generic [ref=e209]:
+          - text: "You successfully solved a challenge: Password Strength (Log in with the administrator's user credentials without previously changing them or applying SQL Injection.)"
+          - button [ref=e211] [cursor=pointer]:
+            - img [ref=e212]: code
+            - generic [ref=e213]: Jump to related coding challenge
+        - button [ref=e216]:
+          - generic [ref=e217]: X
+      - generic [ref=e222]:
+        - generic [ref=e223]:
+          - text: "You successfully solved a challenge: Login Admin (Log in with the administrator's user account.)"
+          - button [ref=e225] [cursor=pointer]:
+            - img [ref=e226]: code
+            - generic [ref=e227]: Jump to related coding challenge
+        - button [ref=e230]:
+          - generic [ref=e231]: X
+    - generic [ref=e35]:
+      - generic [ref=e37]: All Products
+      - generic [ref=e39]:
+        - button [ref=e234] [cursor=pointer]:
+          - button [ref=e235]
+          - generic [ref=e46]:
+            - generic [ref=e47]: Apple Juice (1000ml)
+            - generic [ref=e48]: 1.99¤
+        - button [ref=e236] [cursor=pointer]:
+          - button [ref=e237]
+          - generic [ref=e55]:
+            - generic [ref=e56]: Apple Pomace
+            - generic [ref=e57]: 0.89¤
+        - button [ref=e238] [cursor=pointer]:
+          - button [ref=e239]
+          - generic [ref=e64]:
+            - generic [ref=e65]: Banana Juice (1000ml)
+            - generic [ref=e66]: 1.99¤
+        - generic [ref=e70]:
+          - generic:
+            - generic: Only 1 left
+          - button [ref=e240] [cursor=pointer]:
+            - button [ref=e241]
+            - generic [ref=e73]:
+              - generic [ref=e74]: Best Juice Shop Salesman Artwork
+              - generic [ref=e75]: 5000¤
+        - button [ref=e242] [cursor=pointer]:
+          - button [ref=e243]
+          - generic [ref=e82]:
+            - generic [ref=e83]: Carrot Juice (1000ml)
+            - generic [ref=e84]: 2.99¤
+        - button [ref=e244] [cursor=pointer]:
+          - button [ref=e245]
+          - generic [ref=e91]:
+            - generic [ref=e92]: Eggfruit Juice (500ml)
+            - generic [ref=e93]: 8.99¤
+        - button [ref=e246] [cursor=pointer]:
+          - button [ref=e247]
+          - generic [ref=e100]:
+            - generic [ref=e101]: Fruit Press
+            - generic [ref=e102]: 89.99¤
+        - button [ref=e248] [cursor=pointer]:
+          - button [ref=e249]
+          - generic [ref=e109]:
+            - generic [ref=e110]: Green Smoothie
+            - generic [ref=e111]: 1.99¤
+        - generic [ref=e115]:
+          - generic:
+            - generic: Only 1 left
+          - button [ref=e250] [cursor=pointer]:
+            - button [ref=e251]
+            - generic [ref=e118]:
+              - generic [ref=e119]: Juice Shop "Permafrost" 2020 Edition
+              - generic [ref=e120]: 9999.99¤
+        - button [ref=e252] [cursor=pointer]:
+          - button [ref=e253]
+          - generic [ref=e127]:
+            - generic [ref=e128]: Lemon Juice (500ml)
+            - generic [ref=e129]: 2.99¤
+        - generic [ref=e133]:
+          - generic:
+            - generic: Only 3 left
+          - button [ref=e254] [cursor=pointer]:
+            - button [ref=e255]
+            - generic [ref=e136]:
+              - generic [ref=e137]: Melon Bike (Comeback-Product 2018 Edition)
+              - generic [ref=e138]: 2999¤
+        - generic [ref=e142]:
+          - generic:
+            - generic: Sold Out
+          - button [ref=e256] [cursor=pointer]:
+            - button [ref=e257]
+            - generic [ref=e145]:
+              - generic [ref=e146]: OWASP Juice Shop "King of the Hill" Facemask
+              - generic [ref=e147]: 13.49¤
+      - separator [ref=e148]
+      - group [ref=e149]:
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - generic [ref=e153]: "Items per page:"
+            - combobox [ref=e258] [cursor=pointer]:
+              - generic [ref=e159]:
+                - generic [ref=e161]: "12"
+                - img [ref=e164]
+          - generic [ref=e167]:
+            - generic [ref=e168]: 1 – 12 of 36
+            - button [disabled] [ref=e259]:
+              - img [ref=e170]
+            - button [ref=e260] [cursor=pointer]:
+              - img [ref=e175]
+  - dialog [ref=e264]:
+    - generic [ref=e267]:
+      - heading "Welcome to OWASP Juice Shop!" [level=1] [ref=e268]
+      - generic [ref=e269]:
+        - paragraph [ref=e270]:
+          - text: Being a web application with a vast number of intended security vulnerabilities, the
+          - strong [ref=e271]: OWASP Juice Shop
+          - text: "is supposed to be the opposite of a best practice or template application for web developers: It is an awareness, training, demonstration and exercise tool for security risks in modern web applications. The"
+          - strong [ref=e272]: OWASP Juice Shop
+          - text: is an open-source project hosted by the non-profit
+          - link "Open Worldwide Application Security Project (OWASP)" [active] [ref=e273] [cursor=pointer]:
+            - /url: https://owasp.org
+          - text: and is developed and maintained by volunteers. Check out the link below for more information and documentation on the project.
+        - heading "https://owasp-juice.shop" [level=1] [ref=e274]:
+          - link "https://owasp-juice.shop" [ref=e275] [cursor=pointer]:
+            - /url: https://owasp-juice.shop
+      - generic [ref=e276]:
+        - button "Help getting started" [ref=e277]:
+          - img [ref=e278]: school
+          - generic [ref=e279]: Help getting started
+        - button "Close Welcome Banner" [ref=e282] [cursor=pointer]:
+          - img [ref=e283]: visibility_off
+          - generic [ref=e284]: Dismiss

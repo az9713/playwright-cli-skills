@@ -1,0 +1,16 @@
+{
+  "name": "cc_playwright_cli_chase_ai",
+  "version": "1.0.0",
+  "description": "Comprehensive browser-based UI testing toolkit for [Claude Code](https://claude.ai/claude-code). 16 skills, ~482 automated test cases, zero configuration. Point any skill at a URL and get a structured report with evidence.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "playwright": "^1.58.2"
+  }
+}

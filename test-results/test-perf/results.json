@@ -1,0 +1,476 @@
+{
+  "url": "https://www.wikipedia.org",
+  "timestamp": "2026-03-09T02:12:59.412Z",
+  "tests": [
+    {
+      "name": "Time to First Byte (TTFB)",
+      "status": "FAIL",
+      "details": "1827ms (threshold: <800ms good, <1800ms acceptable)",
+      "data": {
+        "ttfb": 1826.7000000029802
+      }
+    },
+    {
+      "name": "DOM Content Loaded",
+      "status": "FAIL",
+      "details": "6984ms (threshold: <2000ms good, <4000ms acceptable)",
+      "data": {
+        "domContentLoaded": 6983.80000000447
+      }
+    },
+    {
+      "name": "Load Event Complete",
+      "status": "FAIL",
+      "details": "8856ms (threshold: <3000ms good, <6000ms acceptable)",
+      "data": {
+        "loadEvent": 8856
+      }
+    },
+    {
+      "name": "Largest Contentful Paint (LCP)",
+      "status": "FAIL",
+      "details": "8828ms (threshold: <2500ms good, <4000ms needs improvement)",
+      "data": {
+        "lcp": 8828
+      }
+    },
+    {
+      "name": "Cumulative Layout Shift (CLS)",
+      "status": "PASS",
+      "details": "0.0001 (threshold: <0.1 good, <0.25 needs improvement)",
+      "data": {
+        "cls": 0.00009023666381835938
+      }
+    },
+    {
+      "name": "Total Resources",
+      "status": "PASS",
+      "details": "7 requests, 220.5KB (0.22MB) total transfer size",
+      "data": {
+        "count": 7,
+        "totalSize": 225817
+      }
+    },
+    {
+      "name": "Page Weight",
+      "status": "PASS",
+      "details": "0.22MB total transfer (threshold: <2MB good, <5MB acceptable)",
+      "data": {
+        "totalSizeMB": "0.22"
+      }
+    },
+    {
+      "name": "DOM Element Count",
+      "status": "PASS",
+      "details": "1098 elements (threshold: <1500 good, <3000 acceptable)",
+      "data": {
+        "totalElements": 1098,
+        "maxDepth": 11,
+        "maxChildrenWidth": 134,
+        "bodyChildren": 6,
+        "formCount": 1,
+        "imageCount": 1,
+        "scriptCount": 4,
+        "linkCount": 0,
+        "iframeCount": 0
+      }
+    },
+    {
+      "name": "DOM Max Depth",
+      "status": "PASS",
+      "details": "Max depth: 11 levels (threshold: <15 good, <32 acceptable)",
+      "data": {
+        "maxDepth": 11
+      }
+    },
+    {
+      "name": "Render-Blocking Resources",
+      "status": "PASS",
+      "details": "0 render-blocking resource(s) found",
+      "data": {
+        "count": 0,
+        "resources": []
+      }
+    },
+    {
+      "name": "Image Sizing",
+      "status": "PASS",
+      "details": "0 of 1 image(s) are oversized (natural size >2x display size)",
+      "data": {
+        "total": 1,
+        "oversized": 0,
+        "eagerCount": 0,
+        "lazyCount": 0,
+        "modernFormatCount": 0,
+        "withSrcset": 1,
+        "details": [
+          {
+            "src": "Wikipedia-logo-v2.png",
+            "naturalWidth": 200,
+            "naturalHeight": 183,
+            "displayWidth": 0,
+            "displayHeight": 0,
+            "loading": "auto",
+            "hasLazySrc": false,
+            "hasSrcset": true,
+            "format": "png"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lazy Loading",
+      "status": "PASS",
+      "details": "0 of 1 image(s) use lazy loading",
+      "data": {}
+    },
+    {
+      "name": "Modern Image Formats",
+      "status": "WARN",
+      "details": "0 of 1 image(s) use modern formats (WebP/AVIF)",
+      "data": {}
+    },
+    {
+      "name": "Resource Caching",
+      "status": "PASS",
+      "details": "0 cached, 7 uncached of 7 resources (first visit)",
+      "data": {
+        "cachedCount": 0,
+        "uncachedCount": 7,
+        "total": 7
+      }
+    },
+    {
+      "name": "Third-Party Resources",
+      "status": "PASS",
+      "details": "0 third-party requests from 0 domain(s), 0.0KB total",
+      "data": {
+        "firstPartyCount": 7,
+        "thirdPartyCount": 0,
+        "thirdPartyByHost": {},
+        "thirdPartyTotalSize": 0
+      }
+    },
+    {
+      "name": "Slowest Resource",
+      "status": "WARN",
+      "details": "\"wikipedia25-synthesizer-idle-light.webm\" took 1929ms (158.5KB)",
+      "data": {
+        "slowest": [
+          {
+            "name": "wikipedia25-synthesizer-idle-light.webm",
+            "duration": 1928.7999999970198,
+            "size": 162323
+          },
+          {
+            "name": "wikipedia25-synthesizer-poster-light.webp",
+            "duration": 1839.5,
+            "size": 16272
+          },
+          {
+            "name": "Wikinews-logo_sister.png",
+            "duration": 1512.8999999985099,
+            "size": 2366
+          },
+          {
+            "name": "sprite-e49fbf32.svg",
+            "duration": 1501.1000000014901,
+            "size": 18578
+          },
+          {
+            "name": "Wikipedia-logo-v2.png",
+            "duration": 1486,
+            "size": 16129
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mobile Page Load",
+      "status": "FAIL",
+      "details": "Load: 9249ms, TTFB: 2102ms, DCL: 7669ms",
+      "data": {
+        "ttfb": 2101.60000000149,
+        "domContentLoaded": 7668.5,
+        "loadEvent": 9248.79999999702
+      }
+    },
+    {
+      "name": "Viewport Meta Tag",
+      "status": "PASS",
+      "details": "viewport: \"initial-scale=1,user-scalable=yes\"",
+      "data": {}
+    },
+    {
+      "name": "Repeat Visit Performance",
+      "status": "PASS",
+      "details": "Load: 1916ms (first visit: 8856ms, 78.4% faster)",
+      "data": {
+        "firstVisitLoad": 8856,
+        "repeatVisitLoad": 1916.3999999985099,
+        "improvement": "78.4"
+      }
+    },
+    {
+      "name": "JavaScript Bundle Size",
+      "status": "PASS",
+      "details": "9.9KB total JS across 2 script(s) (threshold: <300KB good, <1MB acceptable)",
+      "data": {
+        "scriptCount": 2,
+        "totalJsSize": 10149,
+        "totalJsDuration": 2961.39999999851,
+        "scripts": [
+          {
+            "name": "gt-ie9-507b16b6be.js",
+            "size": 880,
+            "duration": 1481
+          },
+          {
+            "name": "index-90de98612a.js",
+            "size": 9269,
+            "duration": 1480.3999999985099
+          }
+        ]
+      }
+    },
+    {
+      "name": "CSS Bundle Size",
+      "status": "PASS",
+      "details": "20.5KB total CSS, 2 external + 3 inline stylesheet(s)",
+      "data": {
+        "externalCount": 2,
+        "inlineCount": 3,
+        "totalCssSize": 20944,
+        "stylesheets": [
+          {
+            "name": "sprite-e49fbf32.svg",
+            "size": 18578,
+            "duration": 1501.1000000014901
+          },
+          {
+            "name": "Wikinews-logo_sister.png",
+            "size": 2366,
+            "duration": 1512.8999999985099
+          }
+        ]
+      }
+    },
+    {
+      "name": "Resource Compression",
+      "status": "WARN",
+      "details": "2 compressed, 5 uncompressed (29% compression rate)",
+      "data": {
+        "compressedCount": 2,
+        "uncompressedCount": 5
+      }
+    },
+    {
+      "name": "Resource Hints",
+      "status": "PASS",
+      "details": "2 resource hint(s) found (preload/preconnect/dns-prefetch)",
+      "data": {
+        "hints": [
+          {
+            "rel": "preconnect",
+            "href": "https://upload.wikimedia.org/"
+          },
+          {
+            "rel": "preconnect",
+            "href": "https://en.wikipedia.org/"
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "navigationTiming": {
+      "redirectTime": 0,
+      "dnsLookup": 1533.3000000044703,
+      "tcpConnect": 1655.8999999985099,
+      "tlsHandshake": 1606.2999999970198,
+      "ttfb": 1826.7000000029802,
+      "responseTime": 36.399999998509884,
+      "domInteractive": 6982.39999999851,
+      "domContentLoaded": 6983.80000000447,
+      "loadEvent": 8856,
+      "transferSize": 27356,
+      "encodedBodySize": 27056,
+      "decodedBodySize": 129907
+    },
+    "lcp": 8828,
+    "cls": 0.00009023666381835938,
+    "resources": {
+      "summary": {
+        "totalCount": 7,
+        "totalSize": 225817,
+        "byType": {
+          "image": {
+            "count": 4,
+            "totalSize": 53345,
+            "totalDuration": 6339.5
+          },
+          "javascript": {
+            "count": 2,
+            "totalSize": 10149,
+            "totalDuration": 2961.39999999851
+          },
+          "other": {
+            "count": 1,
+            "totalSize": 162323,
+            "totalDuration": 1928.7999999970198
+          }
+        }
+      },
+      "slowest": [
+        {
+          "name": "wikipedia25-synthesizer-idle-light.webm",
+          "duration": 1928.7999999970198,
+          "size": 162323
+        },
+        {
+          "name": "wikipedia25-synthesizer-poster-light.webp",
+          "duration": 1839.5,
+          "size": 16272
+        },
+        {
+          "name": "Wikinews-logo_sister.png",
+          "duration": 1512.8999999985099,
+          "size": 2366
+        },
+        {
+          "name": "sprite-e49fbf32.svg",
+          "duration": 1501.1000000014901,
+          "size": 18578
+        },
+        {
+          "name": "Wikipedia-logo-v2.png",
+          "duration": 1486,
+          "size": 16129
+        },
+        {
+          "name": "gt-ie9-507b16b6be.js",
+          "duration": 1481,
+          "size": 880
+        },
+        {
+          "name": "index-90de98612a.js",
+          "duration": 1480.3999999985099,
+          "size": 9269
+        }
+      ]
+    },
+    "domStats": {
+      "totalElements": 1098,
+      "maxDepth": 11,
+      "maxChildrenWidth": 134,
+      "bodyChildren": 6,
+      "formCount": 1,
+      "imageCount": 1,
+      "scriptCount": 4,
+      "linkCount": 0,
+      "iframeCount": 0
+    },
+    "blockingResources": [],
+    "images": {
+      "total": 1,
+      "oversized": 0,
+      "eagerCount": 0,
+      "lazyCount": 0,
+      "modernFormatCount": 0,
+      "withSrcset": 1,
+      "details": [
+        {
+          "src": "Wikipedia-logo-v2.png",
+          "naturalWidth": 200,
+          "naturalHeight": 183,
+          "displayWidth": 0,
+          "displayHeight": 0,
+          "loading": "auto",
+          "hasLazySrc": false,
+          "hasSrcset": true,
+          "format": "png"
+        }
+      ]
+    },
+    "caching": {
+      "cachedCount": 0,
+      "uncachedCount": 7,
+      "total": 7
+    },
+    "thirdParty": {
+      "firstPartyCount": 7,
+      "thirdPartyCount": 0,
+      "thirdPartyByHost": {},
+      "thirdPartyTotalSize": 0
+    },
+    "mobile": {
+      "loadTime": 9912,
+      "navTiming": {
+        "ttfb": 2101.60000000149,
+        "domContentLoaded": 7668.5,
+        "loadEvent": 9248.79999999702
+      }
+    },
+    "repeatVisit": {
+      "loadTime": 2411,
+      "navTiming": {
+        "ttfb": 1500.9000000059605,
+        "domContentLoaded": 1892,
+        "loadEvent": 1916.3999999985099
+      }
+    },
+    "javascript": {
+      "scriptCount": 2,
+      "totalJsSize": 10149,
+      "totalJsDuration": 2961.39999999851,
+      "scripts": [
+        {
+          "name": "gt-ie9-507b16b6be.js",
+          "size": 880,
+          "duration": 1481
+        },
+        {
+          "name": "index-90de98612a.js",
+          "size": 9269,
+          "duration": 1480.3999999985099
+        }
+      ]
+    },
+    "css": {
+      "externalCount": 2,
+      "inlineCount": 3,
+      "totalCssSize": 20944,
+      "stylesheets": [
+        {
+          "name": "sprite-e49fbf32.svg",
+          "size": 18578,
+          "duration": 1501.1000000014901
+        },
+        {
+          "name": "Wikinews-logo_sister.png",
+          "size": 2366,
+          "duration": 1512.8999999985099
+        }
+      ]
+    },
+    "compression": {
+      "compressedCount": 2,
+      "uncompressedCount": 5
+    },
+    "resourceHints": [
+      {
+        "rel": "preconnect",
+        "href": "https://upload.wikimedia.org/"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://en.wikipedia.org/"
+      }
+    ]
+  },
+  "summary": {
+    "passed": 15,
+    "failed": 5,
+    "warnings": 3
+  }
+}

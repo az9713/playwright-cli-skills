@@ -1,0 +1,189 @@
+- main:
+  - button "Play"
+  - heading "Wikipedia 25 years of the free encyclopedia" [level=1]:
+    - text: Wikipedia
+    - strong: 25 years of the free encyclopedia
+  - navigation "Top languages":
+    - link "English 7,141,000+ articles":
+      - /url: //en.wikipedia.org/
+      - strong: English
+      - text: 7,141,000+ articles
+    - link "日本語 1,491,000+ 記事":
+      - /url: //ja.wikipedia.org/
+      - strong: 日本語
+      - text: 1,491,000+ 記事
+    - link "Deutsch 3.099.000+ Artikel":
+      - /url: //de.wikipedia.org/
+      - strong: Deutsch
+      - text: 3.099.000+ Artikel
+    - link "Русский 2 087 000+ статей":
+      - /url: //ru.wikipedia.org/
+      - strong: Русский
+      - text: 2 087 000+ статей
+    - link "Français 2 740 000+ articles":
+      - /url: //fr.wikipedia.org/
+      - strong: Français
+      - text: 2 740 000+ articles
+    - link "Español 2.095.000+ artículos":
+      - /url: //es.wikipedia.org/
+      - strong: Español
+      - text: 2.095.000+ artículos
+    - link "Italiano 1.957.000+ voci":
+      - /url: //it.wikipedia.org/
+      - strong: Italiano
+      - text: 1.957.000+ voci
+    - link "中文 1,524,000+ 条目 / 條目":
+      - /url: //zh.wikipedia.org/
+      - strong: 中文
+      - text: 1,524,000+ 条目 / 條目
+    - link "Português 1.165.000+ artigos":
+      - /url: //pt.wikipedia.org/
+      - strong: Português
+      - text: 1.165.000+ artigos
+    - link "Polski 1 685 000+ haseł":
+      - /url: //pl.wikipedia.org/
+      - strong: Polski
+      - text: 1 685 000+ haseł
+  - button "Unlock birthday surprises on Wikipedia"
+  - text: Learn how to turn on Birthday mode so you and Baby Globe can explore Wikipedia together!
+  - search:
+    - group:
+      - text: Search Wikipedia
+      - searchbox "Search Wikipedia"
+      - text: en
+      - combobox "en":
+        - option "Afrikaans"
+        - option "Shqip"
+        - option "العربية"
+        - option "Asturianu"
+        - option "Azərbaycanca"
+        - option "Български"
+        - option "閩南語 / Bân-lâm-gú"
+        - option "বাংলা"
+        - option "Беларуская"
+        - option "Català"
+        - option "Čeština"
+        - option "Cymraeg"
+        - option "Dansk"
+        - option "Deutsch"
+        - option "Eesti"
+        - option "Ελληνικά"
+        - option "English" [selected]
+        - option "Español"
+        - option "Esperanto"
+        - option "Euskara"
+        - option "فارسی"
+        - option "Français"
+        - option "Galego"
+        - option "한국어"
+        - option "Հայերեն"
+        - option "हिन्दी"
+        - option "Hrvatski"
+        - option "Bahasa Indonesia"
+        - option "Italiano"
+        - option "עברית"
+        - option "ქართული"
+        - option "Ladin"
+        - option "Latina"
+        - option "Latviešu"
+        - option "Lietuvių"
+        - option "Magyar"
+        - option "Македонски"
+        - option "Malagasy"
+        - option "मराठी"
+        - option "مصرى"
+        - option "Bahasa Melayu"
+        - option "Bahaso Minangkabau"
+        - option "မြန်မာဘာသာ"
+        - option "Nederlands"
+        - option "日本語"
+        - option "Norsk (bokmål)"
+        - option "Norsk (nynorsk)"
+        - option "Нохчийн"
+        - option "Oʻzbekcha / Ўзбекча"
+        - option "Polski"
+        - option "Português"
+        - option "Қазақша / Qazaqşa / قازاقشا"
+        - option "Română"
+        - option "Simple English"
+        - option "Sinugboanong Binisaya"
+        - option "Slovenčina"
+        - option "Slovenščina"
+        - option "Српски / Srpski"
+        - option "Srpskohrvatski / Српскохрватски"
+        - option "Suomi"
+        - option "Svenska"
+        - option "Kiswahili"
+        - option "தமிழ்"
+        - option "Татарча / Tatarça"
+        - option "తెలుగు"
+        - option "ภาษาไทย"
+        - option "Тоҷикӣ"
+        - option "تۆرکجه"
+        - option "Türkçe"
+        - option "Українська"
+        - option "اردو"
+        - option "Tiếng Việt"
+        - option "Winaray"
+        - option "中文"
+        - option "Русский"
+        - option "粵語"
+      - button "Search"
+  - navigation "All languages":
+    - button "Read Wikipedia in your language"
+  - separator
+- contentinfo:
+  - text: Wikipedia is hosted by the Wikimedia Foundation, a non-profit organization that also hosts a range of other projects.
+  - link "You can support our work with a donation.":
+    - /url: https://donate.wikimedia.org/?wmf_medium=portal&wmf_campaign=portalFooter&wmf_source=portalFooter
+  - strong:
+    - link "Download Wikipedia for Android or iOS":
+      - /url: https://en.wikipedia.org/wiki/List_of_Wikipedia_mobile_applications
+  - paragraph: Save your favorite articles to read offline, sync your reading lists across devices and customize your reading experience with the official Wikipedia app.
+  - list:
+    - listitem:
+      - link "Google Play Store":
+        - /url: https://play.google.com/store/apps/details?id=org.wikipedia&referrer=utm_source%3Dportal%26utm_medium%3Dbutton%26anid%3Dadmob
+    - listitem:
+      - link "Apple App Store":
+        - /url: https://itunes.apple.com/app/apple-store/id324715238?pt=208305&ct=portal&mt=8
+  - checkbox "Birthday mode" [checked]
+  - text: Birthday mode
+  - navigation "Other projects":
+    - link "Commons Free media collection":
+      - /url: //commons.wikimedia.org/
+    - link "Wikivoyage Free travel guide":
+      - /url: //www.wikivoyage.org/
+    - link "Wiktionary Free dictionary":
+      - /url: //www.wiktionary.org/
+    - link "Wikibooks Free textbooks":
+      - /url: //www.wikibooks.org/
+    - link "Wikinews Free news source":
+      - /url: //www.wikinews.org/
+    - link "Wikidata Free knowledge base":
+      - /url: //www.wikidata.org/
+    - link "Wikiversity Free learning resources":
+      - /url: //www.wikiversity.org/
+    - link "Wikiquote Free quote compendium":
+      - /url: //www.wikiquote.org/
+    - link "MediaWiki Free & open wiki software":
+      - /url: //www.mediawiki.org/
+    - link "Wikisource Free content library":
+      - /url: //www.wikisource.org/
+    - link "Wikispecies Free species directory":
+      - /url: //species.wikimedia.org/
+    - link "Wikifunctions Free function library":
+      - /url: //www.wikifunctions.org/
+    - link "Meta-Wiki Community coordination & documentation":
+      - /url: //meta.wikimedia.org/
+  - separator
+  - paragraph:
+    - text: This page is available under the
+    - link "Creative Commons Attribution-ShareAlike License":
+      - /url: https://creativecommons.org/licenses/by-sa/4.0/
+    - text: •
+    - link "Terms of Use":
+      - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+    - text: •
+    - link "Privacy Policy":
+      - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy

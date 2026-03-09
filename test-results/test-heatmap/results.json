@@ -1,0 +1,76 @@
+{
+  "url": "https://tailwindcss.com",
+  "timestamp": "2026-03-09T01:53:57.734Z",
+  "tests": [
+    {
+      "name": "Interactive element count",
+      "status": "PASS",
+      "details": "Found 108 interactive elements (106 visible, 11 above the fold)"
+    },
+    {
+      "name": "Click target size >= 44x44px (WCAG AAA 2.5.5)",
+      "status": "WARN",
+      "details": "36 of 94 clickable elements are smaller than 44x44px"
+    },
+    {
+      "name": "Click target size >= 24x24px (WCAG AA 2.5.8)",
+      "status": "FAIL",
+      "details": "18 of 94 clickable elements are smaller than 24x24px"
+    },
+    {
+      "name": "Link/interactive density distribution",
+      "status": "PASS",
+      "details": "Densest zone: \"Top (0-25%)\" with 49 elements. Distribution: Top (0-25%): 49, Upper-middle (25-50%): 6, Lower-middle (50-75%): 10, Bottom (75-100%): 40"
+    },
+    {
+      "name": "Navigation link count",
+      "status": "WARN",
+      "details": "Found 0 links in navigation/header areas. 0 external links."
+    },
+    {
+      "name": "CTA presence above the fold",
+      "status": "PASS",
+      "details": "Found 3 CTAs total, 2 above the fold. CTAs: \"Docs\", \"Get started\", \"UI KitA starter kit for building your own component systems \""
+    },
+    {
+      "name": "Page scroll depth",
+      "status": "PASS",
+      "details": "Page is 16.28x the viewport height (11724px total). ~1 content sections detected."
+    },
+    {
+      "name": "Mobile tap target size >= 48x48px",
+      "status": "WARN",
+      "details": "31 of 92 mobile interactive elements are smaller than 48x48px"
+    },
+    {
+      "name": "Mobile above-fold interactive elements",
+      "status": "PASS",
+      "details": "7 interactive elements above the fold on mobile"
+    },
+    {
+      "name": "Hover state visual feedback",
+      "status": "PASS",
+      "details": "Captured hover state on \"v4.2\" at (229, 28)"
+    },
+    {
+      "name": "Lazy-loaded content detection",
+      "status": "PASS",
+      "details": "Media elements before scroll: 43, after full scroll: 43. Delta: 0"
+    },
+    {
+      "name": "Interactive element type breakdown",
+      "status": "PASS",
+      "details": "Types: link: 82, button: 12, pre: 6, img: 1, role=\"tabpanel\": 1, role=\"radio\": 3, input[text]: 1"
+    },
+    {
+      "name": "Link destination analysis",
+      "status": "PASS",
+      "details": "82 total links: 20 internal, 62 external, 0 anchor links"
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 1,
+    "warnings": 3
+  }
+}
