@@ -66,3 +66,19 @@ Key commands used across all skills:
 - `playwright-cli -s=<name> tracing-start` / `tracing-stop` — Record execution trace
 - `playwright-cli -s=<name> run-code "async page => { ... }"` — Execute custom Playwright code
 - `playwright-cli -s=<name> close` — Close named session
+
+## Headed Mode
+
+Parse `--headed` flag from `$ARGUMENTS`:
+```bash
+HEADED_FLAG=$(echo "$ARGUMENTS" | grep -o '\-\-headed' || true)
+```
+
+When opening browser sessions:
+- If `--headed` is present: `playwright-cli -s=<name> open "$URL" --headed`
+- Default (no flag): headless mode (no extra flag needed)
+
+For standalone `.js` test files, pass via environment:
+```bash
+HEADED=${HEADED_FLAG:+true} node test-<name>.js
+```

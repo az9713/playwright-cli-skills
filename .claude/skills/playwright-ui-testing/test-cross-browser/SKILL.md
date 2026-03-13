@@ -17,6 +17,8 @@ OUTDIR="test-results/test-cross-browser/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Parallel Execution — 3 Subagents (one per browser)
 
 ### Agent 1: Chromium (`-s=xb-chromium`)
@@ -68,6 +70,13 @@ playwright-cli -s=<session> screenshot --filename="$OUTDIR/screenshots/<browser>
 playwright-cli -s=<session> tracing-stop
 playwright-cli -s=<session> close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

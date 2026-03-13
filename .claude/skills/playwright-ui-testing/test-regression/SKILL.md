@@ -22,6 +22,8 @@ mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 mkdir -p "$BASELINE_DIR"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Mode Detection
 
 This skill operates in two modes:

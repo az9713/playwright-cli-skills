@@ -29,17 +29,20 @@
    - [4.14 test-consistency](#414-test-consistency--design-system-consistency)
    - [4.15 test-conversion](#415-test-conversion--conversion--cognitive-load-analysis)
    - [4.16 test-all](#416-test-all--full-suite-orchestrator)
+   - [4.17 test-generate](#417-test-generate--project-specific-test-generation)
 5. [Test Receipts — How to Read Them](#5-test-receipts--how-to-read-them)
 6. [Test Scripts Explained](#6-test-scripts-explained)
 7. [Results Summary](#7-results-summary)
 8. [Comprehensiveness Assessment](#8-comprehensiveness-assessment)
 9. [Gaps and Recommended Future Tests](#9-gaps-and-recommended-future-tests)
+10. [New Features (v1.1)](#10-new-features-v11)
+11. [Acknowledgements](#11-acknowledgements)
 
 ---
 
 ## 1. Overview
 
-This suite contains **16 testing skills** that together exercise **~517 test cases** across 6 categories of web application quality:
+This suite contains **17 testing skills** that together exercise **~517+ test cases** across 6 categories of web application quality:
 
 | Category | Skills | Focus |
 |----------|--------|-------|
@@ -63,15 +66,18 @@ Skill SKILL.md defines:
   └── Output structure (screenshots/, snapshots/, report.md)
 
 Each agent:
-  1. Opens a headless browser via `playwright-cli open <url> -s=<session-name>`
-  2. Takes a snapshot (`playwright-cli snapshot -s=<session>`)
-  3. Interacts with the page (fill, click, type, select)
-  4. Captures screenshots (`playwright-cli screenshot -s=<session>`)
-  5. Evaluates test assertions via `playwright-cli eval`
-  6. Records results
+  1. Checks prerequisites (auto-installs Playwright/browsers if missing)
+  2. Opens a browser via `playwright-cli open <url> -s=<session-name>`
+     (headless by default, or headed with --headed flag)
+  3. Takes a snapshot (`playwright-cli snapshot -s=<session>`)
+  4. Interacts with the page (fill, click, type, select)
+  5. Captures screenshots (`playwright-cli screenshot -s=<session>`)
+  6. Evaluates test assertions via `playwright-cli eval`
+  7. Records results
 
 After all agents complete:
-  → Merges results into report.md
+  → Enters fix loop if any tests failed (up to 3 repair attempts)
+  → Merges results into report.md with fix attempt history
   → Saves artifacts to test-results/<skill>/<timestamp>/
 ```
 
@@ -794,6 +800,43 @@ The critical findings on TodoMVC:
 
 ---
 
+### 4.17 test-generate — Project-Specific Test Generation
+
+**Command:** `/test-generate <url>`
+**Test Cases:** Variable (depends on project)
+**Agents:** Single agent (codebase analysis + generation)
+**Site Tested:** N/A (analyzes your local codebase)
+
+#### What It Tests
+
+Unlike other skills that run pre-written test cases against any URL, `/test-generate` reads your project's source code and generates tailored `.spec.ts` files:
+
+| Phase | What Happens |
+|-------|-------------|
+| **Assess** | Scans project structure — identifies framework (Next.js, Vite, React, etc.), routes, forms, interactive components, existing tests |
+| **Plan** | Presents a test plan for user approval — discovered routes, proposed file organization |
+| **Generate** | Writes `.spec.ts` files using Playwright's `test()` and `expect()` API |
+| **Configure** | Creates `playwright.config.ts` if missing — auto-detects dev server, browsers, reporters |
+| **Verify** | Runs generated tests, enters fix loop if failures occur |
+| **Report** | Summarizes files created, test counts, first-run results |
+
+#### Motivation
+
+The existing 16 skills run generic tests against any URL — powerful but not project-specific. Real applications have unique routes, forms, and user flows that deserve custom tests. This skill bridges that gap by analyzing your codebase and producing tests tailored to your actual application.
+
+The generated `.spec.ts` files run natively via `npx playwright test`, so subsequent runs cost zero tokens — unlike the other skills which consume Claude Code context on every run.
+
+#### Results Interpretation
+
+Output includes:
+- Number of `.spec.ts` files generated
+- Test case count per file (organized by: happy paths, validation, edge cases, accessibility)
+- First-run pass/fail results
+- Fix loop history (if any tests required repair)
+- Suggested additional coverage areas
+
+---
+
 ## 5. Test Receipts — How to Read Them
 
 ### Per-Skill Report (report.md)
@@ -1023,4 +1066,65 @@ A comprehensive SEO crawler that:
 
 ---
 
-*This documentation covers the complete Playwright UI Testing Suite as executed on 2026-03-08. For the raw test results, see `test-results/TEST-RECEIPT.md` and individual skill reports.*
+## 10. New Features (v1.1)
+
+Four features were added in v1.1, inspired by the workflow demonstrated in [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel. Here's what changed and why.
+
+### 10.1 Fix Loop — Automated Test Repair
+
+**Motivation**: The original suite ran tests and reported results, but never attempted self-repair. When a test failed due to a wrong selector, timing issue, or stale baseline, users had to manually diagnose the failure, fix the test, and re-run the entire skill. Scheffel's video demonstrated an automated fix loop as the most impactful differentiator — categorizing failures and iterating until tests pass or are confirmed as real application bugs.
+
+**Implementation**: After test execution, if any tests fail, the skill enters a repair loop (max 3 attempts):
+
+1. Read the failure output
+2. Categorize: **test bug** (wrong selector, timing, stale baseline) vs **app bug** (genuinely broken behavior)
+3. Test bug → fix the test, re-run only the failed case. App bug → log as confirmed, move on
+4. Record each attempt in the report
+
+**Files**: `references/fix-loop.md` (shared reference), plus a `## Fix Loop` section added to all 14 individual test skill SKILL.md files.
+
+**Report change**: A "Fix Attempt History" table is now part of the standard report format (`references/report-format.md`).
+
+### 10.2 Prerequisites Check — Auto-Install
+
+**Motivation**: Running a skill on a fresh machine without Playwright installed produced cryptic errors. There was no guidance on what was missing. The video emphasized that testing should require zero setup beyond having Claude Code.
+
+**Implementation**: Before every skill runs, a 5-step check verifies Node.js, Playwright, axe-core (for a11y), browser binaries, and target URL reachability. Missing dependencies are auto-installed. Bypass with `--skip-prereqs`.
+
+**Files**: `references/prerequisites.md` (shared reference), plus a prerequisites line added to all 16 skill Setup sections.
+
+### 10.3 Headed Mode — Visible Browser
+
+**Motivation**: All test JS files hardcoded `headless: true`. When debugging, seeing the browser interact with the page in real-time is essential. The video highlighted headed/headless toggling as a key user choice for debugging vs. production runs.
+
+**Implementation**: Pass `--headed` to any skill to see browser windows pop up during testing. Default remains headless. For standalone `.js` files, the flag is passed via `HEADED=true` environment variable.
+
+**Files**: `references/common-setup.md` (flag parsing section), plus all 9 standalone test JS files updated to read `process.env.HEADED`.
+
+### 10.4 Test Generation — Project-Specific Tests
+
+**Motivation**: The original suite tests any URL with generic pre-written tests. The video's primary workflow was the opposite: read the user's local codebase (routes, components, forms), generate custom test files tailored to that specific project, and produce `.spec.ts` files that run via `npx playwright test` at zero token cost. This was the single biggest capability gap.
+
+**Implementation**: New `/test-generate` skill with a 6-phase workflow (assess, plan, generate, configure, verify, report). Also added `test-generate.js` as a lightweight runner.
+
+**Files**: `test-generate/SKILL.md` (new skill), `test-generate.js` (new runner).
+
+### 10.5 Future Features (Planned)
+
+Two additional features identified from the video analysis are planned for future releases:
+
+**`playwright.config.ts` Generation** — A standalone utility to generate a `playwright.config.ts` for any project. Currently Phase 4 of `/test-generate`, this could become a separate `/test-config` skill for cases where test files already exist and only a config is needed.
+
+**Test File Persistence (`--persist`)** — A flag to save generated/passing tests into the project's `tests/e2e/` directory with documentation on how to re-run them independently. This would turn one-time test runs into permanent, zero-cost regression suites that live alongside the project code.
+
+---
+
+## 11. Acknowledgements
+
+This project was inspired by:
+- [Claude Code + Playwright = INSANE Browser Automations](https://www.youtube.com/watch?v=I9kO6-yPkfM&t=40s) by [Chase AI](https://www.youtube.com/@_chase_ai) — the original inspiration for building a Playwright-powered testing suite for Claude Code.
+- [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel — inspired the v1.1 features: automated fix loop, prerequisites checking, headed/headless toggling, and per-project test generation. Scheffel's video demonstrated a practical, opinionated workflow for generating project-specific tests from codebase analysis that directly shaped the `/test-generate` skill and the fix loop process.
+
+---
+
+*This documentation covers the complete Playwright UI Testing Suite as executed on 2026-03-08. For the raw test results, see `test-results/TEST-RECEIPT.md` and individual skill reports. For v1.1 feature testing results, see [V1.1-FEATURE-TESTING.md](V1.1-FEATURE-TESTING.md).*

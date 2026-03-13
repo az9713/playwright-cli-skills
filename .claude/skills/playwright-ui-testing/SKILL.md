@@ -24,6 +24,7 @@ Comprehensive UI testing powered by Playwright CLI with parallel subagent execut
 | UI States | `/test-states <url>` | 35 | Loading, empty, error, overlay states |
 | Links | `/test-links <url>` | 23 | Link integrity, broken links, semantics |
 | Regression | `/test-regression <url>` | 8 | Baseline comparison, structural diff |
+| Test Generate | `/test-generate` | — | Generate project-specific Playwright test files |
 
 ### Category B: UX Design Quality
 
@@ -38,7 +39,29 @@ Comprehensive UI testing powered by Playwright CLI with parallel subagent execut
 
 | Skill | Command | Description |
 |-------|---------|-------------|
-| Full Suite | `/test-all <url>` | Runs all 15 skills in phased parallel execution (~482 test cases) |
+| Full Suite | `/test-all <url>` | Runs all 16 skills in phased parallel execution (~482+ test cases) |
+
+## What's New (v1.1)
+
+Inspired by [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel:
+
+- **Fix Loop** — When tests fail, automatically retries up to 3 times, categorizing failures as test bugs vs app bugs. Applied to all 14 individual test skills. See `references/fix-loop.md`.
+- **Prerequisites Check** — Auto-installs Playwright, browser binaries, and axe-core if missing. See `references/prerequisites.md`.
+- **Headed Mode** — Pass `--headed` to any skill to see browser windows during testing.
+- **Test Generation** — `/test-generate` reads your codebase and generates project-specific `.spec.ts` files that run via `npx playwright test` at zero token cost.
+
+### Flags
+
+| Flag | Effect |
+|------|--------|
+| `--headed` | Show browser windows during testing |
+| `--skip-prereqs` | Skip environment prerequisite checks |
+| `--baseline` | Capture regression baseline (test-regression only) |
+
+### Future Features
+
+- **`playwright.config.ts` Generation** — Standalone config file generator (currently part of `/test-generate` Phase 4)
+- **Test File Persistence (`--persist`)** — Save generated tests into `tests/e2e/` as permanent project regression suite
 
 ## Output
 
@@ -54,3 +77,5 @@ All results are saved to `test-results/<skill-name>/<timestamp>/`:
 - [Common Setup](references/common-setup.md) — URL parsing, session naming, output dirs
 - [Evidence Capture](references/evidence-capture.md) — Tracing, screenshots, snapshots
 - [Report Format](references/report-format.md) — Standard report template, severity ratings
+- [Prerequisites](references/prerequisites.md) — Environment verification, auto-install
+- [Fix Loop](references/fix-loop.md) — Automated test repair process

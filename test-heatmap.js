@@ -10,6 +10,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = 'https://tailwindcss.com';
 const OUTPUT_DIR = path.join(__dirname, 'test-results', 'test-heatmap');
 
@@ -32,7 +34,7 @@ function addResult(name, status, details = '') {
 }
 
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
 
   // ============================================================
   // Desktop viewport (1280x720)

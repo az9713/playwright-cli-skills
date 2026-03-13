@@ -13,6 +13,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
+const headless = process.env.HEADED !== 'true';
+
 const URL_TARGET = process.argv[2];
 const IS_BASELINE = process.argv.includes('--baseline');
 
@@ -263,7 +265,7 @@ async function runBaseline() {
   console.log(`Target: ${URL_TARGET}`);
   console.log(`Output: ${BASELINE_DIR}\n`);
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
   const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
   const page = await context.newPage();
 
@@ -346,7 +348,7 @@ async function runComparison() {
   }
   const baselineManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8'));
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
   const context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
   const page = await context.newPage();
 

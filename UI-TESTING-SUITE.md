@@ -1,6 +1,6 @@
 # UI Testing Suite — Complete Documentation
 
-A comprehensive browser-based testing toolkit for Claude Code. 16 skills, ~482 automated test cases, zero configuration required. Point any skill at a URL and get a structured report with evidence.
+A comprehensive browser-based testing toolkit for Claude Code. 17 skills, ~482+ automated test cases, zero configuration required. Point any skill at a URL and get a structured report with evidence.
 
 **Stack**: Claude Code skills + [Playwright CLI](playwright-cli/skills/playwright-cli/SKILL.md) (accessibility-tree-based browser automation, ~26K tokens/task).
 
@@ -24,6 +24,7 @@ A comprehensive browser-based testing toolkit for Claude Code. 16 skills, ~482 a
     - [/test-states](#test-states--ui-states--dynamic-behavior)
     - [/test-links](#test-links--link-integrity--navigation)
     - [/test-regression](#test-regression--regression-detection)
+    - [/test-generate](#test-generate--project-specific-test-generation)
   - [Category B: UX Design Quality](#category-b-ux-design-quality-4-skills)
     - [/test-heatmap](#test-heatmap--attention--interaction-prediction)
     - [/test-ux-writing](#test-ux-writing--micro-copy--content-quality)
@@ -31,6 +32,12 @@ A comprehensive browser-based testing toolkit for Claude Code. 16 skills, ~482 a
     - [/test-conversion](#test-conversion--conversion--cognitive-load-analysis)
   - [Orchestrator](#orchestrator)
     - [/test-all](#test-all--full-suite-orchestrator)
+- [New Features (v1.1)](#new-features-v11)
+  - [Fix Loop](#fix-loop--automated-test-repair)
+  - [Prerequisites Check](#prerequisites-check--auto-install)
+  - [Headed Mode](#headed-mode--visible-browser)
+  - [Test Generation](#test-generation--project-specific-tests)
+  - [Future Features](#future-features-planned)
 - [Recipes & Workflows](#recipes--workflows)
 - [Troubleshooting](#troubleshooting)
 
@@ -69,7 +76,7 @@ This runs 40 WCAG 2.1 AA+ accessibility checks and produces a report at `test-re
 /test-all https://your-app.com
 ```
 
-Runs all 15 skills (~482 test cases) in phased parallel execution.
+Runs all 16 skills (~482+ test cases) in phased parallel execution.
 
 ---
 
@@ -106,6 +113,14 @@ Skills maximize throughput by running independent test groups concurrently:
 | /test-security | 5 | One per attack category (injection, headers, auth, data, client) |
 | /test-a11y | 4 | One per concern (structure, keyboard, content, dynamic) |
 
+### Automated Repair
+
+All test skills (except the orchestrator and regression) include an **automated fix loop**. When a test fails, the skill categorizes the failure as a test bug or app bug, fixes test bugs automatically, and re-runs — up to 3 attempts. This dramatically reduces false negatives from flaky selectors or timing issues.
+
+### Environment Setup
+
+Every skill runs a **prerequisites check** before testing. Missing dependencies (Playwright, browser binaries, axe-core) are auto-installed. Pass `--skip-prereqs` to bypass.
+
 ### What gets tested
 
 Skills use the **accessibility tree** (not screenshots) to analyze page structure. This means tests can detect:
@@ -139,6 +154,7 @@ Every report includes:
 - **Summary table**: Total / Passed / Failed / Skipped counts
 - **Results by category**: Each test case with status, severity, and evidence link
 - **Failed test details**: Expected vs actual behavior, with fix suggestions including code examples
+- **Fix attempt history**: Which tests were auto-repaired, how many attempts, and resolution (test bug vs app bug)
 - **Evidence index**: Links to all captured artifacts
 
 ### Severity ratings
@@ -524,6 +540,38 @@ Every report includes:
 
 ---
 
+---
+
+### `/test-generate` — Project-Specific Test Generation
+
+**The pain point**: The existing test skills run generic tests against any URL. But your app has specific routes, forms, and flows that deserve custom tests. Writing these from scratch takes hours. The video's approach — reading the codebase and generating tailored `.spec.ts` files — produces tests that run via `npx playwright test` at zero token cost.
+
+**What it does**: Reads your project's source code to discover routes, forms, and interactive components. Generates tailored Playwright test files (`.spec.ts`) organized by concern (happy path, validation, edge cases, accessibility). Creates a `playwright.config.ts` if one doesn't exist. Runs the generated tests and enters the fix loop if any fail.
+
+**How it helps**: Produces project-specific tests that cover your actual routes and components — not generic checks. The generated tests run natively via `npx playwright test`, so subsequent runs cost zero tokens.
+
+**Phases**:
+| Phase | What Happens |
+|-------|-------------|
+| Assess | Read project structure, identify framework, routes, forms, existing tests |
+| Plan | Present test plan to user, wait for approval |
+| Generate | Write `.spec.ts` files using Playwright test runner API |
+| Configure | Generate `playwright.config.ts` if needed |
+| Verify | Run generated tests, enter fix loop if failures |
+| Report | Summarize files created, test counts, results |
+
+**Examples**:
+
+```
+# Generate tests for a Next.js app
+/test-generate http://localhost:3000
+
+# Generate tests for a specific section
+/test-generate http://localhost:3000/dashboard
+```
+
+**Key difference from other skills**: Other skills run pre-written test logic at Claude Code runtime. This skill generates `.spec.ts` files that become part of your project and run independently via `npx playwright test`.
+
 ## Category B: UX Design Quality (4 skills)
 
 *"Is it designed well for users?"*
@@ -666,7 +714,7 @@ These skills go beyond "does it work" to analyze whether the design effectively 
 
 **The pain point**: You want the full picture — not just accessibility, or just security, or just performance, but *everything*. Running 15 skills manually is tedious. And running them all simultaneously would overwhelm your system with ~53 browser sessions.
 
-**What it does**: Orchestrates all 15 skills across 5 sequential phases, each internally parallel. Produces a unified summary report covering all ~482 test cases.
+**What it does**: Orchestrates all 16 skills across 5 sequential phases, each internally parallel. Produces a unified summary report covering all ~482+ test cases.
 
 **Execution phases**:
 
@@ -701,6 +749,146 @@ Phase 5 (sequential):  regression                                        → 8 t
 - Evidence index for all 15 sub-skill artifacts
 
 **Error handling**: If any sub-skill fails, the orchestrator logs the failure and continues with remaining skills. Failed skills show as "ERROR" in the summary.
+
+---
+
+## New Features (v1.1)
+
+These features were inspired by the workflow demonstrated in [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel. The video showcased a practical, opinionated approach to browser testing with features that the original suite lacked.
+
+---
+
+### Fix Loop — Automated Test Repair
+
+**Motivation**: The original suite ran tests and reported results, but never attempted self-repair. When a test failed due to a wrong selector or timing issue, users had to manually diagnose and re-run. Scheffel's video demonstrated an automated fix loop as the biggest differentiator in a practical testing workflow — categorizing failures and iterating until tests pass or are confirmed as real bugs.
+
+**How it works**:
+
+After test execution, if any tests have status FAIL, the fix loop activates:
+
+1. **Read the failure** — Identify the specific error (selector not found, timeout, assertion mismatch)
+2. **Categorize** — Is it a **test bug** (wrong selector, timing issue, stale baseline) or an **app bug** (genuinely broken behavior)?
+3. **Fix the right thing** — Test bug: update the test and re-run just the failed case. App bug: log as confirmed and move on
+4. **Repeat** — Up to 3 attempts per failing test
+5. **Report** — Include fix attempt history in the final report
+
+**Exit conditions**:
+- All tests pass
+- Max 3 attempts reached
+- All remaining failures are confirmed app bugs
+
+**Report integration**: Every report now includes a "Fix Attempt History" table:
+
+| Test Case | Status | Fix Attempts | Resolution |
+|-----------|--------|-------------|------------|
+| TC-XX1 | PASS (attempt 2) | 1: fixed selector | Auto-fixed test bug |
+| TC-XX2 | FAIL | 3: all failed | App bug — button doesn't navigate |
+| TC-XX3 | PASS | 0 | Passed first run |
+
+**Applied to**: All 14 individual test skills (excludes `/test-all` orchestrator and `/test-regression` which have special flows). Reference: `references/fix-loop.md`.
+
+---
+
+### Prerequisites Check — Auto-Install
+
+**Motivation**: If a user ran a skill without Playwright installed, it silently failed or produced confusing errors. There was no guidance on what was missing or how to fix it. The video emphasized that testing should "just work" — zero friction from environment setup.
+
+**How it works**:
+
+Before every skill runs, the prerequisites check verifies:
+
+| Step | Check | Action if Missing |
+|------|-------|-------------------|
+| 1 | Node.js installed | Stop with clear install instructions |
+| 2 | Playwright installed | Auto-install: `npm install -D @playwright/test && npx playwright install chromium` |
+| 3 | axe-core (a11y skills only) | Auto-install: `npm install -D @axe-core/playwright` |
+| 4 | Browser binaries | Auto-install: `npx playwright install chromium firefox webkit` |
+| 5 | Target URL reachable | Warn (don't fail — dev server may need starting) |
+
+**Skip**: Pass `--skip-prereqs` to bypass all checks when you know your environment is ready.
+
+**Applied to**: All 16 test skills plus `/test-generate`. Reference: `references/prerequisites.md`.
+
+---
+
+### Headed Mode — Visible Browser
+
+**Motivation**: The video emphasized headed/headless toggling as a key user choice. Headless is efficient for CI and batch runs, but when debugging a failing test, seeing the browser interact with the page in real-time is invaluable. Previously, all test JS files hardcoded `headless: true` with no way to override.
+
+**How it works**:
+
+Pass `--headed` as a flag to any skill:
+
+```
+/test-forms https://myapp.com --headed
+```
+
+- **With `--headed`**: Browser windows pop up during testing — watch clicks, fills, and navigation happen live
+- **Without flag** (default): Headless mode — no visible browser, faster execution
+
+For standalone `.js` test files, the flag is passed via environment variable:
+
+```bash
+HEADED=true node test-forms.js
+```
+
+**Applied to**: All skills (via `common-setup.md` flag parsing) and all 9 standalone test JS files.
+
+---
+
+### Test Generation — Project-Specific Tests
+
+**Motivation**: The existing test suite runs generic, pre-written tests against any URL. But every project has unique routes, forms, and user flows that deserve custom tests. Scheffel's video demonstrated the primary workflow: reading the codebase, understanding the project structure, and generating tailored test files that run natively via `npx playwright test` — at zero token cost for subsequent runs. This is the single biggest missing capability the video addressed.
+
+**Skill**: `/test-generate`
+
+**Six-phase workflow**:
+
+| Phase | What Happens |
+|-------|-------------|
+| **Assess** | Read project structure — identify framework (Next.js, Vite, React, etc.), routes, forms, interactive components, existing tests |
+| **Plan** | Present test plan to user — discovered routes, proposed test file organization. Wait for approval |
+| **Generate** | Write `.spec.ts` files using Playwright's `test()` and `expect()` API with semantic locators (`getByRole`, `getByLabel`) |
+| **Configure** | Generate `playwright.config.ts` if missing — auto-detect dev server, configure browser projects and reporters |
+| **Verify** | Run generated tests via `npx playwright test`. Enter fix loop if failures |
+| **Report** | Summarize: files created, test counts, first-run results, suggested additional coverage |
+
+**Key difference**: Other skills consume Claude Code tokens every time they run. `/test-generate` produces `.spec.ts` files that become part of your project and run for free via `npx playwright test`.
+
+**Examples**:
+
+```
+# Generate tests for a Next.js app
+/test-generate http://localhost:3000
+
+# Generate tests for a specific section
+/test-generate http://localhost:3000/dashboard
+```
+
+---
+
+### Future Features (Planned)
+
+#### `playwright.config.ts` Generation
+
+A standalone utility that generates a `playwright.config.ts` for any project. Currently this is Phase 4 of `/test-generate`, but may become a separate `/test-config` skill for cases where you already have test files and just need a config.
+
+**What it would auto-detect**:
+- Framework (Next.js, Vite, CRA, etc.) and dev server command
+- `webServer` configuration for auto-starting the dev server
+- Browser projects (chromium, firefox, webkit)
+- Reporter configuration (line for CI, html for local)
+- Test directory matching project conventions
+
+#### Test File Persistence (`--persist`)
+
+A `--persist` flag for skills that would save generated or passing test files into the project's own `tests/e2e/` directory, making them part of the project's permanent regression suite.
+
+**What it would do**:
+- Copy passing test files to `tests/e2e/`
+- Generate a README explaining how to re-run tests independently
+- Add test scripts to `package.json` if appropriate
+- Turn one-time test runs into permanent, zero-cost regression suites
 
 ---
 
@@ -765,6 +953,19 @@ Run these before any production deployment:
 /test-regression https://your-site.com
 ```
 
+### Debugging with headed mode
+
+```
+# Watch the browser interact with your site in real-time
+/test-forms https://your-app.com --headed
+
+# Debug a specific failing test visually
+/test-a11y https://your-app.com --headed
+
+# Headed mode works with any skill
+/test-flows https://app.com user@test.com pass123 --headed
+```
+
 ### Competitor analysis
 
 ```
@@ -825,3 +1026,11 @@ test-results/
 ### "This skill is for authorized testing only"
 
 `/test-security` includes injection payloads and vulnerability probes. Only run it against sites you own or have explicit authorization to test. Testing third-party sites without permission may violate computer fraud laws.
+
+---
+
+## Acknowledgements
+
+This project was inspired by:
+- [Claude Code + Playwright = INSANE Browser Automations](https://www.youtube.com/watch?v=I9kO6-yPkfM&t=40s) by [Chase AI](https://www.youtube.com/@_chase_ai) — the original inspiration for building a Playwright-powered testing suite for Claude Code.
+- [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel — inspired the v1.1 features: automated fix loop, prerequisites checking, headed/headless toggling, and per-project test generation. Scheffel's video demonstrated a practical, opinionated workflow for generating project-specific tests from codebase analysis that directly shaped the `/test-generate` skill and the fix loop process.

@@ -44,6 +44,14 @@ Every skill produces a `report.md` in its output directory:
   <button aria-label="Submit form">Submit</button>
   ```
 
+## Fix Attempt History
+
+| Test Case | Status | Fix Attempts | Resolution |
+|-----------|--------|-------------|------------|
+| TC-XX1 | ✅ PASS (attempt 2) | 1: fixed selector | Auto-fixed test bug |
+| TC-XX2 | ❌ FAIL | 3: all failed | App bug — button click doesn't navigate |
+| TC-XX3 | ✅ PASS | 0 | Passed first run |
+
 ## Skipped Tests
 
 List any tests skipped and why (e.g., "No forms found on page", "Feature not present").

@@ -24,6 +24,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = 'https://demo.playwright.dev/todomvc';
 const OUTPUT_DIR = path.join(__dirname, 'test-results', 'test-states');
 
@@ -61,7 +63,7 @@ async function captureSnapshot(page, filename) {
   console.log(`\n[test-states] Starting UI States test suite`);
   console.log(`[test-states] Target: ${TARGET_URL}\n`);
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
   const context = await browser.newContext({
     viewport: { width: 1280, height: 720 }
   });

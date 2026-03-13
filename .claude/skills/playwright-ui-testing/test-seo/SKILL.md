@@ -17,6 +17,8 @@ OUTDIR="test-results/test-seo/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Parallel Execution — 3 Subagents
 
 ### Agent 1: Meta (`-s=seo-meta`)
@@ -103,6 +105,13 @@ playwright-cli -s=seo-technical tracing-start
 playwright-cli -s=seo-technical tracing-stop
 playwright-cli -s=seo-technical close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

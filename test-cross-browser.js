@@ -17,6 +17,8 @@ const { chromium, firefox, webkit } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = 'https://demo.playwright.dev/todomvc';
 const RESULTS_DIR = path.join(__dirname, 'test-results', 'test-cross-browser');
 const SCREENSHOTS_DIR = path.join(RESULTS_DIR, 'screenshots');
@@ -47,7 +49,7 @@ async function runTestsForBrowser(browserDef) {
 
   try {
     const startLaunch = Date.now();
-    browser = await launcher.launch({ headless: true });
+    browser = await launcher.launch({ headless });
     context = await browser.newContext({ viewport: { width: 1280, height: 720 } });
     page = await context.newPage();
     const launchTime = Date.now() - startLaunch;

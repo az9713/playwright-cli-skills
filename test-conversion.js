@@ -12,6 +12,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = 'https://tailwindcss.com';
 const TIMESTAMP = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19).replace('T', '-');
 const OUTPUT_DIR = path.join(__dirname, 'test-results', 'test-conversion');
@@ -904,7 +906,7 @@ function generateReport() {
   console.log(`[test-conversion] Target: ${TARGET_URL}`);
   console.log(`[test-conversion] Output: ${OUTPUT_DIR}\n`);
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
 
   try {
     // Run all 3 agents (sequentially to avoid resource contention in this script)

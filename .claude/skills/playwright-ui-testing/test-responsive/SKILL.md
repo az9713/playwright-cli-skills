@@ -17,6 +17,8 @@ OUTDIR="test-results/test-responsive/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Parallel Execution — 4 Subagents (one per viewport)
 
 ### Agent 1: Mobile (`-s=resp-320`)
@@ -89,6 +91,13 @@ playwright-cli -s=<session> screenshot --filename="$OUTDIR/screenshots/<viewport
 playwright-cli -s=<session> tracing-stop
 playwright-cli -s=<session> close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

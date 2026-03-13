@@ -7,6 +7,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = 'https://www.wikipedia.org';
 const OUTPUT_DIR = path.join(__dirname, 'test-results', 'test-perf');
 
@@ -30,7 +32,7 @@ function addResult(name, status, details = '', data = {}) {
 }
 
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
 
   // ============================================================
   // 1. Page Load Performance (Navigation Timing API)

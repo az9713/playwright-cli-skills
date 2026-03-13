@@ -17,6 +17,8 @@ OUTDIR="test-results/test-consistency/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Page Discovery
 
 Before testing, discover pages to compare:
@@ -125,6 +127,13 @@ playwright-cli -s=cons-pages tracing-start
 playwright-cli -s=cons-pages tracing-stop
 playwright-cli -s=cons-pages close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

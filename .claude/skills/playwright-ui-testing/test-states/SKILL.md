@@ -17,6 +17,8 @@ OUTDIR="test-results/test-states/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Parallel Execution — 4 Subagents
 
 ### Agent 1: Loading (`-s=states-loading`)
@@ -130,6 +132,13 @@ playwright-cli -s=states-animation tracing-start
 playwright-cli -s=states-animation tracing-stop
 playwright-cli -s=states-animation close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

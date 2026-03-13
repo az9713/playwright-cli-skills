@@ -17,6 +17,8 @@ OUTDIR="test-results/test-forms/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Pre-check: Discover Forms
 
 Before spawning agents, discover forms on the page:
@@ -138,6 +140,13 @@ playwright-cli -s=forms-advanced tracing-start
 playwright-cli -s=forms-advanced tracing-stop
 playwright-cli -s=forms-advanced close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

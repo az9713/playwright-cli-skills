@@ -17,6 +17,8 @@ OUTDIR="test-results/test-conversion/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Parallel Execution — 3 Subagents
 
 ### Agent 1: Friction (`-s=conv-friction`)
@@ -107,6 +109,13 @@ playwright-cli -s=conv-trust snapshot --filename="$OUTDIR/snapshots/trust-initia
 playwright-cli -s=conv-trust tracing-stop
 playwright-cli -s=conv-trust close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

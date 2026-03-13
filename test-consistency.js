@@ -8,6 +8,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const TARGET_URL = process.argv[2] || 'https://tailwindcss.com';
 const TIMESTAMP = process.argv[3] || new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
 const OUTDIR = path.join(__dirname, 'test-results', 'test-consistency', TIMESTAMP);
@@ -36,7 +38,7 @@ function addResult(id, name, status, details = '', values = null) {
   console.log(`[consistency] Target: ${TARGET_URL}`);
   console.log(`[consistency] Output: ${OUTDIR}\n`);
 
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
 
   // ============================================================
   // Phase 0: Page Discovery

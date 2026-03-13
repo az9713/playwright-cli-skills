@@ -17,6 +17,8 @@ OUTDIR="test-results/test-flows/$TIMESTAMP"
 mkdir -p "$OUTDIR/screenshots" "$OUTDIR/snapshots" "$OUTDIR/traces" "$OUTDIR/videos"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Credentials
 
 Credentials must come from arguments or environment variables:
@@ -143,6 +145,13 @@ playwright-cli -s=flows-data tracing-start
 playwright-cli -s=flows-data tracing-stop
 playwright-cli -s=flows-data close
 ```
+
+## Fix Loop
+
+After execution, if any tests failed, follow the fix loop process in `references/fix-loop.md`.
+Max 3 attempts. Only re-run failed test cases.
+
+Include fix attempt history in the report.
 
 ## Report Generation
 

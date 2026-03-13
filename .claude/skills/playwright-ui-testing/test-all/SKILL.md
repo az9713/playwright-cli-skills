@@ -1,6 +1,6 @@
 ---
 name: test-all
-description: Run the complete UI testing suite — all 15 test skills across functional testing and UX design quality. Use when user wants a comprehensive site audit, full test suite, or complete quality assessment.
+description: Run the complete UI testing suite — all 16 test skills across functional testing and UX design quality. Use when user wants a comprehensive site audit, full test suite, or complete quality assessment.
 allowed-tools: Bash(playwright-cli:*) Bash(npx:*) Bash(mkdir:*)
 ---
 
@@ -17,9 +17,15 @@ OUTDIR="test-results/full-suite/$TIMESTAMP"
 mkdir -p "$OUTDIR"
 ```
 
+Before running, verify prerequisites per `references/prerequisites.md`.
+
 ## Execution Phases
 
 Execute sub-skills by spawning subagents. Each sub-skill internally spawns its own parallel agents.
+
+### Phase 0 — Test Generation (optional)
+
+If no existing test files are found in the project, optionally run `/test-generate $URL` first to create project-specific Playwright tests. Skip this phase if generic test suites are preferred.
 
 ### Phase 1 — Core Functional (5 skills in parallel)
 

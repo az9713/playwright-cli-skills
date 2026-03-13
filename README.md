@@ -1,6 +1,6 @@
 # Playwright UI Testing Suite
 
-Comprehensive browser-based UI testing toolkit for [Claude Code](https://claude.ai/claude-code). 16 skills, ~482 automated test cases, zero configuration. Point any skill at a URL and get a structured report with evidence.
+Comprehensive browser-based UI testing toolkit for [Claude Code](https://claude.ai/claude-code). 17 skills, ~482+ automated test cases, zero configuration. Point any skill at a URL and get a structured report with evidence.
 
 Powered by [Playwright CLI](https://github.com/anthropics/playwright-cli) — a token-efficient browser automation CLI that uses accessibility trees instead of screenshots (~26K tokens/task).
 
@@ -19,6 +19,8 @@ cp -r playwright-ui-testing/.claude/skills/playwright-ui-testing your-project/.c
 - [Claude Code](https://claude.ai/claude-code) CLI
 - [Playwright CLI](https://github.com/anthropics/playwright-cli) installed globally or via npx
 
+> **Auto-install**: Every skill checks for prerequisites before running and will auto-install missing dependencies (Playwright, browser binaries, axe-core). You can skip this with `--skip-prereqs`.
+
 ## Quick Start
 
 ```
@@ -26,6 +28,30 @@ cp -r playwright-ui-testing/.claude/skills/playwright-ui-testing your-project/.c
 ```
 
 That's it. No config files, no setup, no flags. Just a URL.
+
+## What's New (v1.1)
+
+Four new features inspired by the workflow demonstrated in [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel:
+
+| Feature | What It Does | Why It Matters |
+|---------|-------------|----------------|
+| **Fix Loop** | When tests fail, automatically retries up to 3 times — categorizing each failure as a test bug or app bug, fixing the right thing, and re-running | Previously, all 16 skills ran tests and reported results but never attempted self-repair. The fix loop is the biggest workflow improvement — it reduces false negatives and turns a single test run into an iterative debugging session |
+| **Prerequisites Check** | Before any skill runs, verifies Node.js, Playwright, browser binaries, and target URL reachability — auto-installs what's missing | Without this, running a skill on a fresh machine produced confusing errors. Now it just works out of the box |
+| **Headed Mode** | Pass `--headed` to see browser windows during testing (default: headless) | Essential for debugging — watch the browser interact with your site in real-time instead of reading test reports after the fact |
+| **Test Generation** | New `/test-generate` skill reads your codebase and generates project-specific `.spec.ts` files that run via `npx playwright test` at zero token cost | The existing skills run generic tests against any URL. This skill produces tailored tests for your actual routes, forms, and flows — and they persist as part of your project |
+
+### Flags Reference
+
+| Flag | Effect | Example |
+|------|--------|---------|
+| `--headed` | Show browser windows during testing | `/test-a11y https://myapp.com --headed` |
+| `--skip-prereqs` | Skip environment prerequisite checks | `/test-forms https://myapp.com --skip-prereqs` |
+| `--baseline` | Capture regression baseline (test-regression only) | `/test-regression https://myapp.com --baseline` |
+
+### Future Features (Planned)
+
+- **`playwright.config.ts` Generation** — Standalone utility to generate a `playwright.config.ts` for any project, auto-detecting framework, `webServer` command, browser projects, and reporters. Currently part of `/test-generate` Phase 4; may become a separate `/test-config` skill.
+- **Test File Persistence** — `--persist` flag to save generated/passing tests into your project's `tests/e2e/` directory with a README explaining how to re-run them independently via `npx playwright test`. Turns one-time test runs into permanent regression suites.
 
 ## Available Skills
 
@@ -44,6 +70,7 @@ That's it. No config files, no setup, no flags. Just a URL.
 | States | `/test-states <url>` | 35 | Loading, empty, error, modals, toasts, animations |
 | Links | `/test-links <url>` | 23 | Broken links, external link security, link semantics |
 | Regression | `/test-regression <url>` | 8 | Baseline comparison, structural/perf/content diff |
+| Test Generate | `/test-generate` | — | Analyze codebase, generate project-specific `.spec.ts` files |
 
 ### Category B: UX Design Quality
 
@@ -58,7 +85,7 @@ That's it. No config files, no setup, no flags. Just a URL.
 
 | Skill | Command | Description |
 |-------|---------|-------------|
-| Full Suite | `/test-all <url>` | Runs all 15 skills in 5 phased waves (~482 tests) |
+| Full Suite | `/test-all <url>` | Runs all 16 skills in 5 phased waves (~482+ tests) |
 
 ## How It Works
 
@@ -115,8 +142,14 @@ test-results/<skill-name>/<timestamp>/
 /test-regression https://your-app.com --baseline    # capture known-good state
 /test-regression https://your-app.com               # compare after deploy
 
-# Full site audit (~482 tests)
+# Full site audit (~482+ tests)
 /test-all https://your-app.com
+
+# Debug with visible browser (headed mode)
+/test-forms https://your-app.com --headed
+
+# Generate project-specific tests
+/test-generate http://localhost:3000
 ```
 
 ## Natural Language — Just Ask
@@ -201,6 +234,14 @@ You don't have to memorize slash commands. Claude Code understands intent and wi
 >
 > "We just deployed — did anything break compared to the baseline?"
 
+### Generate Project-Specific Tests
+
+> "Generate Playwright tests for my app based on the codebase"
+>
+> "Create e2e tests that cover all the routes in my Next.js project"
+>
+> "Write tests for my forms and user flows automatically"
+
 ### Full Audit
 
 > "Run every test you have against https://our-app.com"
@@ -214,8 +255,11 @@ You don't have to memorize slash commands. Claude Code understands intent and wi
 See [UI-TESTING-SUITE.md](UI-TESTING-SUITE.md) for complete documentation including:
 - Detailed skill descriptions with pain points and how each helps
 - Agent breakdown and parallelism strategy per skill
+- New features: fix loop, prerequisites, headed mode, test generation
 - Recipes and workflows (pre-launch, post-deploy, landing page optimization, etc.)
 - Troubleshooting guide
+
+See [V1.1-FEATURE-TESTING.md](V1.1-FEATURE-TESTING.md) for v1.1 feature verification results — what was tested, what passed, what wasn't tested, and recommended follow-up tests.
 
 ## Project Structure
 
@@ -226,6 +270,8 @@ See [UI-TESTING-SUITE.md](UI-TESTING-SUITE.md) for complete documentation includ
     common-setup.md                 # Shared setup patterns
     evidence-capture.md             # Tracing, screenshots, snapshots
     report-format.md                # Report template, severity ratings
+    prerequisites.md                # Environment verification, auto-install
+    fix-loop.md                     # Automated test repair process
   test-forms/SKILL.md               # 27 form validation tests
   test-a11y/SKILL.md                # 40 accessibility tests
   test-responsive/SKILL.md          # 72 responsive design tests
@@ -241,12 +287,15 @@ See [UI-TESTING-SUITE.md](UI-TESTING-SUITE.md) for complete documentation includ
   test-ux-writing/SKILL.md          # 26 micro-copy tests
   test-consistency/SKILL.md         # 30 design consistency tests
   test-conversion/SKILL.md          # 30 conversion optimization tests
+  test-generate/SKILL.md            # Project-specific test generation
   test-all/SKILL.md                 # Full suite orchestrator
 ```
 
 ## Acknowledgements
 
-This project was inspired by [Claude Code + Playwright = INSANE Browser Automations](https://www.youtube.com/watch?v=I9kO6-yPkfM&t=40s) by [Chase AI](https://www.youtube.com/@_chase_ai).
+This project was inspired by:
+- [Claude Code + Playwright = INSANE Browser Automations](https://www.youtube.com/watch?v=I9kO6-yPkfM&t=40s) by [Chase AI](https://www.youtube.com/@_chase_ai) — the original inspiration for building a Playwright-powered testing suite for Claude Code.
+- [Claude Code + Playwright: Test Any App in 10 Mins for $0](https://www.youtube.com/watch?v=O4_0IaIZKFI&t=15s) by Scheffel — inspired the v1.1 features: automated fix loop, prerequisites checking, headed/headless toggling, and per-project test generation. Scheffel's video demonstrated a practical, opinionated workflow for generating project-specific tests from codebase analysis that directly shaped the `/test-generate` skill and the fix loop process.
 
 ## License
 

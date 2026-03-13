@@ -18,6 +18,8 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const headless = process.env.HEADED !== 'true';
+
 const BASE = 'https://www.saucedemo.com';
 const USER = process.argv[2] || 'standard_user';
 const PASS = process.argv[3] || 'secret_sauce';
@@ -48,7 +50,7 @@ function record(name, status, details = '', duration = 0) {
 }
 
 async function run() {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless });
   const context = await browser.newContext({
     viewport: { width: 1280, height: 800 },
     userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Playwright test-flows'
